@@ -2,10 +2,10 @@
 
 > **本期判断**：本期 5 项更新里，3 项在做同一件事：生成出错后少返工。
 
-- 事件窗口：2026-09-02T08:52:20Z 至 2026-10-02T08:52:20Z（UTC，含起点不含尾）
+- 事件窗口：2026-09-02T09:38:16Z 至 2026-10-02T09:38:16Z（UTC，含起点不含尾）
 - 精选事件日期：2026-09-02 至 2026-10-01
-- 数据抓取时间：2026-10-02T08:52:20Z（期次 20261002T085220Z，状态 complete）
-- 报告生成时间：2026-10-02T09:04:38Z（离线重建）
+- 数据抓取时间：2026-10-02T09:38:16Z（期次 20261002T093816Z，状态 complete）
+- 报告生成时间：2026-10-02T09:38:42Z（联网刷新）
 - 商业背景资料查阅日期：2026-10-02（可早于30天窗口，不属于开源事件）
 
 ## 本期更新目录
@@ -84,15 +84,15 @@ v1.3.7 起，配音阶段检测到无效音频会直接中止生成，不再继�
 <details>
 <summary>原始依据（9 条）</summary>
 
-- [m1] “新增 Azure TTS V1（Edge TTS）脚本停顿支持：使用 `[停顿: 2s]` 或 `[pause: 2s]` 插入静音，并同步调整配音与字幕时间轴。” — 版本说明，[原文](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7)，原始响应 `data/runs/20261002T085220Z/raw/0021.json`
-- [m2] “新增逐词字幕和弹跳出现动画，WebUI 可分别选择字幕显示模式与动画效果。” — 版本说明，[原文](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7)，原始响应 `data/runs/20261002T085220Z/raw/0021.json`
-- [m3] “无效语音片段会中止生成，避免静默输出缺失旁白的成片。” — 版本说明，[原文](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7)，原始响应 `data/runs/20261002T085220Z/raw/0021.json`
-- [m4] “Script pause tags are supported only with Azure TTS V1 (Edge TTS), with individual pauses from **0.1 to 10 seconds**.” — 版本说明，[原文](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7)，原始响应 `data/runs/20261002T085220Z/raw/0021.json`
-- [m5] “Word-by-word timing works best with Azure TTS V1 (Edge TTS) or Whisper; providers without word-level timestamps may display phrases or whole sentences instead.” — 版本说明，[原文](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7)，原始响应 `data/runs/20261002T085220Z/raw/0021.json`
-- [m6] “优化胜算云视频生成流程，支持读取当前账号可用模型、获取报价和确认费用，并根据旁白时长推荐素材数量。” — 版本说明，[原文](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7)，原始响应 `data/runs/20261002T085220Z/raw/0021.json`
-- [m7] “新增 Kokoro 和 VoxCPM 配音服务。” — 版本说明，[原文](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7)，原始响应 `data/runs/20261002T085220Z/raw/0021.json`
-- [m8] “Extended material cache cleanup to reclaim temporary files left behind by interrupted writes.” — 版本说明，[原文](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7)，原始响应 `data/runs/20261002T085220Z/raw/0021.json`
-- [m9] “新增预设背景音乐选择与浏览器内试听，生成视频前即可确认配乐效果。” — 版本说明，[原文](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7)，原始响应 `data/runs/20261002T085220Z/raw/0021.json`
+- [m1] “新增 Azure TTS V1（Edge TTS）脚本停顿支持：使用 `[停顿: 2s]` 或 `[pause: 2s]` 插入静音，并同步调整配音与字幕时间轴。” — 版本说明，[原文](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7)，原始响应 `data/runs/20261002T093816Z/raw/0021.json`
+- [m2] “新增逐词字幕和弹跳出现动画，WebUI 可分别选择字幕显示模式与动画效果。” — 版本说明，[原文](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7)，原始响应 `data/runs/20261002T093816Z/raw/0021.json`
+- [m3] “无效语音片段会中止生成，避免静默输出缺失旁白的成片。” — 版本说明，[原文](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7)，原始响应 `data/runs/20261002T093816Z/raw/0021.json`
+- [m4] “Script pause tags are supported only with Azure TTS V1 (Edge TTS), with individual pauses from **0.1 to 10 seconds**.” — 版本说明，[原文](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7)，原始响应 `data/runs/20261002T093816Z/raw/0021.json`
+- [m5] “Word-by-word timing works best with Azure TTS V1 (Edge TTS) or Whisper; providers without word-level timestamps may display phrases or whole sentences instead.” — 版本说明，[原文](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7)，原始响应 `data/runs/20261002T093816Z/raw/0021.json`
+- [m6] “优化胜算云视频生成流程，支持读取当前账号可用模型、获取报价和确认费用，并根据旁白时长推荐素材数量。” — 版本说明，[原文](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7)，原始响应 `data/runs/20261002T093816Z/raw/0021.json`
+- [m7] “新增 Kokoro 和 VoxCPM 配音服务。” — 版本说明，[原文](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7)，原始响应 `data/runs/20261002T093816Z/raw/0021.json`
+- [m8] “Extended material cache cleanup to reclaim temporary files left behind by interrupted writes.” — 版本说明，[原文](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7)，原始响应 `data/runs/20261002T093816Z/raw/0021.json`
+- [m9] “新增预设背景音乐选择与浏览器内试听，生成视频前即可确认配乐效果。” — 版本说明，[原文](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7)，原始响应 `data/runs/20261002T093816Z/raw/0021.json`
 
 </details>
 
@@ -159,12 +159,12 @@ v0.5.6 起，断电或数据目录迁移后，已渲染的有声书章节仍可�
 <details>
 <summary>原始依据（6 条）</summary>
 
-- [v1] “Long audiobook chapters on 8 GB GPUs no longer time out while still rendering, and a timed-out chapter stops using the GPU after its current chunk (#2287)” — 版本说明，[原文](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.6)，原始响应 `data/runs/20261002T085220Z/raw/0022.json`
-- [v2] “Rendered audiobook chapters stay reusable after the data folder moves, and a power-off no longer empties the resume point or tears chapter audio (#2279)” — 版本说明，[原文](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.6)，原始响应 `data/runs/20261002T085220Z/raw/0022.json`
-- [v3] “Claude Code, Cursor, Codex CLI and the OpenAI Agents SDK connect to VoiceStudio with working setup (#2289, #2290)” — 版本说明，[原文](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.6)，原始响应 `data/runs/20261002T085220Z/raw/0022.json`
-- [v4] “Replace a saved clone's reference sample, and clone from references longer than 20 s on OmniVoice (#2282, #2281)” — 版本说明，[原文](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.6)，原始响应 `data/runs/20261002T085220Z/raw/0022.json`
-- [v5] “Answer Twilio phone calls with a greeting in a saved voice; off by default” — 版本说明，[原文](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.6)，原始响应 `data/runs/20261002T085220Z/raw/0022.json`
-- [v6] “Electron installers are unsigned or ad-hoc signed and are not Apple-notarized.” — 版本说明，[原文](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.6)，原始响应 `data/runs/20261002T085220Z/raw/0022.json`
+- [v1] “Long audiobook chapters on 8 GB GPUs no longer time out while still rendering, and a timed-out chapter stops using the GPU after its current chunk (#2287)” — 版本说明，[原文](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.6)，原始响应 `data/runs/20261002T093816Z/raw/0022.json`
+- [v2] “Rendered audiobook chapters stay reusable after the data folder moves, and a power-off no longer empties the resume point or tears chapter audio (#2279)” — 版本说明，[原文](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.6)，原始响应 `data/runs/20261002T093816Z/raw/0022.json`
+- [v3] “Claude Code, Cursor, Codex CLI and the OpenAI Agents SDK connect to VoiceStudio with working setup (#2289, #2290)” — 版本说明，[原文](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.6)，原始响应 `data/runs/20261002T093816Z/raw/0022.json`
+- [v4] “Replace a saved clone's reference sample, and clone from references longer than 20 s on OmniVoice (#2282, #2281)” — 版本说明，[原文](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.6)，原始响应 `data/runs/20261002T093816Z/raw/0022.json`
+- [v5] “Answer Twilio phone calls with a greeting in a saved voice; off by default” — 版本说明，[原文](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.6)，原始响应 `data/runs/20261002T093816Z/raw/0022.json`
+- [v6] “Electron installers are unsigned or ad-hoc signed and are not Apple-notarized.” — 版本说明，[原文](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.6)，原始响应 `data/runs/20261002T093816Z/raw/0022.json`
 
 </details>
 
@@ -227,10 +227,10 @@ v0.5.6 起，断电或数据目录迁移后，已渲染的有声书章节仍可�
 <details>
 <summary>原始依据（4 条）</summary>
 
-- [g1] “Claude Code / Codex skill — transform Chinese architecture, cultural places & travel photos into art-directed editorial posters with GPT Image.” — 仓库简介，[原文](https://github.com/op7418/guizang-yingzao-skill)，原始响应 `data/runs/20261002T085220Z/raw/0004.json`
-- [g2] “Yingzao 会先读照片的构图与身份，再选择一张兼容的主导参考，设计中文展示字与图文空间关系，最后把原图、参考与稀疏排版垫图一起交给图像模型完成整体重绘。” — README，[原文](https://github.com/op7418/guizang-yingzao-skill)，原始响应 `data/runs/20261002T085220Z/raw/0018.json`
-- [g3] “保护屋坡、飞檐、匾额、轮廓、不对称等身份锚点，不把真实建筑“优化”成另一栋楼。” — README，[原文](https://github.com/op7418/guizang-yingzao-skill)，原始响应 `data/runs/20261002T085220Z/raw/0018.json`
-- [g4] “海报完成后，可按你的选择继续制作一张 3×3 视频分镜图和可直接交给视频模型的提示词。” — README，[原文](https://github.com/op7418/guizang-yingzao-skill)，原始响应 `data/runs/20261002T085220Z/raw/0018.json`
+- [g1] “Claude Code / Codex skill — transform Chinese architecture, cultural places & travel photos into art-directed editorial posters with GPT Image.” — 仓库简介，[原文](https://github.com/op7418/guizang-yingzao-skill)，原始响应 `data/runs/20261002T093816Z/raw/0004.json`
+- [g2] “Yingzao 会先读照片的构图与身份，再选择一张兼容的主导参考，设计中文展示字与图文空间关系，最后把原图、参考与稀疏排版垫图一起交给图像模型完成整体重绘。” — README，[原文](https://github.com/op7418/guizang-yingzao-skill)，原始响应 `data/runs/20261002T093816Z/raw/0018.json`
+- [g3] “保护屋坡、飞檐、匾额、轮廓、不对称等身份锚点，不把真实建筑“优化”成另一栋楼。” — README，[原文](https://github.com/op7418/guizang-yingzao-skill)，原始响应 `data/runs/20261002T093816Z/raw/0018.json`
+- [g4] “海报完成后，可按你的选择继续制作一张 3×3 视频分镜图和可直接交给视频模型的提示词。” — README，[原文](https://github.com/op7418/guizang-yingzao-skill)，原始响应 `data/runs/20261002T093816Z/raw/0018.json`
 
 </details>
 
@@ -294,13 +294,13 @@ v4.10.0 起，vllm-cpp 视频引擎在模型加载时即可把 LoRA 融合进权
 <details>
 <summary>原始依据（7 条）</summary>
 
-- [l1] “`lora_adapters` and `lora_scales` are now consumed by the vllm-cpp video engine, fusing LoRA deltas into DiT weights at engine load. Works for both LTX2.5 and MiniMax-H3 through one generic path.” — 版本说明，[原文](https://github.com/mudler/LocalAI/releases/tag/v4.10.0)，原始响应 `data/runs/20261002T085220Z/raw/0016.json`
-- [l2] “measures end-to-end latency and throughput against configured text models.” — 版本说明，[原文](https://github.com/mudler/LocalAI/releases/tag/v4.10.0)，原始响应 `data/runs/20261002T085220Z/raw/0016.json`
-- [l3] “The command does not measure decode-only speed or time to first token” — 版本说明，[原文](https://github.com/mudler/LocalAI/releases/tag/v4.10.0)，原始响应 `data/runs/20261002T085220Z/raw/0016.json`
-- [l4] “Adapters are always loaded; there is no per-request activation in this path.” — 版本说明，[原文](https://github.com/mudler/LocalAI/releases/tag/v4.10.0)，原始响应 `data/runs/20261002T085220Z/raw/0016.json`
-- [l5] “Four CVEs were patched” — 版本说明，[原文](https://github.com/mudler/LocalAI/releases/tag/v4.10.0)，原始响应 `data/runs/20261002T085220Z/raw/0016.json`
-- [l6] “A fleet operations dashboard replaces the flat node list with cluster-wide health, capacity, running models, and bulk lifecycle actions.” — 版本说明，[原文](https://github.com/mudler/LocalAI/releases/tag/v4.10.0)，原始响应 `data/runs/20261002T085220Z/raw/0016.json`
-- [l7] “A credentials file lets one `credentials.yaml` authenticate OCI registries, galleries and direct downloads without scattering tokens across environment variables.” — 版本说明，[原文](https://github.com/mudler/LocalAI/releases/tag/v4.10.0)，原始响应 `data/runs/20261002T085220Z/raw/0016.json`
+- [l1] “`lora_adapters` and `lora_scales` are now consumed by the vllm-cpp video engine, fusing LoRA deltas into DiT weights at engine load. Works for both LTX2.5 and MiniMax-H3 through one generic path.” — 版本说明，[原文](https://github.com/mudler/LocalAI/releases/tag/v4.10.0)，原始响应 `data/runs/20261002T093816Z/raw/0016.json`
+- [l2] “measures end-to-end latency and throughput against configured text models.” — 版本说明，[原文](https://github.com/mudler/LocalAI/releases/tag/v4.10.0)，原始响应 `data/runs/20261002T093816Z/raw/0016.json`
+- [l3] “The command does not measure decode-only speed or time to first token” — 版本说明，[原文](https://github.com/mudler/LocalAI/releases/tag/v4.10.0)，原始响应 `data/runs/20261002T093816Z/raw/0016.json`
+- [l4] “Adapters are always loaded; there is no per-request activation in this path.” — 版本说明，[原文](https://github.com/mudler/LocalAI/releases/tag/v4.10.0)，原始响应 `data/runs/20261002T093816Z/raw/0016.json`
+- [l5] “Four CVEs were patched” — 版本说明，[原文](https://github.com/mudler/LocalAI/releases/tag/v4.10.0)，原始响应 `data/runs/20261002T093816Z/raw/0016.json`
+- [l6] “A fleet operations dashboard replaces the flat node list with cluster-wide health, capacity, running models, and bulk lifecycle actions.” — 版本说明，[原文](https://github.com/mudler/LocalAI/releases/tag/v4.10.0)，原始响应 `data/runs/20261002T093816Z/raw/0016.json`
+- [l7] “A credentials file lets one `credentials.yaml` authenticate OCI registries, galleries and direct downloads without scattering tokens across environment variables.” — 版本说明，[原文](https://github.com/mudler/LocalAI/releases/tag/v4.10.0)，原始响应 `data/runs/20261002T093816Z/raw/0016.json`
 
 </details>
 
@@ -364,11 +364,11 @@ v4.10.0 起，vllm-cpp 视频引擎在模型加载时即可把 LoRA 融合进权
 <details>
 <summary>原始依据（5 条）</summary>
 
-- [u1] “Image models keep INT8 or FP8 when offloading. On a 10 GiB-capped B200, Z-Image takes 2.3 s, not 38.4 s.” — 版本说明，[原文](https://github.com/unslothai/unsloth/releases/tag/v0.1.902-beta)，原始响应 `data/runs/20261002T085220Z/raw/0015.json`
-- [u2] “Qwen-Image-2.1 renders 1536x1536 images up to 3.6x faster on a Radeon 8060S.” — 版本说明，[原文](https://github.com/unslothai/unsloth/releases/tag/v0.1.902-beta)，原始响应 `data/runs/20261002T085220Z/raw/0015.json`
-- [u3] “peaks at 40.2 GB instead of 72.9 GB on one RTX PRO 6000, with 11% shorter steps.” — 版本说明，[原文](https://github.com/unslothai/unsloth/releases/tag/v0.1.902-beta)，原始响应 `data/runs/20261002T085220Z/raw/0015.json`
-- [u4] “NVFP4 LoRA with 45% lower peak memory” — 版本说明，[原文](https://github.com/unslothai/unsloth/releases/tag/v0.1.902-beta)，原始响应 `data/runs/20261002T085220Z/raw/0015.json`
-- [u5] “that explain failed loads and generations, with a View logs button” — 版本说明，[原文](https://github.com/unslothai/unsloth/releases/tag/v0.1.902-beta)，原始响应 `data/runs/20261002T085220Z/raw/0015.json`
+- [u1] “Image models keep INT8 or FP8 when offloading. On a 10 GiB-capped B200, Z-Image takes 2.3 s, not 38.4 s.” — 版本说明，[原文](https://github.com/unslothai/unsloth/releases/tag/v0.1.902-beta)，原始响应 `data/runs/20261002T093816Z/raw/0015.json`
+- [u2] “Qwen-Image-2.1 renders 1536x1536 images up to 3.6x faster on a Radeon 8060S.” — 版本说明，[原文](https://github.com/unslothai/unsloth/releases/tag/v0.1.902-beta)，原始响应 `data/runs/20261002T093816Z/raw/0015.json`
+- [u3] “peaks at 40.2 GB instead of 72.9 GB on one RTX PRO 6000, with 11% shorter steps.” — 版本说明，[原文](https://github.com/unslothai/unsloth/releases/tag/v0.1.902-beta)，原始响应 `data/runs/20261002T093816Z/raw/0015.json`
+- [u4] “NVFP4 LoRA with 45% lower peak memory” — 版本说明，[原文](https://github.com/unslothai/unsloth/releases/tag/v0.1.902-beta)，原始响应 `data/runs/20261002T093816Z/raw/0015.json`
+- [u5] “that explain failed loads and generations, with a View logs button” — 版本说明，[原文](https://github.com/unslothai/unsloth/releases/tag/v0.1.902-beta)，原始响应 `data/runs/20261002T093816Z/raw/0015.json`
 
 </details>
 
@@ -483,7 +483,7 @@ Unsloth 的3.6倍是图像生成速度，45%是语言模型 LoRA 训练的峰值
 
 ## 移出与变化
 
-- 对比上一期快照 20261002T022921Z：新增 无。
+- 对比上一期快照 20261002T085220Z：新增 无。
 
 ## 排除记录
 
@@ -526,22 +526,22 @@ Unsloth 的3.6倍是图像生成速度，45%是语言模型 LoRA 训练的峰值
 
 | 项目 | Stars | 许可 |
 |---|---|---|
-| harry0703/MoneyPrinterTurbo | 128018 | MIT |
-| debpalash/VoiceStudio | 51582 | AGPL-3.0 |
-| op7418/guizang-yingzao-skill | 479 | 未声明 |
+| harry0703/MoneyPrinterTurbo | 128021 | MIT |
+| debpalash/VoiceStudio | 51596 | AGPL-3.0 |
+| op7418/guizang-yingzao-skill | 480 | 未声明 |
 | mudler/LocalAI | 49369 | MIT |
-| unslothai/unsloth | 77130 | Apache-2.0 |
+| unslothai/unsloth | 77135 | Apache-2.0 |
 
 ### 检索范围与截断
 
 | 分类 | 检索 | GitHub匹配总数 | 实际取回 | 是否截断 |
 |---|---|---|---|---|
-| 视频 | 近期有推送（按Stars） | 514 | 20 | 是 |
-| 视频 | 窗口内新建（按Stars） | 202 | 10 | 是 |
-| 图像 | 近期有推送（按Stars） | 1967 | 20 | 是 |
-| 图像 | 窗口内新建（按Stars） | 816 | 10 | 是 |
-| 语音 | 近期有推送（按Stars） | 2377 | 20 | 是 |
-| 语音 | 窗口内新建（按Stars） | 932 | 10 | 是 |
+| 视频 | 近期有推送（按Stars） | 513 | 20 | 是 |
+| 视频 | 窗口内新建（按Stars） | 201 | 10 | 是 |
+| 图像 | 近期有推送（按Stars） | 1969 | 20 | 是 |
+| 图像 | 窗口内新建（按Stars） | 817 | 10 | 是 |
+| 语音 | 近期有推送（按Stars） | 2380 | 20 | 是 |
+| 语音 | 窗口内新建（按Stars） | 934 | 10 | 是 |
 | 数字人 | 近期有推送（按Stars） | 58 | 20 | 是 |
 | 数字人 | 窗口内新建（按Stars） | 25 | 10 | 是 |
 

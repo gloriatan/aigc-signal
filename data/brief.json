@@ -1,12 +1,12 @@
 {
   "meta": {
     "schema_version": "1",
-    "run_id": "20261002T085220Z",
-    "as_of": "2026-10-02T08:52:20Z",
-    "window_start": "2026-09-02T08:52:20Z",
-    "window_end": "2026-10-02T08:52:20Z",
-    "generated_at": "2026-10-02T09:04:38Z",
-    "mode": "offline",
+    "run_id": "20261002T093816Z",
+    "as_of": "2026-10-02T09:38:16Z",
+    "window_start": "2026-09-02T09:38:16Z",
+    "window_end": "2026-10-02T09:38:16Z",
+    "generated_at": "2026-10-02T09:38:42Z",
+    "mode": "refresh",
     "run_status": "complete",
     "config_version": "3",
     "request_count": 32,
@@ -130,7 +130,7 @@
         "query": "topic:text-to-video pushed:>=2026-09-02 archived:false fork:false",
         "sort": "stars",
         "outcome": "ok",
-        "total_count": 514,
+        "total_count": 513,
         "returned": 20,
         "incomplete_results": false,
         "raw_file": "raw/0001.json",
@@ -142,7 +142,7 @@
         "query": "topic:text-to-video created:>=2026-09-02 archived:false fork:false",
         "sort": "stars",
         "outcome": "ok",
-        "total_count": 202,
+        "total_count": 201,
         "returned": 10,
         "incomplete_results": false,
         "raw_file": "raw/0002.json",
@@ -154,7 +154,7 @@
         "query": "topic:image-generation pushed:>=2026-09-02 archived:false fork:false",
         "sort": "stars",
         "outcome": "ok",
-        "total_count": 1967,
+        "total_count": 1969,
         "returned": 20,
         "incomplete_results": false,
         "raw_file": "raw/0003.json",
@@ -166,7 +166,7 @@
         "query": "topic:image-generation created:>=2026-09-02 archived:false fork:false",
         "sort": "stars",
         "outcome": "ok",
-        "total_count": 816,
+        "total_count": 817,
         "returned": 10,
         "incomplete_results": false,
         "raw_file": "raw/0004.json",
@@ -178,7 +178,7 @@
         "query": "topic:text-to-speech pushed:>=2026-09-02 archived:false fork:false",
         "sort": "stars",
         "outcome": "ok",
-        "total_count": 2377,
+        "total_count": 2380,
         "returned": 20,
         "incomplete_results": false,
         "raw_file": "raw/0005.json",
@@ -190,7 +190,7 @@
         "query": "topic:text-to-speech created:>=2026-09-02 archived:false fork:false",
         "sort": "stars",
         "outcome": "ok",
-        "total_count": 932,
+        "total_count": 934,
         "returned": 10,
         "incomplete_results": false,
         "raw_file": "raw/0006.json",
@@ -221,7 +221,7 @@
         "truncated": true
       }
     ],
-    "raw_dir": "data/runs/20261002T085220Z/raw"
+    "raw_dir": "data/runs/20261002T093816Z/raw"
   },
   "category_gaps": [
     {
@@ -342,7 +342,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 1341,
+      "stars_snapshot": 1343,
       "created_at": "2026-08-22T17:11:05Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -708,6 +708,34 @@
       "description": "开源 AI 口播视频剪辑导演 Skill | Bilingual AI video director for talking-head editing, B-roll, captions and delivery."
     },
     {
+      "id": "puntorigen/avatar-skills",
+      "name": "puntorigen/avatar-skills",
+      "repo_url": "https://github.com/puntorigen/avatar-skills",
+      "category": "avatar",
+      "also_in": [],
+      "hits": [
+        {
+          "category": "avatar",
+          "kind": "s1",
+          "rank": 17,
+          "raw_file": "raw/0007.json"
+        }
+      ],
+      "review_flag": [],
+      "status": "not_checked",
+      "note": "超出检查名额或预算",
+      "stars_snapshot": 5,
+      "created_at": "2026-07-09T22:27:35Z",
+      "exclusion_lapsed": false,
+      "releases_truncated": false,
+      "license": {
+        "spdx_id": "MIT",
+        "class": "permissive",
+        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
+      },
+      "description": "Cloud-based agent skills for creating AI avatar talking-head videos and short-form reels (skills.sh format)"
+    },
+    {
       "id": "alkata-ai/tag-demos",
       "name": "ALKATA-AI/TAG-Demos",
       "repo_url": "https://github.com/ALKATA-AI/TAG-Demos",
@@ -717,7 +745,7 @@
         {
           "category": "avatar",
           "kind": "s1",
-          "rank": 17,
+          "rank": 18,
           "raw_file": "raw/0007.json"
         }
       ],
@@ -745,7 +773,7 @@
         {
           "category": "avatar",
           "kind": "s1",
-          "rank": 18,
+          "rank": 19,
           "raw_file": "raw/0007.json"
         }
       ],
@@ -762,34 +790,6 @@
         "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
       "description": "[ECCV 2026] 💬 Conversational Human Audio-Visual Talking Dialogue Generation"
-    },
-    {
-      "id": "theinfluencecompany/realtime-avatar-sdk",
-      "name": "theinfluencecompany/realtime-avatar-sdk",
-      "repo_url": "https://github.com/theinfluencecompany/realtime-avatar-sdk",
-      "category": "avatar",
-      "also_in": [],
-      "hits": [
-        {
-          "category": "avatar",
-          "kind": "s1",
-          "rank": 19,
-          "raw_file": "raw/0007.json"
-        }
-      ],
-      "review_flag": [],
-      "status": "not_checked",
-      "note": "超出检查名额或预算",
-      "stars_snapshot": 4,
-      "created_at": "2026-08-24T12:08:39Z",
-      "exclusion_lapsed": false,
-      "releases_truncated": false,
-      "license": {
-        "spdx_id": "MIT",
-        "class": "permissive",
-        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
-      },
-      "description": "Live voice and video characters you can interrupt. Full-duplex realtime avatars for web, React and React Native."
     },
     {
       "id": "yikang329-droid/kaipai-talking-head-skill",
@@ -932,34 +932,6 @@
       "description": "Live streaming wraith for the Aiphish platform"
     },
     {
-      "id": "beatra-ai/talking-avatar-video-skill",
-      "name": "beatra-ai/talking-avatar-video-skill",
-      "repo_url": "https://github.com/beatra-ai/talking-avatar-video-skill",
-      "category": "avatar",
-      "also_in": [],
-      "hits": [
-        {
-          "category": "avatar",
-          "kind": "s2",
-          "rank": 8,
-          "raw_file": "raw/0008.json"
-        }
-      ],
-      "review_flag": [],
-      "status": "not_checked",
-      "note": "超出检查名额或预算",
-      "stars_snapshot": 1,
-      "created_at": "2026-09-16T15:29:41Z",
-      "exclusion_lapsed": false,
-      "releases_truncated": false,
-      "license": {
-        "spdx_id": "MIT-0",
-        "class": "unknown",
-        "adoption_note": "许可待核实（GitHub未识别或未声明），不得视为可商用。模型权重与服务条款未核查"
-      },
-      "description": "Talking avatar video agent skill for Claude Code, Codex & OpenClaw: turn one portrait and a script or voice track into an AI presenter video for explainers, lessons, and product messages. 数字人口播视频 · 照片说话"
-    },
-    {
       "id": "zinan92/park-koubo-workflow",
       "name": "zinan92/park-koubo-workflow",
       "repo_url": "https://github.com/zinan92/park-koubo-workflow",
@@ -969,7 +941,7 @@
         {
           "category": "avatar",
           "kind": "s2",
-          "rank": 9,
+          "rank": 8,
           "raw_file": "raw/0008.json"
         }
       ],
@@ -986,6 +958,34 @@
         "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
       "description": "口播视频导演与 14 步 Workflow Router。in 剪映粗剪 + SRT → out Hook + 正文视觉 + Final Video；三个人工审批门。"
+    },
+    {
+      "id": "beatra-ai/talking-avatar-video-skill",
+      "name": "beatra-ai/talking-avatar-video-skill",
+      "repo_url": "https://github.com/beatra-ai/talking-avatar-video-skill",
+      "category": "avatar",
+      "also_in": [],
+      "hits": [
+        {
+          "category": "avatar",
+          "kind": "s2",
+          "rank": 9,
+          "raw_file": "raw/0008.json"
+        }
+      ],
+      "review_flag": [],
+      "status": "not_checked",
+      "note": "超出检查名额或预算",
+      "stars_snapshot": 1,
+      "created_at": "2026-09-16T15:29:41Z",
+      "exclusion_lapsed": false,
+      "releases_truncated": false,
+      "license": {
+        "spdx_id": "MIT-0",
+        "class": "unknown",
+        "adoption_note": "许可待核实（GitHub未识别或未声明），不得视为可商用。模型权重与服务条款未核查"
+      },
+      "description": "Talking avatar video agent skill for Claude Code, Codex & OpenClaw: turn one portrait and a script or voice track into an AI presenter video for explainers, lessons, and product messages. 数字人口播视频 · 照片说话"
     },
     {
       "id": "kedreamix/awesome-talking-head-synthesis",
@@ -1042,7 +1042,7 @@
       "review_flag": [],
       "status": "qualified",
       "note": "",
-      "stars_snapshot": 77130,
+      "stars_snapshot": 77135,
       "created_at": "2023-11-29T16:50:09Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1098,7 +1098,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 34640,
+      "stars_snapshot": 34641,
       "created_at": "2022-05-30T16:04:02Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1126,7 +1126,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 28327,
+      "stars_snapshot": 28329,
       "created_at": "2022-08-17T01:04:27Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1294,7 +1294,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 7023,
+      "stars_snapshot": 7024,
       "created_at": "2025-09-11T00:34:43Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1406,7 +1406,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 3062,
+      "stars_snapshot": 3063,
       "created_at": "2025-06-01T08:19:38Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1434,7 +1434,7 @@
       "review_flag": [],
       "status": "qualified",
       "note": "",
-      "stars_snapshot": 479,
+      "stars_snapshot": 480,
       "created_at": "2026-09-02T11:54:57Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1554,7 +1554,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 39,
+      "stars_snapshot": 40,
       "created_at": "2026-09-05T15:23:52Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1585,7 +1585,7 @@
       ],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 13534,
+      "stars_snapshot": 13535,
       "created_at": "2025-11-23T07:17:48Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1825,7 +1825,7 @@
       "review_flag": [],
       "status": "qualified",
       "note": "",
-      "stars_snapshot": 128018,
+      "stars_snapshot": 128021,
       "created_at": "2024-03-11T02:57:34Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1853,7 +1853,7 @@
       "review_flag": [],
       "status": "qualified",
       "note": "",
-      "stars_snapshot": 51582,
+      "stars_snapshot": 51596,
       "created_at": "2026-04-09T21:40:26Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1881,7 +1881,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 38269,
+      "stars_snapshot": 38270,
       "created_at": "2025-09-16T03:41:49Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1993,7 +1993,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 15075,
+      "stars_snapshot": 15076,
       "created_at": "2022-09-01T05:47:33Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2301,7 +2301,7 @@
       "review_flag": [],
       "status": "qualified",
       "note": "",
-      "stars_snapshot": 791,
+      "stars_snapshot": 795,
       "created_at": "2026-09-26T10:10:41Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2357,7 +2357,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 304,
+      "stars_snapshot": 305,
       "created_at": "2026-09-25T15:09:54Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2596,7 +2596,7 @@
       "review_flag": [],
       "status": "checked_no_event",
       "note": "窗口内无正式发布、预发布或新建",
-      "stars_snapshot": 62249,
+      "stars_snapshot": 62256,
       "created_at": "2026-03-29T15:23:22Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2652,7 +2652,7 @@
       "review_flag": [],
       "status": "checked_no_event",
       "note": "窗口内无正式发布、预发布或新建",
-      "stars_snapshot": 29534,
+      "stars_snapshot": 29537,
       "created_at": "2023-05-09T14:12:37Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2680,7 +2680,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 18736,
+      "stars_snapshot": 18754,
       "created_at": "2026-07-29T18:49:19Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2862,7 +2862,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 2229,
+      "stars_snapshot": 2228,
       "created_at": "2026-09-08T17:19:54Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -3114,7 +3114,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 111,
+      "stars_snapshot": 112,
       "created_at": "2026-09-12T15:55:04Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -3334,7 +3334,7 @@
       ],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 1588,
+      "stars_snapshot": 1587,
       "created_at": "2026-08-26T16:23:56Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -3427,7 +3427,7 @@
       "category": "speech",
       "also_in": [],
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-      "stars_snapshot": 128018,
+      "stars_snapshot": 128021,
       "license": {
         "spdx_id": "MIT",
         "class": "permissive",
@@ -3443,7 +3443,7 @@
         "source_sha256": "091f101f158b7c10b01a5a5dbaa2cdf41e5c9ffc4a8c3370cf71e29508e21008",
         "excerpt": "English | 中文\n\n Highlights \n\n- Added word-by-word subtitles and a pop-up spring animation, with independent controls for display mode and animation in the WebUI.\n- Added preset background music selection with in-browser audio preview, so you can listen before generating a video.\n- Added native pauses to scripts with Azure TTS V1 (Edge TTS): use `[pause: 2s]` or `[停顿: 2s]` to insert silence while keeping narration and subtitles aligned.\n- Added Kokoro and VoxCPM TTS providers. Kokoro supports a self-hosted OpenAI-compatible service and automatically loads the server's voice list.\n- Added Claude ",
         "short_notes": false,
-        "raw_file": "data/runs/20261002T085220Z/raw/0021.json"
+        "raw_file": "data/runs/20261002T093816Z/raw/0021.json"
       },
       "other_events": [
         {
@@ -3484,7 +3484,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7",
-            "raw_file": "data/runs/20261002T085220Z/raw/0021.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0021.json",
             "before": "…urbo/compare/v1.3.6...v1.3.7) --- <h2 id=\"cn-v1.3.7\">重点更新</h2> - 新增逐词字幕和弹跳出现动画，WebUI 可分别选择字幕显示模式与动画效果。 - 新增预设背景音乐选择与浏览器内试听，生成视频前即可确认配乐效果。 - ",
             "after": " - 新增 Kokoro 和 VoxCPM 配音服务。Kokoro 支持自托管的 OpenAI 兼容服务，并自动读取服务端音色列表。 - 新增通过已认证 Claude 订阅使用的 Claude Code 大模型服务，提供专用 Docker 部署文件；同时新增 OpenAI 兼容的…"
           },
@@ -3494,7 +3494,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7",
-            "raw_file": "data/runs/20261002T085220Z/raw/0021.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0021.json",
             "before": "…l Changelog**: [v1.3.6...v1.3.7](https://github.com/harry0703/MoneyPrinterTurbo/compare/v1.3.6...v1.3.7) --- <h2 id=\"cn-v1.3.7\">重点更新</h2> - ",
             "after": " - 新增预设背景音乐选择与浏览器内试听，生成视频前即可确认配乐效果。 - 新增 Azure TTS V1（Edge TTS）脚本停顿支持：使用 `[停顿: 2s]` 或 `[pause: 2s]` 插入静音，并同步调整配音与字幕时间轴。 - 新增 Kokoro 和 VoxCPM…"
           },
@@ -3504,7 +3504,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7",
-            "raw_file": "data/runs/20261002T085220Z/raw/0021.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0021.json",
             "before": "…补齐新设置与提示的多语言文案。 ## 修复与改进 - 优化字幕动画渲染，同步缩放字幕画面与透明蒙版，避免字幕出现时产生黑色轮廓。 - 完善 Kokoro 音色读取与音频处理：服务暂时不可用时保留原有音色选择，替换文件前校验生成音频。 - 增加停顿标签校验，改进分段配音与字幕同步；",
             "after": " - 完善 `NaN`、无穷大等非有限语速值的处理。 - 修复项目路径包含空格时 WebUI 启动脚本的端口检查，并修正 Colab notebook 的缺失导入和仓库路径。 - FFmpeg 拼接期间增加定期日志，便于判断长时间处理状态和排查问题。 - 素材缓存清理支持回收写入…"
           },
@@ -3514,7 +3514,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7",
-            "raw_file": "data/runs/20261002T085220Z/raw/0021.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0021.json",
             "before": "…rks best with Azure TTS V1 (Edge TTS) or Whisper; providers without word-level timestamps may display phrases or whole sentences instead. - ",
             "after": " - Kokoro requires a separately running compatible TTS service. Claude Code requires its CLI and subscription authentication; selecting eith…"
           },
@@ -3524,7 +3524,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7",
-            "raw_file": "data/runs/20261002T085220Z/raw/0021.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0021.json",
             "before": "… Windows one-click package in release Assets. ## Usage and Upgrade Notes - Subtitle defaults remain **sentence display with no animation**. ",
             "after": " - Script pause tags are supported only with Azure TTS V1 (Edge TTS), with individual pauses from **0.1 to 10 seconds**. - Kokoro requires a…"
           },
@@ -3534,7 +3534,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7",
-            "raw_file": "data/runs/20261002T085220Z/raw/0021.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0021.json",
             "before": "…M 配音服务。Kokoro 支持自托管的 OpenAI 兼容服务，并自动读取服务端音色列表。 - 新增通过已认证 Claude 订阅使用的 Claude Code 大模型服务，提供专用 Docker 部署文件；同时新增 OpenAI 兼容的 API Route 大模型服务。 - ",
             "after": " - 减少同一任务批量生成多个视频时的素材重复，适用于 Pexels、Pixabay、Coverr 和本地文件；素材不足而发生复用时会给出提示。 - Upload-Post 新增 YouTube“是否面向儿童”受众设置。 - 新增阿塞拜疆语 WebUI 翻译，并补齐新设置与提示的…"
           },
@@ -3544,7 +3544,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7",
-            "raw_file": "data/runs/20261002T085220Z/raw/0021.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0021.json",
             "before": "… 可分别选择字幕显示模式与动画效果。 - 新增预设背景音乐选择与浏览器内试听，生成视频前即可确认配乐效果。 - 新增 Azure TTS V1（Edge TTS）脚本停顿支持：使用 `[停顿: 2s]` 或 `[pause: 2s]` 插入静音，并同步调整配音与字幕时间轴。 - ",
             "after": "Kokoro 支持自托管的 OpenAI 兼容服务，并自动读取服务端音色列表。 - 新增通过已认证 Claude 订阅使用的 Claude Code 大模型服务，提供专用 Docker 部署文件；同时新增 OpenAI 兼容的 API Route 大模型服务。 - 优化胜算云视频…"
           },
@@ -3554,7 +3554,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7",
-            "raw_file": "data/runs/20261002T085220Z/raw/0021.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0021.json",
             "before": "…e Colab notebook. - Added periodic log messages while FFmpeg concatenation is running, making long-running processing easier to diagnose. - ",
             "after": " - Updated the agent helper to support `openai_image` and recognize `claude_code` as a keyless LLM provider. - Synced the documented Edge TT…"
           },
@@ -3564,7 +3564,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7",
-            "raw_file": "data/runs/20261002T085220Z/raw/0021.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0021.json",
             "before": "…/github.com/harry0703/MoneyPrinterTurbo/compare/v1.3.6...v1.3.7) --- <h2 id=\"cn-v1.3.7\">重点更新</h2> - 新增逐词字幕和弹跳出现动画，WebUI 可分别选择字幕显示模式与动画效果。 - ",
             "after": " - 新增 Azure TTS V1（Edge TTS）脚本停顿支持：使用 `[停顿: 2s]` 或 `[pause: 2s]` 插入静音，并同步调整配音与字幕时间轴。 - 新增 Kokoro 和 VoxCPM 配音服务。Kokoro 支持自托管的 OpenAI 兼容服务，并自动…"
           }
@@ -3669,7 +3669,7 @@
       "category": "speech",
       "also_in": [],
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "stars_snapshot": 51582,
+      "stars_snapshot": 51596,
       "license": {
         "spdx_id": "AGPL-3.0",
         "class": "network_copyleft",
@@ -3685,7 +3685,7 @@
         "source_sha256": "b6524a08a07d1f5eb5200f078b5383bf64a7cb129853bf18e0b9a809e0b19315",
         "excerpt": "**VoiceStudio now talks to your other tools.** Answer Twilio phone calls in a saved voice, and connect Claude Code, Cursor, Codex CLI and the OpenAI Agents SDK to VoiceStudio with copyable setup that works, including in Docker, where MCP previously returned HTTP 405. Integration cards now say plainly which ones work with VoiceStudio and which are external links.\n\nThis release also lets you replace a saved clone's reference sample, clones long reference clips on OmniVoice, finishes long audiobook chapters on 8 GB GPUs, and keeps rendered chapters through a power-off or data-folder move.\n\n**Down",
         "short_notes": false,
-        "raw_file": "data/runs/20261002T085220Z/raw/0022.json"
+        "raw_file": "data/runs/20261002T093816Z/raw/0022.json"
       },
       "other_events": [
         {
@@ -3758,7 +3758,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.6",
-            "raw_file": "data/runs/20261002T085220Z/raw/0022.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0022.json",
             "before": "…cript of the whole clip (#2281) - Speaker diarisation uses Lightning 2.6.6, which blocks code execution from a crafted checkpoint (#2296) - ",
             "after": " — thanks @Tran-Van-Hieu! - On Windows, one reset connection no longer leaves the backend running but unreachable (#2276) — thanks @ialexbon…"
           },
@@ -3768,7 +3768,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.6",
-            "raw_file": "data/runs/20261002T085220Z/raw/0022.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0022.json",
             "before": "…egments follow OpenAI's schema (#2290) - OpenAI-compatible routes return errors in OpenAI's format, with 400 for invalid requests (#2290) - ",
             "after": " — thanks @castlecreati! - An audiobook chapter-cache miss now logs which input changed since the cached render (#2279) - MCP clients pointe…"
           },
@@ -3778,7 +3778,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.6",
-            "raw_file": "data/runs/20261002T085220Z/raw/0022.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0022.json",
             "before": "…md). **Highlights** - Answer Twilio phone calls with a greeting in a saved voice; off by default, with a local phone-quality test (#2291) - ",
             "after": " - Replace a saved clone's reference sample, and clone from references longer than 20 s on OmniVoice (#2282, #2281) — thanks @Cengokill! - L…"
           },
@@ -3788,7 +3788,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.6",
-            "raw_file": "data/runs/20261002T085220Z/raw/0022.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0022.json",
             "before": "…-quality test (#2291) - Claude Code, Cursor, Codex CLI and the OpenAI Agents SDK connect to VoiceStudio with working setup (#2289, #2290) - ",
             "after": " — thanks @Cengokill! - Long audiobook chapters finish on 8 GB GPUs and survive a power-off or data-folder move (#2287, #2279) — thanks @Tra…"
           },
@@ -3798,7 +3798,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.6",
-            "raw_file": "data/runs/20261002T085220Z/raw/0022.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0022.json",
             "before": "…dates. See the [installation guide](https://github.com/debpalash/VoiceStudio/blob/v0.5.6/docs/install/troubleshooting.md). **Highlights** - ",
             "after": ", with a local phone-quality test (#2291) - Claude Code, Cursor, Codex CLI and the OpenAI Agents SDK connect to VoiceStudio with working set…"
           },
@@ -3808,7 +3808,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.6",
-            "raw_file": "data/runs/20261002T085220Z/raw/0022.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0022.json",
             "before": "…v0.5.6/docs/electron-migration.md). Tauri v0.5.3 remains the final Tauri release; its updater cannot install Electron. **Installer trust:** ",
             "after": " Windows/macOS may show trust warnings. macOS automatic updates are unverified; use manual installer updates. See the [installation guide](h…"
           }
@@ -3915,7 +3915,7 @@
       "category": "image",
       "also_in": [],
       "description": "🏯 Claude Code / Codex skill — transform Chinese architecture, cultural places & travel photos into art-directed editorial posters with GPT Image. 中国古建筑与在地文化照片 → 艺术指导海报",
-      "stars_snapshot": 479,
+      "stars_snapshot": 480,
       "license": {
         "spdx_id": null,
         "class": "unknown",
@@ -3931,7 +3931,7 @@
         "source_sha256": "0ee527bb263ec541c21a60905818f5f5e04212b1db3b083bd409f6214c3f063e",
         "excerpt": "# Yingzao · 营造\n\n把你拍下的建筑、街巷、店铺、器物与地方食物，转成真正经过艺术指导的编辑海报——不是给照片套滤镜，也不是把标题贴在空白处。\n\nYingzao 会先读照片的构图与身份，再选择一张兼容的主导参考，设计中文展示字与图文空间关系，最后把原图、参考与稀疏排版垫图一起交给图像模型完成整体重绘。主体处理、主动色场、地域材质和文字遮挡发生在同一个视觉世界里。\n\n## 30 秒开始\n\n```bash\nnpx skills add https://github.com/op7418/guizang-yingzao-skill --skill yingzao\n```\n\n安装后，在支持 Skills 与图像生成的 Agent 中直接说：\n\n```text\n用 $yingzao 把这张大同古城的照片做成一张 3:4 编辑海报。\n地点与标题你根据我提供的信息决定，不需要原图对照拼图。\n```\n\n也可以把下面这段话发给你的 Agent，让它自行完成安装：\n\n```text\n请运行 `npx skills add https://github.com/op7418/guizang-yingzao-skill --skill yingzao` 安装 Yingzao。\n安装完成后读取它的 SKILL.md，并先运行依赖检查；不要把仓库克隆到某个特定 Agent 的私有目录。\n```\n\n#",
         "short_notes": false,
-        "raw_file": "data/runs/20261002T085220Z/raw/0018.json"
+        "raw_file": "data/runs/20261002T093816Z/raw/0018.json"
       },
       "other_events": [],
       "newer_unreviewed": [],
@@ -3959,7 +3959,7 @@
             "field": "description",
             "field_label": "仓库简介",
             "url": "https://github.com/op7418/guizang-yingzao-skill",
-            "raw_file": "data/runs/20261002T085220Z/raw/0004.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0004.json",
             "before": "🏯 ",
             "after": " 中国古建筑与在地文化照片 → 艺术指导海报"
           },
@@ -3969,7 +3969,7 @@
             "field": "source_text",
             "field_label": "README",
             "url": "https://github.com/op7418/guizang-yingzao-skill",
-            "raw_file": "data/runs/20261002T085220Z/raw/0018.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0018.json",
             "before": "![Yingzao 作品展示](./yingzao/assets/readme-hero.webp) # Yingzao · 营造 把你拍下的建筑、街巷、店铺、器物与地方食物，转成真正经过艺术指导的编辑海报——不是给照片套滤镜，也不是把标题贴在空白处。 ",
             "after": "主体处理、主动色场、地域材质和文字遮挡发生在同一个视觉世界里。 ## 30 秒开始 ```bash npx skills add https://github.com/op7418/guizang-yingzao-skill --skill yingzao ``` 安装后，在支持…"
           },
@@ -3979,7 +3979,7 @@
             "field": "source_text",
             "field_label": "README",
             "url": "https://github.com/op7418/guizang-yingzao-skill",
-            "raw_file": "data/runs/20261002T085220Z/raw/0018.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0018.json",
             "before": "…yingzao` 安装 Yingzao。 安装完成后读取它的 SKILL.md，并先运行依赖检查；不要把仓库克隆到某个特定 Agent 的私有目录。 ``` ## 它会做什么 - 识别照片是正立面、仰视、对角、框景、局部构件还是环境叙事，并只修复一个真正影响画面的构图问题。 - ",
             "after": " - 在看参考图之前先提出主体、背景、图文互动与排版动作四域命题，避免参考越多、结果越平庸。 - 从内置 Recipe 与真实参考图中选择兼容方向，不把几十条风格词机械串进提示词。 - 设计展示字的宽窄、重心、笔画对比、收笔、字腔、节奏与表面媒介；小字可使用另一常规字族建立层级。…"
           },
@@ -3989,7 +3989,7 @@
             "field": "source_text",
             "field_label": "README",
             "url": "https://github.com/op7418/guizang-yingzao-skill",
-            "raw_file": "data/runs/20261002T085220Z/raw/0018.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0018.json",
             "before": "…比、收笔、字腔、节奏与表面媒介；小字可使用另一常规字族建立层级。 - 把主体语义抠取、移位、分区上材质，并让真实轮廓与标题、色形发生遮挡、共边或负形咬合。 - 多图“合一”时提取各图主体，在共享透视、光向、接触阴影和边缘语言中重建一个场景；只有明确要求组照时才保留照片矩形。 - ",
             "after": " ## 使用示例 ```text 用 $yingzao 做一张善化寺藻井海报。主体必须突出，文字不能侵入藻井核心纹样；你决定版式。 ``` ```text 用 $yingzao 把这五张同一家茶食店的夜景和食物融合成一张横版海报。 不要做五宫格，要像一个共同场景。 ``` ```…"
           }
@@ -4094,7 +4094,7 @@
         "source_sha256": "eeab41d8662c9d25675977eb8f5226e59531c004a7a636236a69a5c1cf063591",
         "excerpt": "# 🎉 LocalAI 4.10.0 Release! 🚀\n\nLocalAI 4.10.0 is out!\n\nTwenty-eight days and 280 pull requests. The work landed on three fronts: operating a fleet, feeding it models from private sources, and fixing the backends you depend on. A fleet operations dashboard replaces the flat node list with cluster-wide health, capacity, running models, and bulk lifecycle actions. A credentials file lets one `credentials.yaml` authenticate OCI registries, galleries and direct downloads without scattering tokens across environment variables. And `local-ai benchmark` measures end-to-end latency and throughput from ",
         "short_notes": false,
-        "raw_file": "data/runs/20261002T085220Z/raw/0016.json"
+        "raw_file": "data/runs/20261002T093816Z/raw/0016.json"
       },
       "other_events": [],
       "newer_unreviewed": [],
@@ -4122,7 +4122,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/mudler/LocalAI/releases/tag/v4.10.0",
-            "raw_file": "data/runs/20261002T085220Z/raw/0016.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0016.json",
             "before": "…warmup and measured runs, with table and JSON output, redirect blocking, and API-key redaction. - 🔧 **vllm-cpp LoRA fusion at load time** - ",
             "after": " - 🌍 **Environment variables per model** - an `env:` map in model config injects variables into the backend process environment, so `CUDA_VI…"
           },
@@ -4132,7 +4132,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/mudler/LocalAI/releases/tag/v4.10.0",
-            "raw_file": "data/runs/20261002T085220Z/raw/0016.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0016.json",
             "before": "…ated K8s secret mounts take effect without restart, and full masking in logs and error messages. - 📏 **`local-ai benchmark` CLI command** - ",
             "after": " Reports min/mean/max latency and completion tokens/sec across warmup and measured runs, with table and JSON output, redirect blocking, and …"
           },
@@ -4142,7 +4142,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/mudler/LocalAI/releases/tag/v4.10.0",
-            "raw_file": "data/runs/20261002T085220Z/raw/0016.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0016.json",
             "before": "…ies)` across measured runs. It is `nil`/`N/A` if any sample omits `completion_tokens` from the response usage, or if total latency is zero. ",
             "after": "; it is an end-to-end client benchmark covering HTTP transport, queueing, prompt processing, generation and parse. The HTTP client refuses r…"
           },
@@ -4152,7 +4152,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/mudler/LocalAI/releases/tag/v4.10.0",
-            "raw_file": "data/runs/20261002T085220Z/raw/0016.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0016.json",
             "before": "… DiT weights at load. One generic path serves both LTX2.5 and MiniMax-H3, since the engine auto-detects the DiT family from the checkpoint. ",
             "after": " Runtime prompt-activated LoRA (punica-style `<lora:name:strength>`) is out of scope and tracked separately. > 🔗 PRs: #12082 ### 🌍 Environme…"
           },
@@ -4162,7 +4162,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/mudler/LocalAI/releases/tag/v4.10.0",
-            "raw_file": "data/runs/20261002T085220Z/raw/0016.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0016.json",
             "before": "…ed from content. Distributed mode gained seven stabilisation fixes across staging, liveness, virtual models and the control-plane database. ",
             "after": ", `enable_thinking=false` is now honoured across every text backend, and Apple M5 no longer SIGSEGVs at startup. **Highlights:** - 📊 **Fleet…"
           },
@@ -4172,7 +4172,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/mudler/LocalAI/releases/tag/v4.10.0",
-            "raw_file": "data/runs/20261002T085220Z/raw/0016.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0016.json",
             "before": "…equests. The work landed on three fronts: operating a fleet, feeding it models from private sources, and fixing the backends you depend on. ",
             "after": " A credentials file lets one `credentials.yaml` authenticate OCI registries, galleries and direct downloads without scattering tokens across…"
           },
@@ -4182,7 +4182,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/mudler/LocalAI/releases/tag/v4.10.0",
-            "raw_file": "data/runs/20261002T085220Z/raw/0016.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0016.json",
             "before": "…n. A fleet operations dashboard replaces the flat node list with cluster-wide health, capacity, running models, and bulk lifecycle actions. ",
             "after": " And `local-ai benchmark` measures end-to-end latency and throughput from the CLI. The ds4 backend had four fixes that together make it reli…"
           }
@@ -4282,7 +4282,7 @@
         "speech"
       ],
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4, MiniMax-H3, Gemma 4, FLUX and more.",
-      "stars_snapshot": 77130,
+      "stars_snapshot": 77135,
       "license": {
         "spdx_id": "Apache-2.0",
         "class": "permissive",
@@ -4298,7 +4298,7 @@
         "source_sha256": "8d1d0d4db8958ef2f7a1ff74e9c63513fb228b960e906767394ef23876165b76",
         "excerpt": "This release brings faster navigation, shareable run settings, and clearer errors to Unsloth Desktop. It also 4x speeds up Laya decisions, expands hosted Decision API support, and keeps NVFP4, INT4, and MXFP4 checkpoints in 4-bit during LoRA training.\n\n## Highlights\n\n- **Command palette** on Cmd/Ctrl+P. Also, you can now share your GGUF model's run settings\n- **Laya decisions up to 4.1x faster**, plus connections to TypeSafe and other hosted providers\n- **Clearer errors** that explain failed loads and generations, with a View logs button\n- **NVFP4 LoRA with 45% lower peak memory** on Qwen3.8-2",
         "short_notes": false,
-        "raw_file": "data/runs/20261002T085220Z/raw/0015.json"
+        "raw_file": "data/runs/20261002T093816Z/raw/0015.json"
       },
       "other_events": [
         {
@@ -4470,7 +4470,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.902-beta",
-            "raw_file": "data/runs/20261002T085220Z/raw/0015.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0015.json",
             "before": "…ng inputs run at about the same speed. - Laya loads in about 9 s instead of 17 s and needs about half the peak host RAM. ## Image + video - ",
             "after": " - Qwen-Image-2.1 renders 1536x1536 images up to 3.6x faster on a Radeon 8060S. ## Training + models - Fine-tune T5, T5Gemma, BART, Marian a…"
           },
@@ -4480,7 +4480,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.902-beta",
-            "raw_file": "data/runs/20261002T085220Z/raw/0015.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0015.json",
             "before": "…eak host RAM. ## Image + video - Image models keep INT8 or FP8 when offloading. On a 10 GiB-capped B200, Z-Image takes 2.3 s, not 38.4 s. - ",
             "after": " ## Training + models - Fine-tune T5, T5Gemma, BART, Marian and other text encoder-decoders with `FastModel`. - The new `unsloth eval` comma…"
           },
@@ -4490,7 +4490,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.902-beta",
-            "raw_file": "data/runs/20261002T085220Z/raw/0015.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0015.json",
             "before": "… a loaded model needs about as much memory as its 4-bit checkpoint. - [Qwen3.8-27B-NVFP4](https://huggingface.co/unsloth/Qwen3.8-27B-NVFP4) ",
             "after": " - Dense compressed-tensors INT4 checkpoints train as published on NVIDIA GPUs. Qwen3-8B w4a16 peaks at 8.5 GB, not 18.8 GB, on a B200. - Ki…"
           },
@@ -4500,7 +4500,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.902-beta",
-            "raw_file": "data/runs/20261002T085220Z/raw/0015.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0015.json",
             "before": "…nections to TypeSafe and other hosted providers - **Clearer errors** that explain failed loads and generations, with a View logs button - **",
             "after": "** on Qwen3.8-27B-NVFP4 - **INT4 + MXFP4 checkpoints stay packed** during LoRA, including Kimi-K2.7-Code and gpt-oss ## Desktop + chat - **C…"
           },
@@ -4510,7 +4510,7 @@
             "field": "source_text",
             "field_label": "版本说明",
             "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.902-beta",
-            "raw_file": "data/runs/20261002T085220Z/raw/0015.json",
+            "raw_file": "data/runs/20261002T093816Z/raw/0015.json",
             "before": "…F model's run settings - **Laya decisions up to 4.1x faster**, plus connections to TypeSafe and other hosted providers - **Clearer errors** ",
             "after": " - **NVFP4 LoRA with 45% lower peak memory** on Qwen3.8-27B-NVFP4 - **INT4 + MXFP4 checkpoints stay packed** during LoRA, including Kimi-K2.…"
           }
@@ -4725,7 +4725,7 @@
       "repo_url": "https://github.com/lemomo-ai/lemo-opuscar",
       "category": "speech",
       "description": "43 film styles, each a reusable style prompt plus a short film made entirely in code by Claude Opus 5.5. Pick a style, bring your own story, and let your agent direct. | Opus5.5 x 43 种影片风格：风格提示词 + 纯代码样片 + 导演与技术指南",
-      "stars_snapshot": 791,
+      "stars_snapshot": 795,
       "review_flag": [],
       "event": {
         "event_id": "397208183",
@@ -4772,7 +4772,7 @@
   ],
   "dropped_decisions": [],
   "changes_since_previous": {
-    "previous_run_id": "20261002T022921Z",
+    "previous_run_id": "20261002T085220Z",
     "removed": [],
     "added": []
   },
@@ -5092,8 +5092,8 @@
   },
   "priority_basis": "按“与出海创作流程的相关度 × 能否离线、低成本验证”排序：前两项共同支撑末尾行动建议，故标“先看”；第 3 项只借鉴流程；第 4 项仅在自部署特定两个模型时相关；第 5 项数字为项目方数据，仅作复测线索。不按 Stars 多少排序，也不把五项归为同一趋势。",
   "diff": {
-    "from_run": "20261002T022921Z",
-    "to_run": "20261002T085220Z",
+    "from_run": "20261002T085220Z",
+    "to_run": "20261002T093816Z",
     "has_previous": true,
     "projects": {
       "harry0703/moneyprinterturbo": {
