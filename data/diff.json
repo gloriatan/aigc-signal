@@ -1,19 +1,17 @@
 {
-  "from_run": "20261117T084624Z",
-  "to_run": "20261120T080005Z",
+  "from_run": "20261120T080005Z",
+  "to_run": "20261124T103849Z",
   "has_previous": true,
   "projects": {},
   "removed": [],
   "pending_new": [
-    "PedroMarinhoDev/ComfyUI-LongCat-Avatar",
-    "huawei-csl/MACaQ",
-    "threerocks/article2media"
+    "social-media-skills/video-editing-skill"
   ],
   "summary": {
     "new": 0,
     "version": 0,
     "removed": 0,
-    "pending_new": 3,
+    "pending_new": 1,
     "changed": 0
   }
 }
