@@ -1,0 +1,10 @@
+{
+ "url": "https://api.github.com/repos/huawei-csl/MACaQ/releases?per_page=30",
+ "fetched_at": "2026-11-27T09:23:51Z",
+ "http_status": 200,
+ "rate_limit": {
+  "remaining": "4989",
+  "reset": "1795775026"
+ },
+ "body": []
+}

@@ -1,0 +1,10 @@
+{
+ "url": "https://api.github.com/repos/antgroup/echomimic_v2/releases?per_page=30",
+ "fetched_at": "2026-11-27T09:23:55Z",
+ "http_status": 200,
+ "rate_limit": {
+  "remaining": "4980",
+  "reset": "1795775026"
+ },
+ "body": []
+}

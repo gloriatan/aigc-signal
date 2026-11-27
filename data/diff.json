@@ -1,11 +1,11 @@
 {
-  "from_run": "20261120T080005Z",
-  "to_run": "20261124T103849Z",
+  "from_run": "20261124T103849Z",
+  "to_run": "20261127T092326Z",
   "has_previous": true,
   "projects": {},
   "removed": [],
   "pending_new": [
-    "social-media-skills/video-editing-skill"
+    "lipku/LiveTalking"
   ],
   "summary": {
     "new": 0,
