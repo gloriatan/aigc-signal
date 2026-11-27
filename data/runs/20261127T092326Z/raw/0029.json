@@ -1,0 +1,53 @@
+{
+ "url": "https://api.github.com/repos/social-media-skills/video-editing-skill/releases?per_page=30",
+ "fetched_at": "2026-11-27T09:23:55Z",
+ "http_status": 200,
+ "rate_limit": {
+  "remaining": "4979",
+  "reset": "1795775026"
+ },
+ "body": [
+  {
+   "url": "https://api.github.com/repos/social-media-skills/video-editing-skill/releases/428902177",
+   "assets_url": "https://api.github.com/repos/social-media-skills/video-editing-skill/releases/428902177/assets",
+   "upload_url": "https://uploads.github.com/repos/social-media-skills/video-editing-skill/releases/428902177/assets{?name,label}",
+   "html_url": "https://github.com/social-media-skills/video-editing-skill/releases/tag/v1.0.0",
+   "id": 428902177,
+   "author": {
+    "login": "frankheijdenrijk",
+    "id": 134009983,
+    "node_id": "U_kgDOB_zUfw",
+    "avatar_url": "https://avatars.githubusercontent.com/u/134009983?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/frankheijdenrijk",
+    "html_url": "https://github.com/frankheijdenrijk",
+    "followers_url": "https://api.github.com/users/frankheijdenrijk/followers",
+    "following_url": "https://api.github.com/users/frankheijdenrijk/following{/other_user}",
+    "gists_url": "https://api.github.com/users/frankheijdenrijk/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/frankheijdenrijk/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/frankheijdenrijk/subscriptions",
+    "organizations_url": "https://api.github.com/users/frankheijdenrijk/orgs",
+    "repos_url": "https://api.github.com/users/frankheijdenrijk/repos",
+    "events_url": "https://api.github.com/users/frankheijdenrijk/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/frankheijdenrijk/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "node_id": "RE_kwDOVc5LQM4ZkIch",
+   "tag_name": "v1.0.0",
+   "target_commitish": "main",
+   "name": "v1.0.0",
+   "draft": false,
+   "immutable": false,
+   "prerelease": false,
+   "created_at": "2026-10-30T09:51:48Z",
+   "updated_at": "2026-10-30T10:30:35Z",
+   "published_at": "2026-10-30T10:30:35Z",
+   "assets": [],
+   "tarball_url": "https://api.github.com/repos/social-media-skills/video-editing-skill/tarball/v1.0.0",
+   "zipball_url": "https://api.github.com/repos/social-media-skills/video-editing-skill/zipball/v1.0.0",
+   "body": "Video Editing Skill v1.0.0, the first release.\n\n- Edits a talking-head video (YouTube video, course lesson, product demo, video podcast, vlog) from a word-level transcript and posts it after you approve.\n- `scripts/check_setup.py` reports Python, ffmpeg, Pillow and transcription routes, with the install command for Mac, Windows or Linux.\n- `scripts/transcribe.py` writes word timestamps from an existing SRT or VTT (`--from`), Groq (`GROQ_API_KEY`), OpenAI (`OPENAI_API_KEY`) or local faster-whisper, with a prompt that keeps fillers in the transcript and `--terms` for names and jargon. Outputs `transcript.txt` (one timestamped line per sentence) and `transcript.json` (every word with timings).\n- `scripts/edit_video.py --plan` writes `edit-plan.md` without rendering: the new length, time removed inside the talking versus long gaps, cards, opening and ending, the pace in words per minute, every removal over a second with its reason and words, and possible retakes.\n- Cuts pauses (shrunk to a natural beat, not to zero), fillers (um, uh, uhm, umm, er, erm, ah, hmm; \"mm hmm\" stays), opt-in habit words (`extra_fillers`), stutters (under 0.25 s apart, no comma, never deliberate repeats like \"very very\"), retakes (cue phrases and unfinished restarts, keeping the last take), sounds the transcript missed, and agent-chosen `cut` ranges with reasons. Two finished sentences that start the same way are listed as possible retakes, never cut automatically. `keep` ranges are never cut.\n- `replace` in `edit.json` fixes misheard names in the captions.\n- Three styles: `youtube` (0.5 s pause limit, removals under 0.4 s skipped, 1.1x punch-ins, -14 LUFS), `tight` (0.3 s, 0.25 s, 1.15x, -14 LUFS) and `podcast` (0.8 s, 0.6 s, no punch-ins, -16 LUFS).\n- Cut edges placed by ear (moved to where the sound actually stops and starts, never into a word) and by eye (title cards and shot changes cut cleanly).\n- Frame-exact rendering: edges on the frame grid, pieces trimmed and joined in one ffmpeg pass per group, 4 ms fades, and a duration check that warns if sound and picture drift by more than a frame.\n- Punch-ins at every cut that removed a second or more, otherwise only after 4 s on the same framing; never at a cut onto a new shot or on a title card. Eyes level, capped at 1.2x.\n- Audio: gain to a working level, high-pass, noise reduction set from the measured room noise (skipped in quiet rooms), gentle compression, a limiter with -2 dB of headroom, and one linear gain to -14 LUFS.\n- Writes `captions.srt` (2 lines of 42 characters at most, 1 to 7 seconds each, no line break after a small word or inside a name), `chapters.txt` moved to the edited timeline, `cuts.jpg` (frames either side of the biggest cuts), `edit-report.md` and `manifest.json`. Optional burned captions at 4.2% of frame height (drawn with Pillow, so any ffmpeg build works; on by default for vertical) and a 1080x1920 vertical version.\n- Warns when the pace passes 190 words per minute or more than 45% of the video is removed.\n- CI transcribes, plans and renders a test video on Ubuntu, Windows and macOS.\n- Posts through the WoopSocial MCP: upload sessions (`scripts/upload_parts.py`), a YouTube post with title, privacy and chapters in the description, validation, and a confirmation before anything goes out. Reads results back after a week.\n- A worked example in `examples/nasa-interview/` on a public-domain NASA interview: 6:39 to 5:57 (11% shorter, 12 cuts, -14 LUFS, 7 chapters), question cards kept and misheard names fixed with `replace` (courtesy of NASA, not endorsed by NASA).\n\n**Claude Code:** `npx skills add social-media-skills/video-editing-skill -g -a claude-code -y`\n\n**OpenClaw:** `openclaw skills install @social-media-skills/video-editing-skill`\n\n**GitHub CLI:** `gh skill install social-media-skills/video-editing-skill video-editing-skill`\n\n**Gemini CLI:** `gemini extensions install https://github.com/social-media-skills/video-editing-skill`\n\nRequires Python 3.8+, ffmpeg and Pillow, and an agent that can run ffmpeg on your machine.\n\nMaintained by Frank Heijdenrijk and the team behind WoopSocial ([woopsocial.com](https://woopsocial.com/?utm_source=video-editing-skill&utm_medium=github-release)).\n"
+  }
+ ]
+}
