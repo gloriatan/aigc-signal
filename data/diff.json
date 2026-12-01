@@ -1,17 +1,19 @@
 {
-  "from_run": "20261124T103849Z",
-  "to_run": "20261127T092326Z",
+  "from_run": "20261127T092326Z",
+  "to_run": "20261201T165816Z",
   "has_previous": true,
   "projects": {},
   "removed": [],
   "pending_new": [
-    "lipku/LiveTalking"
+    "johnrobinsn/avatarforcing-mlx",
+    "Anil-matcha/Open-Generative-AI",
+    "fujc683/seedance-2-5-flash-free-tier"
   ],
   "summary": {
     "new": 0,
     "version": 0,
     "removed": 0,
-    "pending_new": 1,
+    "pending_new": 3,
     "changed": 0
   }
 }
