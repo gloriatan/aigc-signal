@@ -1,0 +1,27 @@
+{
+ "url": "https://api.github.com/repos/fujc683/seedance-2-5-flash-free-tier/readme",
+ "fetched_at": "2026-12-01T16:58:40Z",
+ "http_status": 200,
+ "rate_limit": {
+  "remaining": "4994",
+  "reset": "1796147918"
+ },
+ "body": {
+  "name": "README.md",
+  "path": "README.md",
+  "sha": "8c845ead338e7de3875a30da4a9f484b2870c52c",
+  "size": 1786,
+  "url": "https://api.github.com/repos/fujc683/seedance-2-5-flash-free-tier/contents/README.md?ref=main",
+  "html_url": "https://github.com/fujc683/seedance-2-5-flash-free-tier/blob/main/README.md",
+  "git_url": "https://api.github.com/repos/fujc683/seedance-2-5-flash-free-tier/git/blobs/8c845ead338e7de3875a30da4a9f484b2870c52c",
+  "download_url": "https://raw.githubusercontent.com/fujc683/seedance-2-5-flash-free-tier/main/README.md",
+  "type": "file",
+  "content": "PGEgaHJlZj0iaHR0cHM6Ly9nb2xhLmFwaW1hcnQuYWkvay1ydE5ocGEiPjxp\nbWcgc3JjPSJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vZnVq\nYzY4My9hd2Vzb21lLXNlZWRhbmNlLTItNS1mbGFzaC1wcm9tcHRzL21haW4v\nYmFubmVyLmpwZyIgYWx0PSJTZWVkYW5jZSAyLjUgRmxhc2giIHdpZHRoPSIx\nMDAlIiAvPjwvYT4KCiMgU2VlZGFuY2UgMi41IEZsYXNoIEZyZWUgQ3JlZGl0\ncyDigJQgaG93IG1hbnkgc2Vjb25kcyB5b3UgZ2V0Cgo+IEhvdyBmcmVlIGNy\nZWRpdHMgY29udmVydCB0byBzZWNvbmRzIG9mIFNlZWRhbmNlIDIuNSBGbGFz\naCB2aWRlbywgYW5kIGhvdyBub3QgdG8gd2FzdGUgdGhlbS4KClshW0F3ZXNv\nbWVdKGh0dHBzOi8vYXdlc29tZS5yZS9iYWRnZS5zdmcpXShodHRwczovL2dp\ndGh1Yi5jb20vc2luZHJlc29yaHVzL2F3ZXNvbWUpIFshW0xpY2Vuc2U6IEND\nIEJZIDQuMF0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9MaWNlbnNl\nLUNDJTIwQlklMjA0LjAtbGlnaHRncmV5LnN2ZyldKExJQ0VOU0UpCgoqKlvw\nn5GJIFRyeSBTZWVkYW5jZSAyLjUgRmxhc2ggb24gQVBJTWFydF0oaHR0cHM6\nLy9nb2xhLmFwaW1hcnQuYWkvay1ydE5ocGEpKioKCmBodHRwczovL2dvbGEu\nYXBpbWFydC5haS9rLXJ0TmhwYWAKClvwn5KwIFByaWNpbmddKGh0dHBzOi8v\nZ29sYS5hcGltYXJ0LmFpL2sta1RPd0NLKSDCtyBb8J+UkSBHZXQgYW4gQVBJ\nIGtleV0oaHR0cHM6Ly9nb2xhLmFwaW1hcnQuYWkvay1hdDdGYnopCgotLS0K\nCiMjIEZyZWUgY3JlZGl0cyDihpIgc2Vjb25kcyBvZiB2aWRlbwoKQXQgdGhl\nIG1lYXN1cmVkIDcyMHAgcmF0ZSAoJDAuMTQzL3MpOgoKfCBGcmVlIGNyZWRp\ndHMgfCA3MjBwIHZpZGVvIHlvdSBjYW4gbWFrZSB8CnwtLS06fC0tLTp8Cnwg\nJDEgfCB+NyBzZWNvbmRzIHwKfCAkNSB8IH4zNSBzZWNvbmRzIHwKfCAkMTAg\nfCB+NzAgc2Vjb25kcyB8CgpBdCA0ODBwICh+JDAuMTEvcykgdGhlIHNhbWUg\nY3JlZGl0cyBidXkgfjMwJSBtb3JlIHJ1bnRpbWUuCgojIyBXaGF0IGNvc3Rz\nIGNyZWRpdHMKCnwgQWN0aW9uIHwgQmlsbGVkPyB8CnwtLS18LS0tfAp8IFRl\neHQg4oaSIHZpZGVvIHwgeWVzLCBwZXIgb3V0cHV0IHNlY29uZCB8CnwgUmVm\nZXJlbmNlIGltYWdlIHVwbG9hZCB8IG5vIHwKfCBSZWZlcmVuY2UgdmlkZW8g\nfCB5ZXMsICoqc2VwYXJhdGUgaGlnaGVyIHJhdGUqKiB8CnwgRmFpbGVkIHRh\nc2sgfCBubyAocmVmdW5kZWQpIHwKfCBSZS1kb3dubG9hZGluZyB0aGUgTVA0\nIHwgbm8gKFVSTCB2YWxpZCA3MmgpIHwKCiMjIEhvdyBub3QgdG8gYnVybiBj\ncmVkaXRzCgoxLiAqKkRyYWZ0IGF0IDQ4MHAsIGZpbmlzaCBhdCA3MjBwKiog\n4oCUIGhhbHZlcyBpdGVyYXRpb24gY29zdAoyLiBLZWVwIGBkdXJhdGlvbmAg\nYXQgNCB3aGlsZSBleHBlcmltZW50aW5nCjMuIERvIG5vdCByZXN1Ym1pdCBv\nbiB0aW1lb3V0OyBwb2xsIHRoZSBgdGFza19pZGAgaW5zdGVhZAo0LiBEb3du\nbG9hZCB0aGUgTVA0IGltbWVkaWF0ZWx5IOKAlCB0aGUgVVJMIGV4cGlyZXMg\naW4gNzIgaG91cnMKCi0tLQoKIyMgUmVsYXRlZAoKLSBQcm9tcHQgbGlicmFy\neTogW2F3ZXNvbWUtc2VlZGFuY2UtMi01LWZsYXNoLXByb21wdHNdKGh0dHBz\nOi8vZ2l0aHViLmNvbS9mdWpjNjgzL2F3ZXNvbWUtc2VlZGFuY2UtMi01LWZs\nYXNoLXByb21wdHMpCi0gT3RoZXIgdmlkZW8gbW9kZWxzOiBbYWxsIGNvbGxl\nY3Rpb25zXShodHRwczovL2dpdGh1Yi5jb20vZnVqYzY4Mz90YWI9cmVwb3Np\ndG9yaWVzKQoKIyMgTGljZW5zZQoKQ0MgQlkgNC4wCg==\n",
+  "encoding": "base64",
+  "_links": {
+   "self": "https://api.github.com/repos/fujc683/seedance-2-5-flash-free-tier/contents/README.md?ref=main",
+   "git": "https://api.github.com/repos/fujc683/seedance-2-5-flash-free-tier/git/blobs/8c845ead338e7de3875a30da4a9f484b2870c52c",
+   "html": "https://github.com/fujc683/seedance-2-5-flash-free-tier/blob/main/README.md"
+  }
+ }
+}

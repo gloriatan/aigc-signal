@@ -1,0 +1,10 @@
+{
+ "url": "https://api.github.com/repos/fujc683/seedance-2-5-flash-free-tier/releases?per_page=30",
+ "fetched_at": "2026-12-01T16:58:39Z",
+ "http_status": 200,
+ "rate_limit": {
+  "remaining": "4995",
+  "reset": "1796147918"
+ },
+ "body": []
+}

@@ -1,11 +1,11 @@
 {
   "meta": {
     "schema_version": "1",
-    "run_id": "20261127T092326Z",
-    "as_of": "2026-11-27T09:23:26Z",
-    "window_start": "2026-10-28T09:23:26Z",
-    "window_end": "2026-11-27T09:23:26Z",
-    "generated_at": "2026-11-27T09:23:56Z",
+    "run_id": "20261201T165816Z",
+    "as_of": "2026-12-01T16:58:16Z",
+    "window_start": "2026-11-01T16:58:16Z",
+    "window_end": "2026-12-01T16:58:16Z",
+    "generated_at": "2026-12-01T16:58:49Z",
     "mode": "refresh",
     "run_status": "complete",
     "config_version": "3",
@@ -69,8 +69,8 @@
         "s2": "ok"
       },
       "candidates": 30,
-      "qualified": 2,
-      "checked_no_event": 2,
+      "qualified": 3,
+      "checked_no_event": 1,
       "manually_excluded": 0,
       "not_checked": 26,
       "check_failed": 0,
@@ -113,11 +113,11 @@
         "s1": "ok",
         "s2": "ok"
       },
-      "candidates": 25,
+      "candidates": 24,
       "qualified": 3,
       "checked_no_event": 1,
       "manually_excluded": 0,
-      "not_checked": 21,
+      "not_checked": 20,
       "check_failed": 0,
       "search_failed": false
     }
@@ -127,10 +127,10 @@
       {
         "category": "video",
         "kind": "s1",
-        "query": "topic:text-to-video pushed:>=2026-10-28 archived:false fork:false",
+        "query": "topic:text-to-video pushed:>=2026-11-01 archived:false fork:false",
         "sort": "stars",
         "outcome": "ok",
-        "total_count": 810,
+        "total_count": 848,
         "returned": 20,
         "incomplete_results": false,
         "raw_file": "raw/0001.json",
@@ -139,10 +139,10 @@
       {
         "category": "video",
         "kind": "s2",
-        "query": "topic:text-to-video created:>=2026-10-28 archived:false fork:false",
+        "query": "topic:text-to-video created:>=2026-11-01 archived:false fork:false",
         "sort": "stars",
         "outcome": "ok",
-        "total_count": 343,
+        "total_count": 357,
         "returned": 10,
         "incomplete_results": false,
         "raw_file": "raw/0002.json",
@@ -151,10 +151,10 @@
       {
         "category": "image",
         "kind": "s1",
-        "query": "topic:image-generation pushed:>=2026-10-28 archived:false fork:false",
+        "query": "topic:image-generation pushed:>=2026-11-01 archived:false fork:false",
         "sort": "stars",
         "outcome": "ok",
-        "total_count": 2563,
+        "total_count": 2572,
         "returned": 20,
         "incomplete_results": false,
         "raw_file": "raw/0003.json",
@@ -163,7 +163,7 @@
       {
         "category": "image",
         "kind": "s2",
-        "query": "topic:image-generation created:>=2026-10-28 archived:false fork:false",
+        "query": "topic:image-generation created:>=2026-11-01 archived:false fork:false",
         "sort": "stars",
         "outcome": "ok",
         "total_count": 973,
@@ -175,10 +175,10 @@
       {
         "category": "speech",
         "kind": "s1",
-        "query": "topic:text-to-speech pushed:>=2026-10-28 archived:false fork:false",
+        "query": "topic:text-to-speech pushed:>=2026-11-01 archived:false fork:false",
         "sort": "stars",
         "outcome": "ok",
-        "total_count": 4297,
+        "total_count": 4320,
         "returned": 20,
         "incomplete_results": false,
         "raw_file": "raw/0005.json",
@@ -187,10 +187,10 @@
       {
         "category": "speech",
         "kind": "s2",
-        "query": "topic:text-to-speech created:>=2026-10-28 archived:false fork:false",
+        "query": "topic:text-to-speech created:>=2026-11-01 archived:false fork:false",
         "sort": "stars",
         "outcome": "ok",
-        "total_count": 1827,
+        "total_count": 1828,
         "returned": 10,
         "incomplete_results": false,
         "raw_file": "raw/0006.json",
@@ -199,10 +199,10 @@
       {
         "category": "avatar",
         "kind": "s1",
-        "query": "topic:talking-head pushed:>=2026-10-28 archived:false fork:false",
+        "query": "topic:talking-head pushed:>=2026-11-01 archived:false fork:false",
         "sort": "stars",
         "outcome": "ok",
-        "total_count": 112,
+        "total_count": 118,
         "returned": 20,
         "incomplete_results": false,
         "raw_file": "raw/0007.json",
@@ -211,24 +211,24 @@
       {
         "category": "avatar",
         "kind": "s2",
-        "query": "topic:talking-head created:>=2026-10-28 archived:false fork:false",
+        "query": "topic:talking-head created:>=2026-11-01 archived:false fork:false",
         "sort": "stars",
         "outcome": "ok",
-        "total_count": 61,
+        "total_count": 69,
         "returned": 10,
         "incomplete_results": false,
         "raw_file": "raw/0008.json",
         "truncated": true
       }
     ],
-    "raw_dir": "data/runs/20261127T092326Z/raw"
+    "raw_dir": "data/runs/20261201T165816Z/raw"
   },
   "category_gaps": [
     {
       "category": "video",
       "label": "视频",
       "related": [],
-      "text": "检索分类“视频”下本期无正式精选：检查4个，2个窗口内无正式发布、预发布或新建，2个有事件但待核查，另有26个未检查。按能力标签，本期也没有精选项目涉及视频。"
+      "text": "检索分类“视频”下本期无正式精选：检查4个，1个窗口内无正式发布、预发布或新建，3个有事件但待核查，另有26个未检查。按能力标签，本期也没有精选项目涉及视频。"
     },
     {
       "category": "image",
@@ -246,7 +246,7 @@
       "category": "avatar",
       "label": "数字人",
       "related": [],
-      "text": "检索分类“数字人”下本期无正式精选：检查4个，1个窗口内无正式发布、预发布或新建，3个有事件但待核查，另有21个未检查。按能力标签，本期也没有精选项目涉及数字人。"
+      "text": "检索分类“数字人”下本期无正式精选：检查4个，1个窗口内无正式发布、预发布或新建，3个有事件但待核查，另有20个未检查。按能力标签，本期也没有精选项目涉及数字人。"
     }
   ],
   "candidates": [
@@ -267,7 +267,7 @@
       "review_flag": [],
       "status": "qualified",
       "note": "",
-      "stars_snapshot": 11361,
+      "stars_snapshot": 11553,
       "created_at": "2023-12-19T01:32:46Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -295,7 +295,7 @@
       "review_flag": [],
       "status": "checked_no_event",
       "note": "窗口内无正式发布、预发布或新建",
-      "stars_snapshot": 4684,
+      "stars_snapshot": 4691,
       "created_at": "2024-11-20T08:35:35Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -323,7 +323,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 4339,
+      "stars_snapshot": 4341,
       "created_at": "2024-07-03T04:06:35Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -351,7 +351,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 2565,
+      "stars_snapshot": 2633,
       "created_at": "2026-08-22T17:11:05Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -379,7 +379,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 2085,
+      "stars_snapshot": 2112,
       "created_at": "2026-04-18T15:00:11Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -407,7 +407,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 1714,
+      "stars_snapshot": 1727,
       "created_at": "2023-08-14T10:59:50Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -435,7 +435,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 807,
+      "stars_snapshot": 1004,
       "created_at": "2026-09-24T02:02:11Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -463,7 +463,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 588,
+      "stars_snapshot": 591,
       "created_at": "2025-11-30T08:19:24Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -475,9 +475,9 @@
       "description": "🎭 AI Avatar / digital human platform — upload a photo, clone a voice, talk to any face in real time with lip-sync video. Open-source, self-hosted. Claude · Whisper · Chatterbox · MuseTalk."
     },
     {
-      "id": "yeje-cpu/seecut",
-      "name": "YeJe-cpu/SeeCut",
-      "repo_url": "https://github.com/YeJe-cpu/SeeCut",
+      "id": "openspline/openspline",
+      "name": "openspline/openspline",
+      "repo_url": "https://github.com/openspline/openspline",
       "category": "avatar",
       "also_in": [],
       "hits": [
@@ -491,21 +491,21 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 493,
-      "created_at": "2026-09-25T11:48:27Z",
+      "stars_snapshot": 451,
+      "created_at": "2026-09-29T18:34:01Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
-        "spdx_id": "NOASSERTION",
-        "class": "unknown",
-        "adoption_note": "许可待核实（GitHub未识别或未声明），不得视为可商用。模型权重与服务条款未核查"
+        "spdx_id": "MIT",
+        "class": "permissive",
+        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
-      "description": "An AI editor that watches its own cut: talking-head / AI-avatar video → auto-edited short video. 网感口播精剪：数字人/真人口播 → AI 自动精剪成网感动效短视频 → 可选剪映分层草稿"
+      "description": "Give a face to your voice AI in 5 lines of code. Generate realtime avatar video connected to your voice AI locally"
     },
     {
-      "id": "openspline/openspline",
-      "name": "openspline/openspline",
-      "repo_url": "https://github.com/openspline/openspline",
+      "id": "cathrynlavery/yap-studio",
+      "name": "cathrynlavery/yap-studio",
+      "repo_url": "https://github.com/cathrynlavery/yap-studio",
       "category": "avatar",
       "also_in": [],
       "hits": [
@@ -519,16 +519,16 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 442,
-      "created_at": "2026-09-29T18:34:01Z",
+      "stars_snapshot": 81,
+      "created_at": "2026-10-21T15:52:51Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
-        "spdx_id": "MIT",
+        "spdx_id": "Apache-2.0",
         "class": "permissive",
         "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
-      "description": "Give a face to your voice AI in 5 lines of code. Generate realtime avatar video connected to your voice AI locally"
+      "description": "The video editor you never have to learn. An agent in Claude Code edits your videos on your Mac, and you leave notes from your phone."
     },
     {
       "id": "cclank/lanshu-infinite-stream-koubo",
@@ -565,34 +565,6 @@
       "description": "一套母片，持续出片。Agent 驱动的无限流数字人口播 Skill：素材复用、多风格剪辑、可见片段口型与音轨锁定。"
     },
     {
-      "id": "cathrynlavery/yap-studio",
-      "name": "cathrynlavery/yap-studio",
-      "repo_url": "https://github.com/cathrynlavery/yap-studio",
-      "category": "avatar",
-      "also_in": [],
-      "hits": [
-        {
-          "category": "avatar",
-          "kind": "s1",
-          "rank": 13,
-          "raw_file": "raw/0007.json"
-        }
-      ],
-      "review_flag": [],
-      "status": "not_checked",
-      "note": "超出检查名额或预算",
-      "stars_snapshot": 71,
-      "created_at": "2026-10-21T15:52:51Z",
-      "exclusion_lapsed": false,
-      "releases_truncated": false,
-      "license": {
-        "spdx_id": "Apache-2.0",
-        "class": "permissive",
-        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
-      },
-      "description": "The video editor you never have to learn. An agent in Claude Code edits your videos on your Mac, and you leave notes from your phone."
-    },
-    {
       "id": "kyutai-labs/aura",
       "name": "kyutai-labs/aura",
       "repo_url": "https://github.com/kyutai-labs/aura",
@@ -602,7 +574,7 @@
         {
           "category": "avatar",
           "kind": "s1",
-          "rank": 14,
+          "rank": 13,
           "raw_file": "raw/0007.json"
         },
         {
@@ -615,7 +587,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 58,
+      "stars_snapshot": 68,
       "created_at": "2026-11-19T23:33:57Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -627,6 +599,74 @@
       "description": "AURA is a 1.3B speech-to-video generative model that runs in real time on a single H100 GPU at 576px resolution."
     },
     {
+      "id": "johnrobinsn/avatarvoice",
+      "name": "johnrobinsn/AvatarVoice",
+      "repo_url": "https://github.com/johnrobinsn/AvatarVoice",
+      "category": "avatar",
+      "also_in": [],
+      "hits": [
+        {
+          "category": "avatar",
+          "kind": "s1",
+          "rank": 14,
+          "raw_file": "raw/0007.json"
+        },
+        {
+          "category": "avatar",
+          "kind": "s2",
+          "rank": 2,
+          "raw_file": "raw/0008.json"
+        }
+      ],
+      "review_flag": [],
+      "status": "not_checked",
+      "note": "超出检查名额或预算",
+      "stars_snapshot": 68,
+      "created_at": "2026-11-16T16:24:12Z",
+      "exclusion_lapsed": false,
+      "releases_truncated": false,
+      "license": {
+        "spdx_id": null,
+        "class": "unknown",
+        "adoption_note": "许可待核实（GitHub未识别或未声明），不得视为可商用。模型权重与服务条款未核查"
+      },
+      "description": "Real-time voice chat with a lip-synced diffusion head-avatar (AvatarForcing). WebRTC server, VAD/STT/LLM/TTS loop, and a streaming infrastructure that keeps the model running indefinitely on one GPU."
+    },
+    {
+      "id": "walkskysu/digital-human-koubo-comfyui",
+      "name": "walkskysu/digital-human-koubo-comfyui",
+      "repo_url": "https://github.com/walkskysu/digital-human-koubo-comfyui",
+      "category": "avatar",
+      "also_in": [],
+      "hits": [
+        {
+          "category": "avatar",
+          "kind": "s1",
+          "rank": 15,
+          "raw_file": "raw/0007.json"
+        },
+        {
+          "category": "avatar",
+          "kind": "s2",
+          "rank": 3,
+          "raw_file": "raw/0008.json"
+        }
+      ],
+      "review_flag": [],
+      "status": "not_checked",
+      "note": "超出检查名额或预算",
+      "stars_snapshot": 45,
+      "created_at": "2026-11-11T12:37:48Z",
+      "exclusion_lapsed": false,
+      "releases_truncated": false,
+      "license": {
+        "spdx_id": "MIT",
+        "class": "permissive",
+        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
+      },
+      "description": "一张照片生成 AI 数字人口播：本地 ComfyUI 全流程（Qwen3-TTS 克隆声音 + MiniMax H3 对口型 + Qwen Image + Music 3），不花积分；5 种剪辑风格 + 48 个博主级包装组件。AI digital-human talking-head videos from one photo, generated locally with ComfyUI (Qwen3-TTS + MiniMax H3 lip sync), no credits. Agent skill for Claude Code / Codex / OpenClaw / WorkBuddy …"
+    },
+    {
       "id": "microsoft/vcd",
       "name": "microsoft/VCD",
       "repo_url": "https://github.com/microsoft/VCD",
@@ -636,7 +676,7 @@
         {
           "category": "avatar",
           "kind": "s1",
-          "rank": 15,
+          "rank": 16,
           "raw_file": "raw/0007.json"
         }
       ],
@@ -655,40 +695,6 @@
       "description": "The Video Conferencing Dataset (VCD) to evaluate video codecs for video conferencing."
     },
     {
-      "id": "walkskysu/digital-human-koubo-comfyui",
-      "name": "walkskysu/digital-human-koubo-comfyui",
-      "repo_url": "https://github.com/walkskysu/digital-human-koubo-comfyui",
-      "category": "avatar",
-      "also_in": [],
-      "hits": [
-        {
-          "category": "avatar",
-          "kind": "s1",
-          "rank": 16,
-          "raw_file": "raw/0007.json"
-        },
-        {
-          "category": "avatar",
-          "kind": "s2",
-          "rank": 2,
-          "raw_file": "raw/0008.json"
-        }
-      ],
-      "review_flag": [],
-      "status": "not_checked",
-      "note": "超出检查名额或预算",
-      "stars_snapshot": 42,
-      "created_at": "2026-11-11T12:37:48Z",
-      "exclusion_lapsed": false,
-      "releases_truncated": false,
-      "license": {
-        "spdx_id": "MIT",
-        "class": "permissive",
-        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
-      },
-      "description": "一张照片生成 AI 数字人口播：本地 ComfyUI 全流程（Qwen3-TTS 克隆声音 + MiniMax H3 对口型 + Qwen Image + Music 3），不花积分；5 种剪辑风格 + 48 个博主级包装组件。AI digital-human talking-head videos from one photo, generated locally with ComfyUI (Qwen3-TTS + MiniMax H3 lip sync), no credits. Agent skill for Claude Code / Codex / OpenClaw / WorkBuddy …"
-    },
-    {
       "id": "marvtub/takes-public",
       "name": "marvtub/takes-public",
       "repo_url": "https://github.com/marvtub/takes-public",
@@ -705,7 +711,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 42,
+      "stars_snapshot": 43,
       "created_at": "2026-10-04T19:04:07Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -717,9 +723,9 @@
       "description": "Takes for Mac records talking-head videos that Claude Code, Codex, or pi can edit through the built-in Takes MCP server. Free and open source, with a voice-following teleprompter, camera and screen recording, and agent-drafted scripts and social posts. Apple silicon, macOS 15+. Shared as is."
     },
     {
-      "id": "johnrobinsn/avatarvoice",
-      "name": "johnrobinsn/AvatarVoice",
-      "repo_url": "https://github.com/johnrobinsn/AvatarVoice",
+      "id": "naomimetzger/cookbook",
+      "name": "naomimetzger/cookbook",
+      "repo_url": "https://github.com/naomimetzger/cookbook",
       "category": "avatar",
       "also_in": [],
       "hits": [
@@ -732,23 +738,23 @@
         {
           "category": "avatar",
           "kind": "s2",
-          "rank": 3,
+          "rank": 4,
           "raw_file": "raw/0008.json"
         }
       ],
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 40,
-      "created_at": "2026-11-16T16:24:12Z",
+      "stars_snapshot": 38,
+      "created_at": "2026-11-06T08:09:59Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
-        "spdx_id": null,
+        "spdx_id": "NOASSERTION",
         "class": "unknown",
         "adoption_note": "许可待核实（GitHub未识别或未声明），不得视为可商用。模型权重与服务条款未核查"
       },
-      "description": "Real-time voice chat with a lip-synced diffusion head-avatar (AvatarForcing). WebRTC server, VAD/STT/LLM/TTS loop, and a streaming infrastructure that keeps the model running indefinitely on one GPU."
+      "description": "10 free editing recipes for Claude Code and Codex. Tasteful talking-head edits, one effect at a time: a still first, and it only renders on your yes."
     },
     {
       "id": "pedromarinhodev/comfyui-longcat-avatar",
@@ -766,14 +772,14 @@
         {
           "category": "avatar",
           "kind": "s2",
-          "rank": 4,
+          "rank": 5,
           "raw_file": "raw/0008.json"
         }
       ],
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 25,
+      "stars_snapshot": 27,
       "created_at": "2026-11-19T08:43:25Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -785,32 +791,32 @@
       "description": "LongCat-Video-Avatar 1.6 natively in ComfyUI: talking video from a start image, a prompt and speech, as long as the speech."
     },
     {
-      "id": "social-media-skills/video-editing-skill",
-      "name": "social-media-skills/video-editing-skill",
-      "repo_url": "https://github.com/social-media-skills/video-editing-skill",
+      "id": "johnrobinsn/avatarforcing-mlx",
+      "name": "johnrobinsn/avatarforcing-mlx",
+      "repo_url": "https://github.com/johnrobinsn/avatarforcing-mlx",
       "category": "avatar",
       "also_in": [],
       "hits": [
         {
           "category": "avatar",
           "kind": "s2",
-          "rank": 5,
+          "rank": 6,
           "raw_file": "raw/0008.json"
         }
       ],
       "review_flag": [],
       "status": "qualified",
       "note": "",
-      "stars_snapshot": 14,
-      "created_at": "2026-10-30T10:30:27Z",
+      "stars_snapshot": 10,
+      "created_at": "2026-11-19T19:54:05Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
-        "spdx_id": "MIT",
-        "class": "permissive",
-        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
+        "spdx_id": "NOASSERTION",
+        "class": "unknown",
+        "adoption_note": "许可待核实（GitHub未识别或未声明），不得视为可商用。模型权重与服务条款未核查"
       },
-      "description": "Video editing skill, free: Claude Code, Codex, Cursor and OpenClaw edit talking-head videos: cut silences, ums and retakes, punch-ins, clean audio, captions, chapters. Mac, Windows, Linux."
+      "description": "AvatarForcing (CVPR 2026) real-time talking-head avatars on Apple Silicon — MLX port of the flow transformer + PyTorch MPS decoder. Non-commercial (CC BY-NC 4.0)."
     },
     {
       "id": "bhavya-gx/fable-vfx",
@@ -822,7 +828,7 @@
         {
           "category": "avatar",
           "kind": "s2",
-          "rank": 6,
+          "rank": 7,
           "raw_file": "raw/0008.json"
         }
       ],
@@ -839,34 +845,6 @@
         "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
       "description": "How a Fable 5.2 talking-head video was made: title behind the head, ocean on a snap, 3D props on the palms, synthesised sfx. Config-driven, runs on your footage."
-    },
-    {
-      "id": "askeditor/ai-video-editing-skills",
-      "name": "AskEditor/ai-video-editing-skills",
-      "repo_url": "https://github.com/AskEditor/ai-video-editing-skills",
-      "category": "avatar",
-      "also_in": [],
-      "hits": [
-        {
-          "category": "avatar",
-          "kind": "s2",
-          "rank": 7,
-          "raw_file": "raw/0008.json"
-        }
-      ],
-      "review_flag": [],
-      "status": "not_checked",
-      "note": "超出检查名额或预算",
-      "stars_snapshot": 9,
-      "created_at": "2026-10-28T16:16:42Z",
-      "exclusion_lapsed": false,
-      "releases_truncated": false,
-      "license": {
-        "spdx_id": "MIT",
-        "class": "permissive",
-        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
-      },
-      "description": "41 free AI video editing skills for Claude Code and Codex: auto captions, cut pauses and retakes, B-roll, words behind you, colour grade, music. Edit Reels, Shorts and TikTok by asking. Runs on your own computer, nothing uploaded."
     },
     {
       "id": "bhavya-gx/video-skills",
@@ -897,9 +875,9 @@
       "description": "Edit a talking-head reel in one prompt. Skills for Codex (GPT-6 Astra) and Claude Code, plus reel templates, fill-in scripts, a review loop, an edit check and a local editor."
     },
     {
-      "id": "johnrobinsn/avatarforcing-mlx",
-      "name": "johnrobinsn/avatarforcing-mlx",
-      "repo_url": "https://github.com/johnrobinsn/avatarforcing-mlx",
+      "id": "wrg32786/aigent-talking-head",
+      "name": "wrg32786/aigent-talking-head",
+      "repo_url": "https://github.com/wrg32786/aigent-talking-head",
       "category": "avatar",
       "also_in": [],
       "hits": [
@@ -913,16 +891,16 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 5,
-      "created_at": "2026-11-19T19:54:05Z",
+      "stars_snapshot": 6,
+      "created_at": "2026-11-09T03:33:04Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
-        "spdx_id": "NOASSERTION",
-        "class": "unknown",
-        "adoption_note": "许可待核实（GitHub未识别或未声明），不得视为可商用。模型权重与服务条款未核查"
+        "spdx_id": "Apache-2.0",
+        "class": "permissive",
+        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
-      "description": "AvatarForcing (CVPR 2026) real-time talking-head avatars on Apple Silicon — MLX port of the flow transformer + PyTorch MPS decoder. Non-commercial (CC BY-NC 4.0)."
+      "description": "Free, open-source talking-head video editor (not an avatar generator). Turn one phone clip of yourself into a captioned vertical reel for TikTok, Reels and Shorts. Runs locally with Whisper and FFmpeg. Your coding agent (Claude Code, Codex, Cursor, Gemini CLI) drives it through skills and an MCP server. Apache-2.0."
     },
     {
       "id": "harlanhong/awesome-talking-head-generation",
@@ -944,7 +922,7 @@
       ],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 1949,
+      "stars_snapshot": 1948,
       "created_at": "2022-01-23T04:21:20Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -974,7 +952,7 @@
       ],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 1570,
+      "stars_snapshot": 1571,
       "created_at": "2023-12-06T13:27:59Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1010,7 +988,7 @@
       "review_flag": [],
       "status": "qualified",
       "note": "",
-      "stars_snapshot": 80333,
+      "stars_snapshot": 80592,
       "created_at": "2023-11-29T16:50:09Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1038,7 +1016,7 @@
       "review_flag": [],
       "status": "qualified",
       "note": "",
-      "stars_snapshot": 50574,
+      "stars_snapshot": 50643,
       "created_at": "2023-03-18T22:58:02Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1066,7 +1044,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 34983,
+      "stars_snapshot": 34994,
       "created_at": "2022-05-30T16:04:02Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1087,14 +1065,14 @@
         {
           "category": "image",
           "kind": "s1",
-          "rank": 5,
+          "rank": 4,
           "raw_file": "raw/0003.json"
         }
       ],
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 29169,
+      "stars_snapshot": 29201,
       "created_at": "2022-08-17T01:04:27Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1115,14 +1093,14 @@
         {
           "category": "image",
           "kind": "s1",
-          "rank": 7,
+          "rank": 6,
           "raw_file": "raw/0003.json"
         }
       ],
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 14560,
+      "stars_snapshot": 14620,
       "created_at": "2024-12-17T01:59:22Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1143,14 +1121,14 @@
         {
           "category": "image",
           "kind": "s1",
-          "rank": 8,
+          "rank": 7,
           "raw_file": "raw/0003.json"
         }
       ],
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 14221,
+      "stars_snapshot": 14232,
       "created_at": "2022-01-27T17:01:04Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1162,34 +1140,6 @@
       "description": "Enlightened library to convert HTML and CSS to SVG"
     },
     {
-      "id": "op7418/guizang-social-card-skill",
-      "name": "op7418/guizang-social-card-skill",
-      "repo_url": "https://github.com/op7418/guizang-social-card-skill",
-      "category": "image",
-      "also_in": [],
-      "hits": [
-        {
-          "category": "image",
-          "kind": "s1",
-          "rank": 11,
-          "raw_file": "raw/0003.json"
-        }
-      ],
-      "review_flag": [],
-      "status": "not_checked",
-      "note": "超出检查名额或预算",
-      "stars_snapshot": 8282,
-      "created_at": "2026-05-27T12:05:05Z",
-      "exclusion_lapsed": false,
-      "releases_truncated": false,
-      "license": {
-        "spdx_id": "AGPL-3.0",
-        "class": "network_copyleft",
-        "adoption_note": "AGPL-3.0：可商用；修改后以网络服务提供时需按AGPL公开对应源码，不等于禁止商用。模型权重与服务条款未核查"
-      },
-      "description": "🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对"
-    },
-    {
       "id": "leejet/stable-diffusion.cpp",
       "name": "leejet/stable-diffusion.cpp",
       "repo_url": "https://github.com/leejet/stable-diffusion.cpp",
@@ -1199,14 +1149,14 @@
         {
           "category": "image",
           "kind": "s1",
-          "rank": 12,
+          "rank": 10,
           "raw_file": "raw/0003.json"
         }
       ],
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 8147,
+      "stars_snapshot": 8174,
       "created_at": "2023-08-13T07:36:51Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1227,14 +1177,14 @@
         {
           "category": "image",
           "kind": "s1",
-          "rank": 13,
+          "rank": 11,
           "raw_file": "raw/0003.json"
         }
       ],
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 7987,
+      "stars_snapshot": 8053,
       "created_at": "2025-09-11T00:34:43Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1255,14 +1205,14 @@
         {
           "category": "image",
           "kind": "s1",
-          "rank": 14,
+          "rank": 12,
           "raw_file": "raw/0003.json"
         }
       ],
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 6725,
+      "stars_snapshot": 6760,
       "created_at": "2026-08-18T13:59:23Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1283,14 +1233,14 @@
         {
           "category": "image",
           "kind": "s1",
-          "rank": 15,
+          "rank": 13,
           "raw_file": "raw/0003.json"
         }
       ],
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 6206,
+      "stars_snapshot": 6237,
       "created_at": "2026-04-22T11:27:21Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1311,14 +1261,14 @@
         {
           "category": "image",
           "kind": "s1",
-          "rank": 16,
+          "rank": 14,
           "raw_file": "raw/0003.json"
         }
       ],
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 4819,
+      "stars_snapshot": 4837,
       "created_at": "2024-06-21T06:24:53Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1339,14 +1289,14 @@
         {
           "category": "image",
           "kind": "s1",
-          "rank": 17,
+          "rank": 15,
           "raw_file": "raw/0003.json"
         }
       ],
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 4740,
+      "stars_snapshot": 4832,
       "created_at": "2026-03-24T21:52:47Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1356,6 +1306,62 @@
         "adoption_note": "AGPL-3.0：可商用；修改后以网络服务提供时需按AGPL公开对应源码，不等于禁止商用。模型权重与服务条款未核查"
       },
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required."
+    },
+    {
+      "id": "knplabs/snappy",
+      "name": "KnpLabs/snappy",
+      "repo_url": "https://github.com/KnpLabs/snappy",
+      "category": "image",
+      "also_in": [],
+      "hits": [
+        {
+          "category": "image",
+          "kind": "s1",
+          "rank": 16,
+          "raw_file": "raw/0003.json"
+        }
+      ],
+      "review_flag": [],
+      "status": "not_checked",
+      "note": "超出检查名额或预算",
+      "stars_snapshot": 4470,
+      "created_at": "2010-06-16T13:39:52Z",
+      "exclusion_lapsed": false,
+      "releases_truncated": false,
+      "license": {
+        "spdx_id": "MIT",
+        "class": "permissive",
+        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
+      },
+      "description": "PHP library allowing thumbnail, snapshot or PDF generation from a url or a html page. Wrapper for wkhtmltopdf/wkhtmltoimage"
+    },
+    {
+      "id": "scenario-labs/skills",
+      "name": "scenario-labs/skills",
+      "repo_url": "https://github.com/scenario-labs/skills",
+      "category": "image",
+      "also_in": [],
+      "hits": [
+        {
+          "category": "image",
+          "kind": "s1",
+          "rank": 17,
+          "raw_file": "raw/0003.json"
+        }
+      ],
+      "review_flag": [],
+      "status": "not_checked",
+      "note": "超出检查名额或预算",
+      "stars_snapshot": 4421,
+      "created_at": "2026-08-12T10:08:49Z",
+      "exclusion_lapsed": false,
+      "releases_truncated": false,
+      "license": {
+        "spdx_id": "MIT",
+        "class": "permissive",
+        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
+      },
+      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity."
     },
     {
       "id": "cooksleep/gpt_image_playground",
@@ -1374,7 +1380,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 4148,
+      "stars_snapshot": 4171,
       "created_at": "2026-04-23T20:18:57Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1386,9 +1392,9 @@
       "description": "支持 GPT Image、Gemini（Nano Banana）、Grok 和 Seedream 5.5 的图片生成与编辑工具"
     },
     {
-      "id": "scenario-labs/skills",
-      "name": "scenario-labs/skills",
-      "repo_url": "https://github.com/scenario-labs/skills",
+      "id": "hanaokayuzu/gemini-api",
+      "name": "HanaokaYuzu/Gemini-API",
+      "repo_url": "https://github.com/HanaokaYuzu/Gemini-API",
       "category": "image",
       "also_in": [],
       "hits": [
@@ -1402,16 +1408,16 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 4052,
-      "created_at": "2026-08-12T10:08:49Z",
+      "stars_snapshot": 3874,
+      "created_at": "2024-02-11T05:26:39Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
-        "spdx_id": "MIT",
-        "class": "permissive",
-        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
+        "spdx_id": "AGPL-3.0",
+        "class": "network_copyleft",
+        "adoption_note": "AGPL-3.0：可商用；修改后以网络服务提供时需按AGPL公开对应源码，不等于禁止商用。模型权重与服务条款未核查"
       },
-      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity."
+      "description": "✨ Reverse-engineered Python API for Google Gemini web app"
     },
     {
       "id": "minimax-ai/minimax-h3-image",
@@ -1423,14 +1429,14 @@
         {
           "category": "image",
           "kind": "s2",
-          "rank": 1,
+          "rank": 0,
           "raw_file": "raw/0004.json"
         }
       ],
       "review_flag": [],
       "status": "qualified",
       "note": "",
-      "stars_snapshot": 475,
+      "stars_snapshot": 491,
       "created_at": "2026-11-09T17:11:00Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1451,14 +1457,14 @@
         {
           "category": "image",
           "kind": "s2",
-          "rank": 2,
+          "rank": 1,
           "raw_file": "raw/0004.json"
         }
       ],
       "review_flag": [],
       "status": "qualified",
       "note": "",
-      "stars_snapshot": 399,
+      "stars_snapshot": 403,
       "created_at": "2026-11-10T08:52:22Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1479,14 +1485,14 @@
         {
           "category": "image",
           "kind": "s2",
-          "rank": 3,
+          "rank": 2,
           "raw_file": "raw/0004.json"
         }
       ],
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 276,
+      "stars_snapshot": 342,
       "created_at": "2026-11-16T05:03:11Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1498,9 +1504,37 @@
       "description": "Stop-motion shorts from one line, made with Codex: eight material styles, puppets drawn by an image model and moved frame by frame in code. 一句话，用 Codex 做一支定格动画短片。"
     },
     {
-      "id": "cc4w/adobe-firefly-image-generator",
-      "name": "cc4w/adobe-firefly-image-generator",
-      "repo_url": "https://github.com/cc4w/adobe-firefly-image-generator",
+      "id": "carol-lyh/jeveration",
+      "name": "Carol-lyh/Jeveration",
+      "repo_url": "https://github.com/Carol-lyh/Jeveration",
+      "category": "image",
+      "also_in": [],
+      "hits": [
+        {
+          "category": "image",
+          "kind": "s2",
+          "rank": 3,
+          "raw_file": "raw/0004.json"
+        }
+      ],
+      "review_flag": [],
+      "status": "not_checked",
+      "note": "超出检查名额或预算",
+      "stars_snapshot": 239,
+      "created_at": "2026-11-18T05:29:00Z",
+      "exclusion_lapsed": false,
+      "releases_truncated": false,
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "class": "permissive",
+        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
+      },
+      "description": "[arXiv] Jeveration: System One Models Now Generate. https://arxiv.org/abs/2611.24738"
+    },
+    {
+      "id": "quietbig/image-line-sytrus",
+      "name": "quietbig/image-line-sytrus",
+      "repo_url": "https://github.com/quietbig/image-line-sytrus",
       "category": "image",
       "also_in": [],
       "hits": [
@@ -1514,21 +1548,21 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 200,
-      "created_at": "2026-11-17T23:00:25Z",
+      "stars_snapshot": 227,
+      "created_at": "2026-11-25T19:17:17Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
-        "spdx_id": null,
+        "spdx_id": "NOASSERTION",
         "class": "unknown",
         "adoption_note": "许可待核实（GitHub未识别或未声明），不得视为可商用。模型权重与服务条款未核查"
       },
-      "description": "Adobe Firefly Image Generator: Professional Image Creation"
+      "description": "Image Line Sytrus: hybrid FM and subtractive synthesizer plugin for Windows 10/11, with six-operator FM engine, drawable envelope and LFO curves, per-part effect racks and harmonic oscillator editing for sound design and electronic music production."
     },
     {
-      "id": "carol-lyh/jeveration",
-      "name": "Carol-lyh/Jeveration",
-      "repo_url": "https://github.com/Carol-lyh/Jeveration",
+      "id": "phil-haderer/pxc",
+      "name": "phil-haderer/pxc",
+      "repo_url": "https://github.com/phil-haderer/pxc",
       "category": "image",
       "also_in": [],
       "hits": [
@@ -1542,8 +1576,8 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 179,
-      "created_at": "2026-11-18T05:29:00Z",
+      "stars_snapshot": 217,
+      "created_at": "2026-11-17T11:03:38Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
@@ -1551,12 +1585,12 @@
         "class": "permissive",
         "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
-      "description": "[arXiv] Jeveration: System One Models Now Generate. https://arxiv.org/abs/2611.24738"
+      "description": "Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI models through ComfyUI. Results arrive as new layers. Windows and Linux (tested on Linux Mint)."
     },
     {
-      "id": "nihilist-zio/prompt-library",
-      "name": "Nihilist-ZIO/prompt-library",
-      "repo_url": "https://github.com/Nihilist-ZIO/prompt-library",
+      "id": "rotejin/keshin2d",
+      "name": "rotejin/Keshin2D",
+      "repo_url": "https://github.com/rotejin/Keshin2D",
       "category": "image",
       "also_in": [],
       "hits": [
@@ -1570,8 +1604,8 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 169,
-      "created_at": "2026-11-04T14:15:11Z",
+      "stars_snapshot": 213,
+      "created_at": "2026-11-25T13:19:07Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
@@ -1579,12 +1613,12 @@
         "class": "permissive",
         "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
-      "description": "95 条 AI 图像 / 视频提示词库，六大类，含 Excel 总表与入库脚本"
+      "description": "キャラクターの絵をブラウザで動かす 2D アバター。絵 1 枚から、自分のキャラクターのモデルも作れます"
     },
     {
-      "id": "aribk7/revana-js",
-      "name": "Aribk7/revana-js",
-      "repo_url": "https://github.com/Aribk7/revana-js",
+      "id": "nihilist-zio/prompt-library",
+      "name": "Nihilist-ZIO/prompt-library",
+      "repo_url": "https://github.com/Nihilist-ZIO/prompt-library",
       "category": "image",
       "also_in": [],
       "hits": [
@@ -1598,8 +1632,8 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 164,
-      "created_at": "2026-10-30T11:24:30Z",
+      "stars_snapshot": 175,
+      "created_at": "2026-11-04T14:15:11Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
@@ -1607,12 +1641,12 @@
         "class": "permissive",
         "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
-      "description": "Official JavaScript/TypeScript SDK and CLI for Revana: one API key for Seedance, Veo, Kling, Nano Banana and 200+ AI video, image and chat models"
+      "description": "95 条 AI 图像 / 视频提示词库，六大类，含 Excel 总表与入库脚本"
     },
     {
-      "id": "mackzyfiston-cmd/html-ppt-generator",
-      "name": "mackzyfiston-cmd/html-ppt-generator",
-      "repo_url": "https://github.com/mackzyfiston-cmd/html-ppt-generator",
+      "id": "mahmoudaameralkilany-commits/nano-banana-pro-api",
+      "name": "mahmoudaameralkilany-commits/nano-banana-pro-api",
+      "repo_url": "https://github.com/mahmoudaameralkilany-commits/nano-banana-pro-api",
       "category": "image",
       "also_in": [],
       "hits": [
@@ -1626,8 +1660,8 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 153,
-      "created_at": "2026-11-15T20:05:32Z",
+      "stars_snapshot": 165,
+      "created_at": "2026-11-26T22:46:04Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
@@ -1635,65 +1669,7 @@
         "class": "unknown",
         "adoption_note": "许可待核实（GitHub未识别或未声明），不得视为可商用。模型权重与服务条款未核查"
       },
-      "description": "HTML PPT Generator: Audience-Tailored Slides, Speaker, and Visual Verification"
-    },
-    {
-      "id": "rotejin/keshin2d",
-      "name": "rotejin/Keshin2D",
-      "repo_url": "https://github.com/rotejin/Keshin2D",
-      "category": "image",
-      "also_in": [],
-      "hits": [
-        {
-          "category": "image",
-          "kind": "s2",
-          "rank": 9,
-          "raw_file": "raw/0004.json"
-        }
-      ],
-      "review_flag": [],
-      "status": "not_checked",
-      "note": "超出检查名额或预算",
-      "stars_snapshot": 143,
-      "created_at": "2026-11-25T13:19:07Z",
-      "exclusion_lapsed": false,
-      "releases_truncated": false,
-      "license": {
-        "spdx_id": "MIT",
-        "class": "permissive",
-        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
-      },
-      "description": "キャラクターの絵をブラウザで動かす 2D アバター。絵 1 枚から、自分のキャラクターのモデルも作れます"
-    },
-    {
-      "id": "op7418/guizang-ppt-skill",
-      "name": "op7418/guizang-ppt-skill",
-      "repo_url": "https://github.com/op7418/guizang-ppt-skill",
-      "category": "image",
-      "also_in": [],
-      "hits": [
-        {
-          "category": "image",
-          "kind": "s1",
-          "rank": 4,
-          "raw_file": "raw/0003.json"
-        }
-      ],
-      "review_flag": [
-        "prompts"
-      ],
-      "status": "not_checked",
-      "note": "超出检查名额或预算",
-      "stars_snapshot": 30515,
-      "created_at": "2026-04-23T13:23:07Z",
-      "exclusion_lapsed": false,
-      "releases_truncated": false,
-      "license": {
-        "spdx_id": "AGPL-3.0",
-        "class": "network_copyleft",
-        "adoption_note": "AGPL-3.0：可商用；修改后以网络服务提供时需按AGPL公开对应源码，不等于禁止商用。模型权重与服务条款未核查"
-      },
-      "description": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime."
+      "description": "Nano Banana Pro API Developer Library: model ids, pricing, ratios, tiers, curl, Python, JavaScript,"
     },
     {
       "id": "youmind-openlab/awesome-nano-banana-pro-prompts",
@@ -1705,7 +1681,7 @@
         {
           "category": "image",
           "kind": "s1",
-          "rank": 9,
+          "rank": 8,
           "raw_file": "raw/0003.json"
         }
       ],
@@ -1715,7 +1691,7 @@
       ],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 13881,
+      "stars_snapshot": 13916,
       "created_at": "2025-11-23T07:17:48Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1736,7 +1712,7 @@
         {
           "category": "image",
           "kind": "s1",
-          "rank": 10,
+          "rank": 9,
           "raw_file": "raw/0003.json"
         }
       ],
@@ -1746,7 +1722,7 @@
       ],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 10339,
+      "stars_snapshot": 10353,
       "created_at": "2026-04-16T13:57:42Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1758,16 +1734,16 @@
       "description": "🚀 World's largest GPT Image 2 prompt library, updated daily — 2000+ curated prompts with preview images, 16 languages. OpenAI's next-gen image model with pixel-perfect text rendering, cross-image consistency, and commercial-grade illustration. Free & open source."
     },
     {
-      "id": "atuizz/posewear",
-      "name": "atuizz/posewear",
-      "repo_url": "https://github.com/atuizz/posewear",
+      "id": "1lamech/ai-image-generator-prompts",
+      "name": "1lamech/ai-image-generator-prompts",
+      "repo_url": "https://github.com/1lamech/ai-image-generator-prompts",
       "category": "image",
       "also_in": [],
       "hits": [
         {
           "category": "image",
           "kind": "s2",
-          "rank": 0,
+          "rank": 9,
           "raw_file": "raw/0004.json"
         }
       ],
@@ -1776,16 +1752,16 @@
       ],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 2206,
-      "created_at": "2026-10-30T19:08:14Z",
+      "stars_snapshot": 164,
+      "created_at": "2026-11-26T19:50:07Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
-        "spdx_id": "MIT",
-        "class": "permissive",
-        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
+        "spdx_id": null,
+        "class": "unknown",
+        "adoption_note": "许可待核实（GitHub未识别或未声明），不得视为可商用。模型权重与服务条款未核查"
       },
-      "description": "姿势、服装、人像参考图库，附中英文提示词，可在浏览器里 AI 试穿 · Pose, outfit & portrait reference library with bilingual prompts and in-browser AI try-on"
+      "description": "AI Image Generator Prompts: Openly Available Prompt Corpus for Methodical Evaluation"
     },
     {
       "id": "harry0703/moneyprinterturbo",
@@ -1804,7 +1780,7 @@
       "review_flag": [],
       "status": "qualified",
       "note": "",
-      "stars_snapshot": 145928,
+      "stars_snapshot": 147059,
       "created_at": "2024-03-11T02:57:34Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1832,7 +1808,7 @@
       "review_flag": [],
       "status": "qualified",
       "note": "",
-      "stars_snapshot": 119087,
+      "stars_snapshot": 121333,
       "created_at": "2026-04-09T21:40:26Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1860,7 +1836,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 64285,
+      "stars_snapshot": 64350,
       "created_at": "2024-01-14T18:05:21Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1888,7 +1864,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 43028,
+      "stars_snapshot": 43446,
       "created_at": "2025-09-16T03:41:49Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1916,7 +1892,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 21752,
+      "stars_snapshot": 23579,
       "created_at": "2026-09-26T10:10:41Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1944,7 +1920,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 19855,
+      "stars_snapshot": 19913,
       "created_at": "2023-10-02T16:13:19Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -1972,7 +1948,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 17729,
+      "stars_snapshot": 17744,
       "created_at": "2019-02-10T12:25:12Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2000,7 +1976,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 16274,
+      "stars_snapshot": 16368,
       "created_at": "2022-09-01T05:47:33Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2028,7 +2004,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 12658,
+      "stars_snapshot": 12688,
       "created_at": "2021-05-10T18:55:14Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2037,7 +2013,7 @@
         "class": "unknown",
         "adoption_note": "许可待核实（GitHub未识别或未声明），不得视为可商用。模型权重与服务条款未核查"
       },
-      "description": "Use Microsoft Edge's online text-to-speech service from Python WITHOUT needing Microsoft Edge"
+      "description": "Python library and CLI for Microsoft Edge's online text-to-speech: neural voices, MP3 output, SRT subtitles. No Edge or API key needed."
     },
     {
       "id": "espnet/espnet",
@@ -2056,7 +2032,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 10024,
+      "stars_snapshot": 10030,
       "created_at": "2017-12-13T00:45:11Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2084,7 +2060,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 8343,
+      "stars_snapshot": 8364,
       "created_at": "2024-11-27T21:14:34Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2112,7 +2088,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 7920,
+      "stars_snapshot": 7978,
       "created_at": "2026-02-09T13:14:58Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2121,7 +2097,7 @@
         "class": "permissive",
         "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
-      "description": "ODS V3 Pre-Release: Public testing and refinement ahead of the official V3 launch. Turn your PC, Mac, or Linux box into a private AI server."
+      "description": "ODS V3: Turn your PC, Mac, or Linux box into a private AI server."
     },
     {
       "id": "espeak-ng/espeak-ng",
@@ -2140,7 +2116,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 7061,
+      "stars_snapshot": 7077,
       "created_at": "2015-12-08T20:42:42Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2152,9 +2128,9 @@
       "description": "eSpeak NG is an open source speech synthesizer that supports more than hundred languages and accents."
     },
     {
-      "id": "denizsafak/abogen",
-      "name": "denizsafak/abogen",
-      "repo_url": "https://github.com/denizsafak/abogen",
+      "id": "dograh-hq/dograh",
+      "name": "dograh-hq/dograh",
+      "repo_url": "https://github.com/dograh-hq/dograh",
       "category": "speech",
       "also_in": [],
       "hits": [
@@ -2168,21 +2144,21 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 6286,
-      "created_at": "2025-04-24T01:06:05Z",
+      "stars_snapshot": 6303,
+      "created_at": "2025-09-09T08:48:29Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
-        "spdx_id": "MIT",
+        "spdx_id": "BSD-2-Clause",
         "class": "permissive",
         "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
-      "description": "Generate audiobooks from EPUBs, PDFs and text with synchronized captions."
+      "description": "Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across  Speech to Speech or LLM/STT/TTS, with a visual workflow builder, MCP native and telephony support."
     },
     {
-      "id": "dograh-hq/dograh",
-      "name": "dograh-hq/dograh",
-      "repo_url": "https://github.com/dograh-hq/dograh",
+      "id": "denizsafak/abogen",
+      "name": "denizsafak/abogen",
+      "repo_url": "https://github.com/denizsafak/abogen",
       "category": "speech",
       "also_in": [],
       "hits": [
@@ -2196,16 +2172,16 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 6277,
-      "created_at": "2025-09-09T08:48:29Z",
+      "stars_snapshot": 6295,
+      "created_at": "2025-04-24T01:06:05Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
-        "spdx_id": "BSD-2-Clause",
+        "spdx_id": "MIT",
         "class": "permissive",
         "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
-      "description": "Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across  Speech to Speech or LLM/STT/TTS, with a visual workflow builder, MCP native and telephony support."
+      "description": "Generate audiobooks from EPUBs, PDFs and text with synchronized captions."
     },
     {
       "id": "liuzhao1225/youdub-desktop",
@@ -2224,7 +2200,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 5900,
+      "stars_snapshot": 5923,
       "created_at": "2023-12-26T10:17:39Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2252,7 +2228,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 5742,
+      "stars_snapshot": 5748,
       "created_at": "2024-12-30T11:53:42Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2280,7 +2256,7 @@
       "review_flag": [],
       "status": "qualified",
       "note": "",
-      "stars_snapshot": 931,
+      "stars_snapshot": 964,
       "created_at": "2026-11-14T16:02:56Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2308,7 +2284,7 @@
       "review_flag": [],
       "status": "qualified",
       "note": "",
-      "stars_snapshot": 700,
+      "stars_snapshot": 776,
       "created_at": "2026-11-03T17:47:08Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2320,9 +2296,9 @@
       "description": "OpenAmika: MekaHime's AI companion Amika, open source. Live2D avatar, real-time voice, long-term memory, OpenRouter or Ollama brain."
     },
     {
-      "id": "renakoni/voicebox",
-      "name": "Renakoni/Voicebox",
-      "repo_url": "https://github.com/Renakoni/Voicebox",
+      "id": "renakoni/voicebag",
+      "name": "Renakoni/VoiceBag",
+      "repo_url": "https://github.com/Renakoni/VoiceBag",
       "category": "speech",
       "also_in": [],
       "hits": [
@@ -2336,7 +2312,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 419,
+      "stars_snapshot": 533,
       "created_at": "2026-11-14T13:55:51Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2345,12 +2321,12 @@
         "class": "network_copyleft",
         "adoption_note": "AGPL-3.0：可商用；修改后以网络服务提供时需按AGPL公开对应源码，不等于禁止商用。模型权重与服务条款未核查"
       },
-      "description": "最好用的Android 离线多模型 TTS 与音色克隆（误），支持 GPU/NPU 加速 | The best Offline multi-model TTS & voice cloning on Android (jk) with GPU/NPU acceleration."
+      "description": "VoiceBag (formerly Voicebox) — 最好用的 Android 离线多模型 TTS 与音色克隆（误），支持 GPU/NPU 加速 | Offline multi-model TTS & voice cloning on Android with GPU/NPU acceleration."
     },
     {
-      "id": "caprichooms/capricore",
-      "name": "CapriChooms/CapriCore",
-      "repo_url": "https://github.com/CapriChooms/CapriCore",
+      "id": "voxdance-lab/voxmel",
+      "name": "VoxDance-Lab/VoxMel",
+      "repo_url": "https://github.com/VoxDance-Lab/VoxMel",
       "category": "speech",
       "also_in": [],
       "hits": [
@@ -2364,21 +2340,21 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 414,
-      "created_at": "2026-11-08T17:17:24Z",
+      "stars_snapshot": 450,
+      "created_at": "2026-11-11T12:18:09Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
-        "spdx_id": "GPL-3.0",
-        "class": "copyleft",
-        "adoption_note": "copyleft许可：可商用；分发衍生作品需按同许可开源（LGPL/MPL范围较窄）。模型权重与服务条款未核查"
+        "spdx_id": "Apache-2.0",
+        "class": "permissive",
+        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
-      "description": "Capri — an AI desktop companion for Windows with local/API models, Hugging Face, optional voice, memory and permission-based desktop tools."
+      "description": "VoxMel: Wavelet-Factorized Autoregressive Mel-Spectrogram Modeling for Zero-Shot Speech Synthesis"
     },
     {
-      "id": "voxdance-lab/voxmel",
-      "name": "VoxDance-Lab/VoxMel",
-      "repo_url": "https://github.com/VoxDance-Lab/VoxMel",
+      "id": "caprichooms/capricore",
+      "name": "CapriChooms/CapriCore",
+      "repo_url": "https://github.com/CapriChooms/CapriCore",
       "category": "speech",
       "also_in": [],
       "hits": [
@@ -2392,21 +2368,21 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 349,
-      "created_at": "2026-11-11T12:18:09Z",
+      "stars_snapshot": 440,
+      "created_at": "2026-11-08T17:17:24Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
-        "spdx_id": "Apache-2.0",
-        "class": "permissive",
-        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
+        "spdx_id": "GPL-3.0",
+        "class": "copyleft",
+        "adoption_note": "copyleft许可：可商用；分发衍生作品需按同许可开源（LGPL/MPL范围较窄）。模型权重与服务条款未核查"
       },
-      "description": "VoxMel: Wavelet-Factorized Autoregressive Mel-Spectrogram Modeling for Zero-Shot Speech Synthesis"
+      "description": "Capri — an AI desktop companion for Windows with local/API models, Hugging Face, optional voice, memory and permission-based desktop tools."
     },
     {
-      "id": "zyphra/zonos3-mini",
-      "name": "Zyphra/ZONOS3-Mini",
-      "repo_url": "https://github.com/Zyphra/ZONOS3-Mini",
+      "id": "aaryan1524/visualize",
+      "name": "Aaryan1524/Visualize",
+      "repo_url": "https://github.com/Aaryan1524/Visualize",
       "category": "speech",
       "also_in": [],
       "hits": [
@@ -2420,8 +2396,8 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 302,
-      "created_at": "2026-10-29T21:26:11Z",
+      "stars_snapshot": 193,
+      "created_at": "2026-11-11T00:46:03Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
@@ -2429,12 +2405,12 @@
         "class": "permissive",
         "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
-      "description": "compact zero-shot voice-cloning TTS with state-of-the-art performance, leading voice control, real-time on-device."
+      "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises."
     },
     {
-      "id": "sunososobro-hub/tinglongwu",
-      "name": "sunososobro-hub/tinglongwu",
-      "repo_url": "https://github.com/sunososobro-hub/tinglongwu",
+      "id": "tarpetos/mimvox",
+      "name": "tarpetos/mimvox",
+      "repo_url": "https://github.com/tarpetos/mimvox",
       "category": "speech",
       "also_in": [],
       "hits": [
@@ -2448,21 +2424,21 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 170,
-      "created_at": "2026-11-09T15:03:25Z",
+      "stars_snapshot": 182,
+      "created_at": "2026-11-12T15:21:16Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
-        "spdx_id": "MIT",
-        "class": "permissive",
-        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
+        "spdx_id": "NOASSERTION",
+        "class": "unknown",
+        "adoption_note": "许可待核实（GitHub未识别或未声明），不得视为可商用。模型权重与服务条款未核查"
       },
-      "description": "Offline real-time speech translation for meetings and calls. Runs locally: no cloud, no recordings kept."
+      "description": "Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version."
     },
     {
-      "id": "tarpetos/mimvox",
-      "name": "tarpetos/mimvox",
-      "repo_url": "https://github.com/tarpetos/mimvox",
+      "id": "sunososobro-hub/tinglongwu",
+      "name": "sunososobro-hub/tinglongwu",
+      "repo_url": "https://github.com/sunososobro-hub/tinglongwu",
       "category": "speech",
       "also_in": [],
       "hits": [
@@ -2476,8 +2452,36 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 164,
-      "created_at": "2026-11-12T15:21:16Z",
+      "stars_snapshot": 171,
+      "created_at": "2026-11-09T15:03:25Z",
+      "exclusion_lapsed": false,
+      "releases_truncated": false,
+      "license": {
+        "spdx_id": "MIT",
+        "class": "permissive",
+        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
+      },
+      "description": "Offline real-time speech translation for meetings and calls. Runs locally: no cloud, no recordings kept."
+    },
+    {
+      "id": "syydaniel/kaikou",
+      "name": "syydaniel/kaikou",
+      "repo_url": "https://github.com/syydaniel/kaikou",
+      "category": "speech",
+      "also_in": [],
+      "hits": [
+        {
+          "category": "speech",
+          "kind": "s2",
+          "rank": 8,
+          "raw_file": "raw/0006.json"
+        }
+      ],
+      "review_flag": [],
+      "status": "not_checked",
+      "note": "超出检查名额或预算",
+      "stars_snapshot": 94,
+      "created_at": "2026-11-11T14:06:38Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
@@ -2485,7 +2489,7 @@
         "class": "unknown",
         "adoption_note": "许可待核实（GitHub未识别或未声明），不得视为可商用。模型权重与服务条款未核查"
       },
-      "description": "Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version."
+      "description": "开口 kaikou：让克隆的声音，一开口就说人话。A skill for AI coding assistants: natural-sounding voice-overs from open-source voice cloning, from recording to final mix."
     },
     {
       "id": "aligh98/tts-director",
@@ -2497,7 +2501,7 @@
         {
           "category": "speech",
           "kind": "s2",
-          "rank": 8,
+          "rank": 9,
           "raw_file": "raw/0006.json"
         }
       ],
@@ -2514,34 +2518,6 @@
         "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
       "description": "Agent skill that directs scripts for TTS (ElevenLabs v3/v4 tags): rewrite for the ear, tag budget, free linter, A/B tester. | اسکیلی برای کارگردانی متن قبل از TTS: بازنویسی برای گوش، تگ‌گذاری بدون زیاده‌روی، لینتر رایگان و تست A/B. فارسی‌محور."
-    },
-    {
-      "id": "syydaniel/kaikou",
-      "name": "syydaniel/kaikou",
-      "repo_url": "https://github.com/syydaniel/kaikou",
-      "category": "speech",
-      "also_in": [],
-      "hits": [
-        {
-          "category": "speech",
-          "kind": "s2",
-          "rank": 9,
-          "raw_file": "raw/0006.json"
-        }
-      ],
-      "review_flag": [],
-      "status": "not_checked",
-      "note": "超出检查名额或预算",
-      "stars_snapshot": 79,
-      "created_at": "2026-11-11T14:06:38Z",
-      "exclusion_lapsed": false,
-      "releases_truncated": false,
-      "license": {
-        "spdx_id": "NOASSERTION",
-        "class": "unknown",
-        "adoption_note": "许可待核实（GitHub未识别或未声明），不得视为可商用。模型权重与服务条款未核查"
-      },
-      "description": "开口 kaikou：让克隆的声音，一开口就说人话。A skill for AI coding assistants: natural-sounding voice-overs from open-source voice cloning, from recording to final mix."
     },
     {
       "id": "openmontageinc/openmontage",
@@ -2575,7 +2551,7 @@
       "review_flag": [],
       "status": "checked_no_event",
       "note": "窗口内无正式发布、预发布或新建",
-      "stars_snapshot": 83739,
+      "stars_snapshot": 84856,
       "created_at": "2026-03-29T15:23:22Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2601,9 +2577,9 @@
         }
       ],
       "review_flag": [],
-      "status": "checked_no_event",
-      "note": "窗口内无正式发布、预发布或新建",
-      "stars_snapshot": 36502,
+      "status": "qualified",
+      "note": "",
+      "stars_snapshot": 37241,
       "created_at": "2023-05-09T14:12:37Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2631,7 +2607,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 31626,
+      "stars_snapshot": 32024,
       "created_at": "2026-07-29T18:49:19Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2660,14 +2636,14 @@
         {
           "category": "image",
           "kind": "s1",
-          "rank": 6,
+          "rank": 5,
           "raw_file": "raw/0003.json"
         }
       ],
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 22998,
+      "stars_snapshot": 23411,
       "created_at": "2026-01-29T10:25:45Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2695,7 +2671,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 11508,
+      "stars_snapshot": 11564,
       "created_at": "2024-11-20T20:06:28Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2723,7 +2699,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 9911,
+      "stars_snapshot": 9943,
       "created_at": "2024-10-11T20:19:45Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2751,7 +2727,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 8617,
+      "stars_snapshot": 9440,
       "created_at": "2026-08-03T07:44:33Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2779,7 +2755,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 7227,
+      "stars_snapshot": 7278,
       "created_at": "2026-03-27T04:34:30Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2807,7 +2783,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 6800,
+      "stars_snapshot": 6960,
       "created_at": "2026-02-07T08:17:10Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2835,7 +2811,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 3681,
+      "stars_snapshot": 3775,
       "created_at": "2026-09-08T17:19:54Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2847,9 +2823,9 @@
       "description": "Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar. Chinese or English; every frame drawn in code with Remotion."
     },
     {
-      "id": "digitalsamba/claude-code-video-toolkit",
-      "name": "digitalsamba/claude-code-video-toolkit",
-      "repo_url": "https://github.com/digitalsamba/claude-code-video-toolkit",
+      "id": "digitalsamba/agent-video-toolkit",
+      "name": "digitalsamba/agent-video-toolkit",
+      "repo_url": "https://github.com/digitalsamba/agent-video-toolkit",
       "category": "video",
       "also_in": [],
       "hits": [
@@ -2863,7 +2839,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 2798,
+      "stars_snapshot": 2912,
       "created_at": "2025-12-09T20:33:03Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2872,7 +2848,7 @@
         "class": "permissive",
         "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
-      "description": "Make videos with Claude Code: script, AI voiceover, music, video clips and render, on open-source models that cost cents"
+      "description": "Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents"
     },
     {
       "id": "furkangozukara/stable-diffusion",
@@ -2891,7 +2867,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 2786,
+      "stars_snapshot": 2790,
       "created_at": "2023-05-01T18:36:11Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2903,9 +2879,9 @@
       "description": "FLUX, Stable Diffusion, SDXL, SD3, LoRA, Fine Tuning, DreamBooth, Training, Automatic1111, Forge WebUI, SwarmUI, DeepFake, TTS, Animation, Text To Video, Tutorials, Guides, Lectures, Courses, ComfyUI, Google Colab, RunPod, Kaggle, NoteBooks, ControlNet, TTS, Voice Cloning, AI, AI News, ML, ML News, News, Tech, Tech News, Kohya, Midjourney, RunPod"
     },
     {
-      "id": "pku-yuangroup/helios",
-      "name": "PKU-YuanGroup/Helios",
-      "repo_url": "https://github.com/PKU-YuanGroup/Helios",
+      "id": "dozentwelve/papermorph",
+      "name": "DozenTwelve/Papermorph",
+      "repo_url": "https://github.com/DozenTwelve/Papermorph",
       "category": "video",
       "also_in": [],
       "hits": [
@@ -2919,21 +2895,21 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 2287,
-      "created_at": "2026-03-02T13:37:00Z",
+      "stars_snapshot": 2518,
+      "created_at": "2026-10-03T01:38:22Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
-        "spdx_id": "Apache-2.0",
+        "spdx_id": "MIT",
         "class": "permissive",
         "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
-      "description": "[TPAMI 2026🔥] Helios: Real Real-Time Long Video Generation Model"
+      "description": "An AI skill that turns books into animated, narrated, interactive web experiences"
     },
     {
-      "id": "dozentwelve/papermorph",
-      "name": "DozenTwelve/Papermorph",
-      "repo_url": "https://github.com/DozenTwelve/Papermorph",
+      "id": "pku-yuangroup/helios",
+      "name": "PKU-YuanGroup/Helios",
+      "repo_url": "https://github.com/PKU-YuanGroup/Helios",
       "category": "video",
       "also_in": [],
       "hits": [
@@ -2947,16 +2923,16 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 2225,
-      "created_at": "2026-10-03T01:38:22Z",
+      "stars_snapshot": 2289,
+      "created_at": "2026-03-02T13:37:00Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
-        "spdx_id": "MIT",
+        "spdx_id": "Apache-2.0",
         "class": "permissive",
         "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
-      "description": "An AI skill that turns books into animated, narrated, interactive web experiences"
+      "description": "[TPAMI 2026🔥] Helios: Real Real-Time Long Video Generation Model"
     },
     {
       "id": "xhongc/ai_story",
@@ -2975,7 +2951,7 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 2133,
+      "stars_snapshot": 2161,
       "created_at": "2025-11-08T07:13:01Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -2987,9 +2963,9 @@
       "description": "AI视频, AI动漫,AI 短剧,AI漫剧自动化生成工具"
     },
     {
-      "id": "minimax-ai/minimax-mcp",
-      "name": "MiniMax-AI/MiniMax-MCP",
-      "repo_url": "https://github.com/MiniMax-AI/MiniMax-MCP",
+      "id": "anil-matcha/seedance-3-api",
+      "name": "Anil-matcha/Seedance-3-API",
+      "repo_url": "https://github.com/Anil-matcha/Seedance-3-API",
       "category": "video",
       "also_in": [],
       "hits": [
@@ -3003,8 +2979,8 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 1615,
-      "created_at": "2025-04-10T06:15:56Z",
+      "stars_snapshot": 2145,
+      "created_at": "2023-05-05T05:41:49Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
@@ -3012,12 +2988,12 @@
         "class": "permissive",
         "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
-      "description": "Official MiniMax Model Context Protocol (MCP) server that enables interaction with powerful Text to Speech, image generation and video generation APIs."
+      "description": "Seedance 3.0 API (Seedance 3 API) Python SDK & developer guide: Seedance 3.0 text-to-video, image-to-video, API key, Spicy — via MuAPI"
     },
     {
-      "id": "video-db/director",
-      "name": "video-db/Director",
-      "repo_url": "https://github.com/video-db/Director",
+      "id": "minimax-ai/minimax-mcp",
+      "name": "MiniMax-AI/MiniMax-MCP",
+      "repo_url": "https://github.com/MiniMax-AI/MiniMax-MCP",
       "category": "video",
       "also_in": [],
       "hits": [
@@ -3031,8 +3007,8 @@
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 1592,
-      "created_at": "2024-10-14T16:22:12Z",
+      "stars_snapshot": 1616,
+      "created_at": "2025-04-10T06:15:56Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
       "license": {
@@ -3040,12 +3016,12 @@
         "class": "permissive",
         "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
-      "description": "AI video agents framework for next-gen video interactions and workflows."
+      "description": "Official MiniMax Model Context Protocol (MCP) server that enables interaction with powerful Text to Speech, image generation and video generation APIs."
     },
     {
-      "id": "andyhuo520/vibe-knowledge",
-      "name": "andyhuo520/vibe-knowledge",
-      "repo_url": "https://github.com/andyhuo520/vibe-knowledge",
+      "id": "threerocks/article2media",
+      "name": "threerocks/article2media",
+      "repo_url": "https://github.com/threerocks/article2media",
       "category": "video",
       "also_in": [],
       "hits": [
@@ -3059,35 +3035,7 @@
       "review_flag": [],
       "status": "qualified",
       "note": "",
-      "stars_snapshot": 844,
-      "created_at": "2026-10-28T09:37:45Z",
-      "exclusion_lapsed": false,
-      "releases_truncated": false,
-      "license": {
-        "spdx_id": "MIT",
-        "class": "permissive",
-        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
-      },
-      "description": "Vibe 知识大赏：一个知识点 → 一条有旁白、每句有出处的精品知识短片（Claude Code skill · 44 套风格 · 代码逐帧成片）"
-    },
-    {
-      "id": "threerocks/article2media",
-      "name": "threerocks/article2media",
-      "repo_url": "https://github.com/threerocks/article2media",
-      "category": "video",
-      "also_in": [],
-      "hits": [
-        {
-          "category": "video",
-          "kind": "s2",
-          "rank": 1,
-          "raw_file": "raw/0002.json"
-        }
-      ],
-      "review_flag": [],
-      "status": "qualified",
-      "note": "",
-      "stars_snapshot": 587,
+      "stars_snapshot": 610,
       "created_at": "2026-11-08T08:07:28Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -3108,13 +3056,13 @@
         {
           "category": "video",
           "kind": "s2",
-          "rank": 2,
+          "rank": 1,
           "raw_file": "raw/0002.json"
         }
       ],
       "review_flag": [],
-      "status": "not_checked",
-      "note": "超出检查名额或预算",
+      "status": "qualified",
+      "note": "",
       "stars_snapshot": 456,
       "created_at": "2026-11-16T09:40:41Z",
       "exclusion_lapsed": false,
@@ -3127,34 +3075,6 @@
       "description": "How many seconds of Seedance 2.5 Flash free credits buy."
     },
     {
-      "id": "wideeyededi/uncensored-nsfw-ai-video-api",
-      "name": "wideeyededi/uncensored-nsfw-ai-video-api",
-      "repo_url": "https://github.com/wideeyededi/uncensored-nsfw-ai-video-api",
-      "category": "video",
-      "also_in": [],
-      "hits": [
-        {
-          "category": "video",
-          "kind": "s2",
-          "rank": 3,
-          "raw_file": "raw/0002.json"
-        }
-      ],
-      "review_flag": [],
-      "status": "not_checked",
-      "note": "超出检查名额或预算",
-      "stars_snapshot": 455,
-      "created_at": "2026-11-02T02:15:29Z",
-      "exclusion_lapsed": false,
-      "releases_truncated": false,
-      "license": {
-        "spdx_id": "MIT",
-        "class": "permissive",
-        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
-      },
-      "description": "Uncensored NSFW AI video generation API & generator for adults — Seedance Spicy & Wan NSFW, AI character & companion video, 18+ text-to-video / image-to-video, async tasks, webhooks, credits billing. 成人向 AI 视频生成 API：Seedance Spicy、Wan NSFW、AI 角色/陪伴视频、文生/图生视频、异步任务、积分计费、接入指南。"
-    },
-    {
       "id": "fujc683/seedance-2-5-flash-api-proxy",
       "name": "fujc683/seedance-2-5-flash-api-proxy",
       "repo_url": "https://github.com/fujc683/seedance-2-5-flash-api-proxy",
@@ -3164,14 +3084,14 @@
         {
           "category": "video",
           "kind": "s2",
-          "rank": 4,
+          "rank": 2,
           "raw_file": "raw/0002.json"
         }
       ],
       "review_flag": [],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 447,
+      "stars_snapshot": 448,
       "created_at": "2026-11-16T09:42:11Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -3192,7 +3112,7 @@
         {
           "category": "video",
           "kind": "s2",
-          "rank": 5,
+          "rank": 3,
           "raw_file": "raw/0002.json"
         }
       ],
@@ -3220,7 +3140,7 @@
         {
           "category": "video",
           "kind": "s2",
-          "rank": 6,
+          "rank": 4,
           "raw_file": "raw/0002.json"
         }
       ],
@@ -3248,7 +3168,7 @@
         {
           "category": "video",
           "kind": "s2",
-          "rank": 7,
+          "rank": 5,
           "raw_file": "raw/0002.json"
         }
       ],
@@ -3276,7 +3196,7 @@
         {
           "category": "video",
           "kind": "s2",
-          "rank": 8,
+          "rank": 6,
           "raw_file": "raw/0002.json"
         }
       ],
@@ -3304,7 +3224,7 @@
         {
           "category": "video",
           "kind": "s2",
-          "rank": 9,
+          "rank": 7,
           "raw_file": "raw/0002.json"
         }
       ],
@@ -3321,6 +3241,62 @@
         "adoption_note": "许可待核实（GitHub未识别或未声明），不得视为可商用。模型权重与服务条款未核查"
       },
       "description": "Seedance 2.5 Flash API: text-to-video endpoint, parameters and errors."
+    },
+    {
+      "id": "fujc683/seedance-2-5-flash-pricing",
+      "name": "fujc683/seedance-2-5-flash-pricing",
+      "repo_url": "https://github.com/fujc683/seedance-2-5-flash-pricing",
+      "category": "video",
+      "also_in": [],
+      "hits": [
+        {
+          "category": "video",
+          "kind": "s2",
+          "rank": 8,
+          "raw_file": "raw/0002.json"
+        }
+      ],
+      "review_flag": [],
+      "status": "not_checked",
+      "note": "超出检查名额或预算",
+      "stars_snapshot": 434,
+      "created_at": "2026-11-16T09:38:51Z",
+      "exclusion_lapsed": false,
+      "releases_truncated": false,
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "class": "unknown",
+        "adoption_note": "许可待核实（GitHub未识别或未声明），不得视为可商用。模型权重与服务条款未核查"
+      },
+      "description": "Seedance 2.5 Flash cost per second of video, with comparisons."
+    },
+    {
+      "id": "fujc683/ai-video-api-gateway",
+      "name": "fujc683/ai-video-api-gateway",
+      "repo_url": "https://github.com/fujc683/ai-video-api-gateway",
+      "category": "video",
+      "also_in": [],
+      "hits": [
+        {
+          "category": "video",
+          "kind": "s2",
+          "rank": 9,
+          "raw_file": "raw/0002.json"
+        }
+      ],
+      "review_flag": [],
+      "status": "not_checked",
+      "note": "超出检查名额或预算",
+      "stars_snapshot": 433,
+      "created_at": "2026-11-16T09:43:12Z",
+      "exclusion_lapsed": false,
+      "releases_truncated": false,
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "class": "unknown",
+        "adoption_note": "许可待核实（GitHub未识别或未声明），不得视为可商用。模型权重与服务条款未核查"
+      },
+      "description": "One OpenAI-compatible endpoint for Seedance, Kling, Wan, PixVerse and Veo."
     },
     {
       "id": "promptslab/awesome-prompt-engineering",
@@ -3349,7 +3325,7 @@
       ],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 6460,
+      "stars_snapshot": 6463,
       "created_at": "2023-02-09T18:22:52Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -3380,7 +3356,7 @@
       ],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 3540,
+      "stars_snapshot": 3645,
       "created_at": "2023-11-09T12:48:26Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -3410,7 +3386,7 @@
       ],
       "status": "not_checked",
       "note": "超出检查名额或预算",
-      "stars_snapshot": 2661,
+      "stars_snapshot": 2723,
       "created_at": "2026-08-26T16:23:56Z",
       "exclusion_lapsed": false,
       "releases_truncated": false,
@@ -3443,7 +3419,7 @@
       "repo_url": "https://github.com/harry0703/MoneyPrinterTurbo",
       "category": "speech",
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-      "stars_snapshot": 145928,
+      "stars_snapshot": 147059,
       "review_flag": [],
       "event": {
         "event_id": "455061834",
@@ -3466,7 +3442,7 @@
       "repo_url": "https://github.com/debpalash/VoiceStudio",
       "category": "speech",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "stars_snapshot": 119087,
+      "stars_snapshot": 121333,
       "review_flag": [],
       "event": {
         "event_id": "442692513",
@@ -3489,17 +3465,17 @@
       "repo_url": "https://github.com/mudler/LocalAI",
       "category": "image",
       "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
-      "stars_snapshot": 50574,
+      "stars_snapshot": 50643,
       "review_flag": [],
       "event": {
-        "event_id": "452962970",
+        "event_id": "463437179",
         "type": "release",
-        "tag": "v5.0.1",
-        "published_at": "2026-11-20T17:03:10Z",
-        "url": "https://github.com/mudler/LocalAI/releases/tag/v5.0.1",
+        "tag": "v5.1.1",
+        "published_at": "2026-11-30T13:49:43Z",
+        "url": "https://github.com/mudler/LocalAI/releases/tag/v5.1.1",
         "prerelease": false,
-        "source_sha256": "f2e4c614b8cecb062c44108573f42cdb1913e0381a4c3eefa23cdb5095e87357",
-        "excerpt": "## What's Changed\n### Other Changes\n* feat(rocm): build the hipblas images on ROCm 10.1 by default by @walcz-de in https://github.com/mudler/LocalAI/pull/13169\n* feat(ui): call the middle network choice Custom and show its domains by @mudler-agent in https://github.com/mudler/LocalAI/pull/13294\n* feat(launcher): show desktop notifications for the server inbox by @mudler-agent in https://github.com/mudler/LocalAI/pull/13298\n* feat(i18n): add Bangla (bn) translation for React UI and add-ons by @AnythingLinux in https://github.com/mudler/LocalAI/pull/13304\n* chore: :arrow_up: Update ikawrakow/ik_",
+        "source_sha256": "abc8bae9c3a784c21d558c0877990fcd127c0e9ccf97b8550897dae4dba0210e",
+        "excerpt": "## What's Changed\n### Other Changes\n* chore: :arrow_up: Update ggml-org/llama.cpp to `115deee8ecfbbacb1ab8a6137b62aac1f2f0724d` by @localai-update-bot[bot] in https://github.com/mudler/LocalAI/pull/13557\n* chore: :arrow_up: Update 0xShug0/audio.cpp to `4404062fdd5ba6adaac2a3c54d527c35dc974533` by @localai-update-bot[bot] in https://github.com/mudler/LocalAI/pull/13547\n* fix(ci): separate backend builds by full ref by @mudler-agent in https://github.com/mudler/LocalAI/pull/13564\n* feat(trl): add a ROCm 10.1 build of the fine-tuning backend by @walcz-de in https://github.com/mudler/LocalAI/pull/",
         "short_notes": false
       },
       "reasons": [
@@ -3512,17 +3488,17 @@
       "repo_url": "https://github.com/unslothai/unsloth",
       "category": "image",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "stars_snapshot": 80333,
+      "stars_snapshot": 80592,
       "review_flag": [],
       "event": {
-        "event_id": "458203453",
+        "event_id": "463515712",
         "type": "release",
-        "tag": "v0.1.925-beta",
-        "published_at": "2026-11-25T14:13:35Z",
-        "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.925-beta",
+        "tag": "v0.1.926-beta",
+        "published_at": "2026-11-30T14:57:29Z",
+        "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.926-beta",
         "prerelease": false,
-        "source_sha256": "e5d630fef1d7d2f44be6aa25c5d978e656891ffb96fcc7477c3b0c816d8afa5e",
-        "excerpt": "# Inkling Fine-tuning\n\nYou can now fine-tune Inkling 2 Mini 1.8 to 3.1x faster and use 50% less VRAM in Unsloth with LoRA or QLoRA, then export it to GGUF or a merged 16-bit model. It trains on Kaggle's free 2x T4 and now supports tensor, pipeline and context parallel across GPUs. Also new: faster `adamw_8bit` steps, faster Z-Image LoRA training on T4 and fixes for thinking models in chat.\n\n## Highlights\n\n- **Bug fixes for finetuning Inkling 2 Mini** + other bugs, MXC sandbox upgraded\n- **Fine-tune Inkling 2 Mini 3x faster + 50% less VRAM** in Unsloth Desktop. Guide\n- **Faster Inkling 2 Mini i",
+        "source_sha256": "1708c1ee59ba1b3518f720f64a9b83a5618ca70f85ad39e17bad9887fb2cad25",
+        "excerpt": "Unsloth gets over 200+ new updates with the introduction of Memory and personalization features! Toggle Memory directly from chat, distinguish between personal and project memory. Chat preferences, compaction and model settings are also better preserved across conversations.\n\n## Highlights\n- **2x better MoE perf** - better LRU MoE offloading logic for Inkling-2 esp <16GB GPUs\n- **Memory controls:** Toggle Memory from the chat composer with personal vs project based.\n- **Faster image + video:** Major FLUX.3, Qwen-Image, Wan and LTX optimizations.\n- **Better conversations:** Improved chat compac",
         "short_notes": false
       },
       "reasons": [
@@ -3535,7 +3511,7 @@
       "repo_url": "https://github.com/lipku/LiveTalking",
       "category": "avatar",
       "description": "Real time interactive streaming digital human",
-      "stars_snapshot": 11361,
+      "stars_snapshot": 11553,
       "review_flag": [],
       "event": {
         "event_id": "459330256",
@@ -3553,22 +3529,22 @@
       ]
     },
     {
-      "id": "social-media-skills/video-editing-skill",
-      "name": "social-media-skills/video-editing-skill",
-      "repo_url": "https://github.com/social-media-skills/video-editing-skill",
+      "id": "johnrobinsn/avatarforcing-mlx",
+      "name": "johnrobinsn/avatarforcing-mlx",
+      "repo_url": "https://github.com/johnrobinsn/avatarforcing-mlx",
       "category": "avatar",
-      "description": "Video editing skill, free: Claude Code, Codex, Cursor and OpenClaw edit talking-head videos: cut silences, ums and retakes, punch-ins, clean audio, captions, chapters. Mac, Windows, Linux.",
-      "stars_snapshot": 14,
+      "description": "AvatarForcing (CVPR 2026) real-time talking-head avatars on Apple Silicon — MLX port of the flow transformer + PyTorch MPS decoder. Non-commercial (CC BY-NC 4.0).",
+      "stars_snapshot": 10,
       "review_flag": [],
       "event": {
-        "event_id": "428902177",
-        "type": "release",
-        "tag": "v1.0.0",
-        "published_at": "2026-10-30T10:30:35Z",
-        "url": "https://github.com/social-media-skills/video-editing-skill/releases/tag/v1.0.0",
+        "event_id": "created:1464599303",
+        "type": "created",
+        "tag": null,
+        "published_at": "2026-11-19T19:54:05Z",
+        "url": "https://github.com/johnrobinsn/avatarforcing-mlx",
         "prerelease": false,
-        "source_sha256": "dbcabf5b1fcb5c17c0d0f1c36a69cc1b771fb662e95816b268d18aefcdba1d85",
-        "excerpt": "Video Editing Skill v1.0.0, the first release.\n\n- Edits a talking-head video (YouTube video, course lesson, product demo, video podcast, vlog) from a word-level transcript and posts it after you approve.\n- `scripts/check_setup.py` reports Python, ffmpeg, Pillow and transcription routes, with the install command for Mac, Windows or Linux.\n- `scripts/transcribe.py` writes word timestamps from an existing SRT or VTT (`--from`), Groq (`GROQ_API_KEY`), OpenAI (`OPENAI_API_KEY`) or local faster-whisper, with a prompt that keeps fillers in the transcript and `--terms` for names and jargon. Outputs `t",
+        "source_sha256": "90b2c19ea6de440daab6c2b7857fd37cf279959e4d284d923677fbd605dbd9e4",
+        "excerpt": "# avatarforcing-mlx\n\n**AvatarForcing (CVPR 2026) on Apple Silicon.**\nReal-time, audio-driven talking-head video from a single portrait, on a MacBook — including\nAvatarForcing's interactive mode, where the avatar reacts to its conversation partner's\nvoice and face.\n\n> An independent port of the work of Taekyung Ki, Sangwon Jang, Jaehyeong Jo, Jaehong Yoon\n> and Sung Ju Hwang — please cite their paper. Not affiliated with or\n> endorsed by the authors. **Non-commercial use only** (CC BY-NC 4.0, like the original).\n\n## What it is\n\nA hybrid of MLX and PyTorch, each used where it is fastest on Apple",
         "short_notes": false
       },
       "reasons": [
@@ -3604,7 +3580,7 @@
       "repo_url": "https://github.com/MiniMax-AI/MiniMax-H3-Image",
       "category": "image",
       "description": "MiniMax-H3-Image, an open-weight model for 16-megapixel image generation and editing.",
-      "stars_snapshot": 475,
+      "stars_snapshot": 491,
       "review_flag": [],
       "event": {
         "event_id": "created:1451653921",
@@ -3627,7 +3603,7 @@
       "repo_url": "https://github.com/huawei-csl/MACaQ",
       "category": "image",
       "description": "SOTA model-agnostic quantization for GGUF, local inference and beyond. Quantize and run text, image, video and audio models with llama.cpp, vLLM, Diffusers and PyTorch.",
-      "stars_snapshot": 399,
+      "stars_snapshot": 403,
       "review_flag": [],
       "event": {
         "event_id": "created:1452417816",
@@ -3650,7 +3626,7 @@
       "repo_url": "https://github.com/n4ze3m/tiny-voca",
       "category": "speech",
       "description": "A 4.5M-parameter two-voice English text-to-speech model, trained from scratch",
-      "stars_snapshot": 931,
+      "stars_snapshot": 964,
       "review_flag": [],
       "event": {
         "event_id": "created:1457919852",
@@ -3659,7 +3635,7 @@
         "published_at": "2026-11-14T16:02:56Z",
         "url": "https://github.com/n4ze3m/tiny-voca",
         "prerelease": false,
-        "source_sha256": "a506fb30972dd00149247e03c68e317514187d761c02fe70dcb7d96d74c56624",
+        "source_sha256": "ee592b34304b8082ea62a3d7310e8a93d00330fb737eab19bcb07e728779b45d",
         "excerpt": "# tiny-voca\n\ntiny-voca is a small English text-to-speech model. It has two voices, 4.5M\nparameters, and runs on a CPU or in the browser.\n\nDemo · Weights · Dataset\n\n## Features\n\n- **Small**: 4,537,291 parameters, 18 MB, waveform generator included.\n- **Fast**: about 70x real time on four CPU threads.\n- **Two voices**: F2 (female) and M2 (male), American English, 24 kHz.\n- **Runs anywhere**: PyTorch, ONNX Runtime, and ONNX Runtime Web.\n- **Open**: code, weights, training recipe and dataset. Trained from scratch.\n\n## Install\n\n```bash\ngit clone https://github.com/n4ze3m/tiny-voca.git\ncd tiny-voca\n",
         "short_notes": false
       },
@@ -3673,7 +3649,7 @@
       "repo_url": "https://github.com/zeekk0/OpenAmika",
       "category": "speech",
       "description": "OpenAmika: MekaHime's AI companion Amika, open source. Live2D avatar, real-time voice, long-term memory, OpenRouter or Ollama brain.",
-      "stars_snapshot": 700,
+      "stars_snapshot": 776,
       "review_flag": [],
       "event": {
         "event_id": "459289078",
@@ -3691,22 +3667,22 @@
       ]
     },
     {
-      "id": "andyhuo520/vibe-knowledge",
-      "name": "andyhuo520/vibe-knowledge",
-      "repo_url": "https://github.com/andyhuo520/vibe-knowledge",
+      "id": "anil-matcha/open-generative-ai",
+      "name": "Anil-matcha/Open-Generative-AI",
+      "repo_url": "https://github.com/Anil-matcha/Open-Generative-AI",
       "category": "video",
-      "description": "Vibe 知识大赏：一个知识点 → 一条有旁白、每句有出处的精品知识短片（Claude Code skill · 44 套风格 · 代码逐帧成片）",
-      "stars_snapshot": 844,
+      "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
+      "stars_snapshot": 37241,
       "review_flag": [],
       "event": {
-        "event_id": "426485645",
+        "event_id": "464377613",
         "type": "release",
-        "tag": "v1.0.0",
-        "published_at": "2026-10-28T09:47:18Z",
-        "url": "https://github.com/andyhuo520/vibe-knowledge/releases/tag/v1.0.0",
+        "tag": "v2.1.0",
+        "published_at": "2026-12-01T06:45:20Z",
+        "url": "https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0",
         "prerelease": false,
-        "source_sha256": "b03170cc668f21d9ca85a931df1012444160e57212c5f57542cdc3ed7e869e4d",
-        "excerpt": "## vibe-knowledge v1.0.0\n\n首个公开版本。一个知识点 → 一条有旁白、每句有出处的精品知识短片（Claude Code skill）。\n\n**示例视频**（旁白、字幕为中文）\n\n| 文件 | 内容 |\n|---|---|\n| ep04b-no-fridge-gufeng.mp4 | 如果你活在古代没有冰箱（古风版）· 两难选择片 · 增强标准档 · 2:05 |\n| ep01-shangyang.mp4 | 商鞅立木 · 两难选择片 · 古风 · 增强档 · 2:32 |\n| ep01-shangyang-base.mp4 | 商鞅立木 · 基础档（0 积分，代码插画）|\n| ep01-tiers-compare.mp4 | 两档上下对比 |\n| ep02-paper-to-moon.mp4 | 一张纸折多少次能到月球 · 深色数学 · 1:10 |\n| ep03-money-laundering.mp4 | 什么是洗钱 · 半调拼贴 · 1:31 |\n| ep04-no-fridge.mp4 | 如果你活在古代没有冰箱 · 星空光点 · 基础档 · 3:12 |\n| ep05-rocket.mp4 | 火箭怎么飞上天 · 蓝图专利图 · 1:46 |\n| style-flash-42s.mp4 | 43 套风格快闪片（8 个家族）|\n| styles-01",
+        "source_sha256": "a2845a3b7c88fe5ddc08f5e746431dc0e019aaf52ae75c45b89cf2a270b1377e",
+        "excerpt": "## What's New in v2.1.0\n\n### Studio and model updates\n- Expanded the catalog across 14 studios with 600+ image, video, audio, lip-sync, and editing models, including LTX 2.5, Nano Banana, Vidu Q4, and MiniMax additions.\n- Added local Wan2GP video workflows and improved reference image handling, video tool modes, and model parameter constraints.\n- Improved studio navigation and workflows with image drop-to-reference, reference drawing, camera controls, and audio previews.\n\n### Improvements and fixes\n- Added Chinese localization and improved light/dark theme consistency across studios.\n- Improve",
         "short_notes": false
       },
       "reasons": [
@@ -3719,7 +3695,7 @@
       "repo_url": "https://github.com/threerocks/article2media",
       "category": "video",
       "description": "把一篇文章或一条视频（抖音、B 站、YouTube，先转逐字稿）一键做成小红书图文、杂志长图、公众号排版和 AI 配音口播短视频的开源 Claude Code / Codex Skill。21 套主题，自动验收，零 npm 依赖。",
-      "stars_snapshot": 587,
+      "stars_snapshot": 610,
       "review_flag": [],
       "event": {
         "event_id": "455025397",
@@ -3730,6 +3706,29 @@
         "prerelease": false,
         "source_sha256": "ead5dafee093391866e931f9b0ca83971cf76b879029488d05090e0691abd612",
         "excerpt": "主题是\"发到 X 上看得清\"。网友反馈长图发到 X 点开看不清：X 把每张图的长边压到 4096（手机 App 默认只给 2048），1080×9000 的手机长图到了 X 只剩三四百 px 宽，手机上看不清，电脑上被放大回去也是糊的。\n\n**X 版（`long.mjs --x`）：另写一份以文字为主的 X 稿**\n\nX 上的人是刷过去的：一组拿掉了解释的图表，对他们是猜谜；帖子里每多一张图，就少一些人看完。按作者自己发帖的观察，完整切条（下一节）的流量不如一张普通长图（还没有记录数据）。所以 X 版不再从长图压缩，改成另写一份 X 稿：\n\n- 改写时先判断内容类型（故事 / 教程 / 清单 / 报告 / 新闻），再在 content.json 的 `x` 里按类型写：原文节选、编者短评、正文、列表、表格、关键句、代码，图最多两张。故事以当事人的原话为主（原文占 40% 以上）、不放图；教程按步骤写，命令和提示词照抄；清单用表格。写法见 `content-schema.md` 的「X 版」。\n- 标「原文」的段落和同目录的 article.md 逐字核对（不管换行、粗体和列表符号），只能删句、用「……」省略；改了字就报错，并指出从哪里开始对不上。\n- 排成手机宽度的一整条，切成 1080 宽、约一屏高（高不超过宽的 2.6 倍）的竖条：X 手机端把图缩进一屏看，这个高度正好铺满屏幕",
+        "short_notes": false
+      },
+      "reasons": [
+        "尚无核查记录：窗口内有事件不等于值得推荐，需人工核查"
+      ]
+    },
+    {
+      "id": "fujc683/seedance-2-5-flash-free-tier",
+      "name": "fujc683/seedance-2-5-flash-free-tier",
+      "repo_url": "https://github.com/fujc683/seedance-2-5-flash-free-tier",
+      "category": "video",
+      "description": "How many seconds of Seedance 2.5 Flash free credits buy.",
+      "stars_snapshot": 456,
+      "review_flag": [],
+      "event": {
+        "event_id": "created:1459815668",
+        "type": "created",
+        "tag": null,
+        "published_at": "2026-11-16T09:40:41Z",
+        "url": "https://github.com/fujc683/seedance-2-5-flash-free-tier",
+        "prerelease": false,
+        "source_sha256": "9832465f6b24711598390eece1b1acfc4d68cc058dae5809a5348fb2bd0a6773",
+        "excerpt": "# Seedance 2.5 Flash Free Credits — how many seconds you get\n\n> How free credits convert to seconds of Seedance 2.5 Flash video, and how not to waste them.\n\n**👉 Try Seedance 2.5 Flash on APIMart**\n\n`https://gola.apimart.ai/k-rtNhpa`\n\n💰 Pricing · 🔑 Get an API key\n\n---\n\n## Free credits → seconds of video\n\nAt the measured 720p rate ($0.143/s):\n\n| Free credits | 720p video you can make |\n|---:|---:|\n| $1 | ~7 seconds |\n| $5 | ~35 seconds |\n| $10 | ~70 seconds |\n\nAt 480p (~$0.11/s) the same credits buy ~30% more runtime.\n\n## What costs credits\n\n| Action | Billed? |\n|---|---|\n| Text → video | yes, p",
         "short_notes": false
       },
       "reasons": [
@@ -3747,7 +3746,7 @@
     }
   ],
   "changes_since_previous": {
-    "previous_run_id": "20261124T103849Z",
+    "previous_run_id": "20261127T092326Z",
     "removed": [],
     "added": []
   },
@@ -4099,19 +4098,21 @@
   },
   "priority_basis": "按“与出海创作流程的相关度 × 能否离线、低成本验证”排序：前两项共同支撑末尾行动建议，故标“先看”；第 3 项只借鉴流程；第 4 项仅在自部署特定两个模型时相关；第 5 项数字为项目方数据，仅作复测线索。不按 Stars 多少排序，也不把五项归为同一趋势。",
   "diff": {
-    "from_run": "20261124T103849Z",
-    "to_run": "20261127T092326Z",
+    "from_run": "20261127T092326Z",
+    "to_run": "20261201T165816Z",
     "has_previous": true,
     "projects": {},
     "removed": [],
     "pending_new": [
-      "lipku/LiveTalking"
+      "johnrobinsn/avatarforcing-mlx",
+      "Anil-matcha/Open-Generative-AI",
+      "fujc683/seedance-2-5-flash-free-tier"
     ],
     "summary": {
       "new": 0,
       "version": 0,
       "removed": 0,
-      "pending_new": 1,
+      "pending_new": 3,
       "changed": 0
     }
   }
