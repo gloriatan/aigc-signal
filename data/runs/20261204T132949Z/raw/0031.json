@@ -1,0 +1,10 @@
+{
+ "url": "https://api.github.com/repos/bhavya-gx/fable-vfx/releases?per_page=30",
+ "fetched_at": "2026-12-04T13:30:16Z",
+ "http_status": 200,
+ "rate_limit": {
+  "remaining": "4977",
+  "reset": "1796394608"
+ },
+ "body": []
+}

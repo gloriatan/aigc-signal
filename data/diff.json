@@ -1,19 +1,18 @@
 {
-  "from_run": "20261127T092326Z",
-  "to_run": "20261201T165816Z",
+  "from_run": "20261201T165816Z",
+  "to_run": "20261204T132949Z",
   "has_previous": true,
   "projects": {},
   "removed": [],
   "pending_new": [
-    "johnrobinsn/avatarforcing-mlx",
-    "Anil-matcha/Open-Generative-AI",
-    "fujc683/seedance-2-5-flash-free-tier"
+    "Renakoni/VoiceBag",
+    "lumtekvn/lumreels"
   ],
   "summary": {
     "new": 0,
     "version": 0,
     "removed": 0,
-    "pending_new": 3,
+    "pending_new": 2,
     "changed": 0
   }
 }
