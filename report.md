@@ -2,10 +2,10 @@
 
 > 本期判断待复核：其依据的项目解读已变化或不在本期。
 
-- 事件窗口：2026-11-04T13:29:49Z 至 2026-12-04T13:29:49Z（UTC，含起点不含尾）
+- 事件窗口：2026-11-08T11:35:34Z 至 2026-12-08T11:35:34Z（UTC，含起点不含尾）
 - 精选事件日期：本期无
-- 数据抓取时间：2026-12-04T13:29:49Z（期次 20261204T132949Z，状态 complete）
-- 报告生成时间：2026-12-04T13:30:17Z（联网刷新）
+- 数据抓取时间：2026-12-08T11:35:34Z（期次 20261208T113534Z，状态 complete）
+- 报告生成时间：2026-12-08T11:36:02Z（联网刷新）
 - 商业背景资料查阅日期：2026-10-02（可早于30天窗口，不属于开源事件）
 
 ## 本期更新目录
@@ -77,24 +77,24 @@ _按“与出海创作流程的相关度 × 能否离线、低成本验证”排
 
 窗口内有事件、但没有有效核查记录的项目。只列原文事实与来源，未做分析，也不计入精选。
 
-- [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)：正式发布 v1.3.11，2026-11-23，[来源](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11)。原因：已核查的事件 v1.3.7 不在本期窗口内。简介：利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
-- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)：正式发布 v0.5.8，2026-11-12，[来源](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.8)。原因：已核查的事件 v0.5.6 不在本期窗口内。简介：VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
-- [mudler/LocalAI](https://github.com/mudler/LocalAI)：正式发布 v5.1.1，2026-11-30，[来源](https://github.com/mudler/LocalAI/releases/tag/v5.1.1)。原因：已核查的事件 v4.10.0 不在本期窗口内。简介：LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
-- [unslothai/unsloth](https://github.com/unslothai/unsloth)：正式发布 v0.1.929-beta，2026-12-04，[来源](https://github.com/unslothai/unsloth/releases/tag/v0.1.929-beta)。原因：已核查的事件 v0.1.902-beta 不在本期窗口内。简介：Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+- [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)：正式发布 v1.3.12，2026-12-08，[来源](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12)。原因：已核查的事件 v1.3.7 不在本期窗口内。简介：利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
+- [mudler/LocalAI](https://github.com/mudler/LocalAI)：正式发布 v5.2.0，2026-12-05，[来源](https://github.com/mudler/LocalAI/releases/tag/v5.2.0)。原因：已核查的事件 v4.10.0 不在本期窗口内。简介：LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
+- [unslothai/unsloth](https://github.com/unslothai/unsloth)：正式发布 v0.1.930-beta，2026-12-07，[来源](https://github.com/unslothai/unsloth/releases/tag/v0.1.930-beta)。原因：已核查的事件 v0.1.902-beta 不在本期窗口内。简介：Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 - [lipku/LiveTalking](https://github.com/lipku/LiveTalking)：正式发布 v2.0.5，2026-11-26，[来源](https://github.com/lipku/LiveTalking/releases/tag/v2.0.5)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Real time interactive streaming digital human
 - [johnrobinsn/avatarforcing-mlx](https://github.com/johnrobinsn/avatarforcing-mlx)：窗口内新建仓库，2026-11-19，[来源](https://github.com/johnrobinsn/avatarforcing-mlx)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：AvatarForcing (CVPR 2026) real-time talking-head avatars on Apple Silicon — MLX port of the flow transformer + PyTorch MPS decoder. Non-commercial (CC BY-NC 4.0).
 - [bhavya-gx/fable-vfx](https://github.com/bhavya-gx/fable-vfx)：窗口内新建仓库，2026-11-11，[来源](https://github.com/bhavya-gx/fable-vfx)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：How a Fable 5.2 talking-head video was made: title behind the head, ocean on a snap, 3D props on the palms, synthesised sfx. Config-driven, runs on your footage.
 - [MiniMax-AI/MiniMax-H3-Image](https://github.com/MiniMax-AI/MiniMax-H3-Image)：窗口内新建仓库，2026-11-09，[来源](https://github.com/MiniMax-AI/MiniMax-H3-Image)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：MiniMax-H3-Image, an open-weight model for 16-megapixel image generation and editing.
-- [huawei-csl/MACaQ](https://github.com/huawei-csl/MACaQ)：窗口内新建仓库，2026-11-10，[来源](https://github.com/huawei-csl/MACaQ)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：SOTA model-agnostic quantization for GGUF, local inference and beyond,  accepted at AAAI'27. Quantize and run text, image, video and audio models with llama.cpp, vLLM, Diffusers and PyTorch.
-- [n4ze3m/tiny-voca](https://github.com/n4ze3m/tiny-voca)：窗口内新建仓库，2026-11-14，[来源](https://github.com/n4ze3m/tiny-voca)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：A 4.5M-parameter two-voice English text-to-speech model, trained from scratch
-- [Renakoni/VoiceBag](https://github.com/Renakoni/VoiceBag)：正式发布 omnivoice-runtime-v6，2026-12-03，[来源](https://github.com/Renakoni/VoiceBag/releases/tag/omnivoice-runtime-v6)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：VoiceBag— 最好用的 Android 离线多模型 TTS 与音色克隆（误），支持 GPU/NPU 加速 | Offline multi-model TTS & voice cloning on Android with GPU/NPU acceleration.
+- [lemomo-ai/lemo-animi](https://github.com/lemomo-ai/lemo-animi)：正式发布 v0.1.5，2026-11-18，[来源](https://github.com/lemomo-ai/lemo-animi/releases/tag/v0.1.5)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Stop-motion shorts from one line, made with Codex: eight material styles, puppets drawn by an image model and moved frame by frame in code. 一句话，用 Codex 做一支定格动画短片。
+- [tarpetos/mimvox](https://github.com/tarpetos/mimvox)：正式发布 v0.10.1，2026-12-08，[来源](https://github.com/tarpetos/mimvox/releases/tag/v0.10.1)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version.
+- [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize)：正式发布 v3.1.0，2026-11-25，[来源](https://github.com/Aaryan1524/Visualize/releases/tag/v3.1.0)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.
 - [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)：正式发布 v2.1.0，2026-12-01，[来源](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.
 - [threerocks/article2media](https://github.com/threerocks/article2media)：正式发布 v2.4.0，2026-11-23，[来源](https://github.com/threerocks/article2media/releases/tag/v2.4.0)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：把一篇文章或一条视频（抖音、B 站、YouTube，先转逐字稿）一键做成小红书图文、杂志长图、公众号排版和 AI 配音口播短视频的开源 Claude Code / Codex Skill。21 套主题，自动验收，零 npm 依赖。
-- [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels)：正式发布 v0.3.0，2026-12-03，[来源](https://github.com/lumtekvn/lumreels/releases/tag/v0.3.0)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.
+- [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels)：正式发布 v0.4.0，2026-12-08，[来源](https://github.com/lumtekvn/lumreels/releases/tag/v0.4.0)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.
 
 ## 移出与变化
 
-- 对比上一期快照 20261201T165816Z：新增 无。
+- 对比上一期快照 20261204T132949Z：新增 无。
+- 已有核查记录但本期不适用：debpalash/voicestudio v0.5.6，本期检索结果中未出现该仓库
 - 已有核查记录但本期不适用：op7418/guizang-yingzao-skill created:1354705170，本期检索结果中未出现该仓库
 
 ## 排除记录
@@ -122,15 +122,15 @@ _按“与出海创作流程的相关度 × 能否离线、低成本验证”排
 |---|---|---|---|---|---|---|---|
 | 视频 | 成功 | 30 | 3 | 1 | 0 | 26 | 0 |
 | 图像 | 成功 | 28 | 4 | 0 | 0 | 24 | 0 |
-| 语音 | 成功 | 27 | 4 | 0 | 0 | 23 | 0 |
-| 数字人 | 成功 | 25 | 3 | 1 | 0 | 21 | 0 |
+| 语音 | 成功 | 27 | 3 | 1 | 0 | 23 | 0 |
+| 数字人 | 成功 | 26 | 3 | 1 | 0 | 22 | 0 |
 
-检索到的候选 110 个 → 窗口内有事件 14 个 → 正式精选 0 个、待核查 14 个、经核查排除 0 个。
+检索到的候选 111 个 → 窗口内有事件 13 个 → 正式精选 0 个、待核查 13 个、经核查排除 0 个。
 
 - 检索分类“视频”下本期无正式精选：检查4个，1个窗口内无正式发布、预发布或新建，3个有事件但待核查，另有26个未检查。按能力标签，本期也没有精选项目涉及视频。
 - 检索分类“图像”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有24个未检查。按能力标签，本期也没有精选项目涉及图像。
-- 检索分类“语音”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有23个未检查。按能力标签，本期也没有精选项目涉及语音。
-- 检索分类“数字人”下本期无正式精选：检查4个，1个窗口内无正式发布、预发布或新建，3个有事件但待核查，另有21个未检查。按能力标签，本期也没有精选项目涉及数字人。
+- 检索分类“语音”下本期无正式精选：检查4个，1个窗口内无正式发布、预发布或新建，3个有事件但待核查，另有23个未检查。按能力标签，本期也没有精选项目涉及语音。
+- 检索分类“数字人”下本期无正式精选：检查4个，1个窗口内无正式发布、预发布或新建，3个有事件但待核查，另有22个未检查。按能力标签，本期也没有精选项目涉及数字人。
 
 ### 各项目抓取时累计 Stars（一次观测，不代表增长）
 
@@ -141,23 +141,23 @@ _按“与出海创作流程的相关度 × 能否离线、低成本验证”排
 
 | 分类 | 检索 | GitHub匹配总数 | 实际取回 | 是否截断 |
 |---|---|---|---|---|
-| 视频 | 近期有推送（按Stars） | 876 | 20 | 是 |
-| 视频 | 窗口内新建（按Stars） | 378 | 10 | 是 |
-| 图像 | 近期有推送（按Stars） | 2483 | 20 | 是 |
-| 图像 | 窗口内新建（按Stars） | 973 | 10 | 是 |
-| 语音 | 近期有推送（按Stars） | 4316 | 20 | 是 |
-| 语音 | 窗口内新建（按Stars） | 1819 | 10 | 是 |
-| 数字人 | 近期有推送（按Stars） | 123 | 20 | 是 |
-| 数字人 | 窗口内新建（按Stars） | 68 | 10 | 是 |
+| 视频 | 近期有推送（按Stars） | 907 | 20 | 是 |
+| 视频 | 窗口内新建（按Stars） | 412 | 10 | 是 |
+| 图像 | 近期有推送（按Stars） | 2446 | 20 | 是 |
+| 图像 | 窗口内新建（按Stars） | 927 | 10 | 是 |
+| 语音 | 近期有推送（按Stars） | 4374 | 20 | 是 |
+| 语音 | 窗口内新建（按Stars） | 1842 | 10 | 是 |
+| 数字人 | 近期有推送（按Stars） | 121 | 20 | 是 |
+| 数字人 | 窗口内新建（按Stars） | 71 | 10 | 是 |
 
-每条检索只取Stars最高的前20或10个，排名之后的仓库没有进入候选；候选中还有 94 个因名额未检查（名单见 data/brief.json 的 candidates）。
+每条检索只取Stars最高的前20或10个，排名之后的仓库没有进入候选；候选中还有 95 个因名额未检查（名单见 data/brief.json 的 candidates）。
 - 失败或跳过的请求：0 个。
 
 ### 方法
 
 - 数据源：GitHub REST API（单一来源，未使用模型）。分类：视频（topic:text-to-video）、图像（topic:image-generation）、语音（topic:text-to-speech）、数字人（topic:talking-head）。
 - 每类两次检索：近期有推送的仓库按Stars排序（偏向成熟项目），窗口内新建的仓库按Stars排序（照顾新项目）；均排除fork与归档。
-- 每类检查4个候选，其中2个名额留给窗口内新建的仓库；空缺轮转补位；某类无合格事件时补检1个。请求上限48次，本期实际32次。
+- 每类检查4个候选，其中2个名额留给窗口内新建的仓库；空缺轮转补位；某类无合格事件时补检1个。请求上限48次，本期实际31次。
 - 事件：窗口内最新的正式发布优先，其次预发布，再次窗口内新建仓库（README不少于300字）。草稿忽略，只有提交活动不算事件。
 - 关键词（awesome、list、prompts、paper等，按整词匹配）只降低检查顺序并提示复核，不阻止新建仓库事件识别，也不直接排除。
 - “窗口内有事件”是自动状态。进入正式精选必须有核查记录：AIGC相关、实质变化、来源可查三项为真，并写明理由；没有记录的有事件项目进入待核查，不会被默认规则补进精选。
