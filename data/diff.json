@@ -1,18 +1,19 @@
 {
-  "from_run": "20261201T165816Z",
-  "to_run": "20261204T132949Z",
+  "from_run": "20261204T132949Z",
+  "to_run": "20261208T113534Z",
   "has_previous": true,
   "projects": {},
   "removed": [],
   "pending_new": [
-    "Renakoni/VoiceBag",
-    "lumtekvn/lumreels"
+    "lemomo-ai/lemo-animi",
+    "tarpetos/mimvox",
+    "Aaryan1524/Visualize"
   ],
   "summary": {
     "new": 0,
     "version": 0,
     "removed": 0,
-    "pending_new": 2,
+    "pending_new": 3,
     "changed": 0
   }
 }

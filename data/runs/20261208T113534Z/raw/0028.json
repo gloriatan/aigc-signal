@@ -1,0 +1,10 @@
+{
+ "url": "https://api.github.com/repos/johnrobinsn/avatarforcing-mlx/releases?per_page=30",
+ "fetched_at": "2026-12-08T11:36:01Z",
+ "http_status": 200,
+ "rate_limit": {
+  "remaining": "4980",
+  "reset": "1796733354"
+ },
+ "body": []
+}
