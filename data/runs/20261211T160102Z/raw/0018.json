@@ -1,0 +1,10 @@
+{
+ "url": "https://api.github.com/repos/Carol-lyh/Jeveration/releases?per_page=30",
+ "fetched_at": "2026-12-11T16:01:26Z",
+ "http_status": 200,
+ "rate_limit": {
+  "remaining": "4990",
+  "reset": "1797008482"
+ },
+ "body": []
+}
