@@ -1,19 +1,18 @@
 {
-  "from_run": "20261204T132949Z",
-  "to_run": "20261208T113534Z",
+  "from_run": "20261208T113534Z",
+  "to_run": "20261211T160102Z",
   "has_previous": true,
   "projects": {},
   "removed": [],
   "pending_new": [
-    "lemomo-ai/lemo-animi",
-    "tarpetos/mimvox",
-    "Aaryan1524/Visualize"
+    "debpalash/VoiceStudio",
+    "Carol-lyh/Jeveration"
   ],
   "summary": {
     "new": 0,
     "version": 0,
     "removed": 0,
-    "pending_new": 3,
+    "pending_new": 2,
     "changed": 0
   }
 }
