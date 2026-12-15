@@ -1,18 +1,22 @@
 {
-  "from_run": "20261208T113534Z",
-  "to_run": "20261211T160102Z",
+  "from_run": "20261211T160102Z",
+  "to_run": "20261215T195829Z",
   "has_previous": true,
   "projects": {},
   "removed": [],
   "pending_new": [
-    "debpalash/VoiceStudio",
-    "Carol-lyh/Jeveration"
+    "rogerfarolix/motivy-studio",
+    "PopostAI/popost",
+    "nyosegawa/irodori-cpu",
+    "EschatiaLabs/localdive",
+    "hypit-ai/hypit",
+    "fujc683/seedance-2-5-flash-free-tier"
   ],
   "summary": {
     "new": 0,
     "version": 0,
     "removed": 0,
-    "pending_new": 2,
+    "pending_new": 6,
     "changed": 0
   }
 }
