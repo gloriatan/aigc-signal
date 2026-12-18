@@ -2,10 +2,10 @@
 
 > 本期判断待复核：其依据的项目解读已变化或不在本期。
 
-- 事件窗口：2026-11-15T19:58:29Z 至 2026-12-15T19:58:29Z（UTC，含起点不含尾）
+- 事件窗口：2026-11-18T06:09:54Z 至 2026-12-18T06:09:54Z（UTC，含起点不含尾）
 - 精选事件日期：本期无
-- 数据抓取时间：2026-12-15T19:58:29Z（期次 20261215T195829Z，状态 complete）
-- 报告生成时间：2026-12-15T19:59:00Z（联网刷新）
+- 数据抓取时间：2026-12-18T06:09:54Z（期次 20261218T060954Z，状态 complete）
+- 报告生成时间：2026-12-18T06:10:22Z（联网刷新）
 - 商业背景资料查阅日期：2026-10-02（可早于30天窗口，不属于开源事件）
 
 ## 本期更新目录
@@ -80,22 +80,20 @@ _按“与出海创作流程的相关度 × 能否离线、低成本验证”排
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)：正式发布 v1.3.13，2026-12-15，[来源](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13)。原因：已核查的事件 v1.3.7 不在本期窗口内。简介：利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
 - [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)：正式发布 v0.6.1，2026-12-12，[来源](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1)。原因：已核查的事件 v0.5.6 不在本期窗口内。简介：VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
 - [mudler/LocalAI](https://github.com/mudler/LocalAI)：正式发布 v5.2.0，2026-12-05，[来源](https://github.com/mudler/LocalAI/releases/tag/v5.2.0)。原因：已核查的事件 v4.10.0 不在本期窗口内。简介：LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
-- [unslothai/unsloth](https://github.com/unslothai/unsloth)：正式发布 v0.1.935-beta，2026-12-15，[来源](https://github.com/unslothai/unsloth/releases/tag/v0.1.935-beta)。原因：已核查的事件 v0.1.902-beta 不在本期窗口内。简介：Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+- [unslothai/unsloth](https://github.com/unslothai/unsloth)：正式发布 v0.1.936-beta，2026-12-17，[来源](https://github.com/unslothai/unsloth/releases/tag/v0.1.936-beta)。原因：已核查的事件 v0.1.902-beta 不在本期窗口内。简介：Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
 - [lipku/LiveTalking](https://github.com/lipku/LiveTalking)：正式发布 v2.0.5，2026-11-26，[来源](https://github.com/lipku/LiveTalking/releases/tag/v2.0.5)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Real time interactive streaming digital human
-- [johnrobinsn/avatarforcing-mlx](https://github.com/johnrobinsn/avatarforcing-mlx)：窗口内新建仓库，2026-11-19，[来源](https://github.com/johnrobinsn/avatarforcing-mlx)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：AvatarForcing (CVPR 2026) real-time talking-head avatars on Apple Silicon — MLX port of the flow transformer + PyTorch MPS decoder. Non-commercial (CC BY-NC 4.0).
-- [rogerfarolix/motivy-studio](https://github.com/rogerfarolix/motivy-studio)：正式发布 v0.5.0，2026-12-12，[来源](https://github.com/rogerfarolix/motivy-studio/releases/tag/v0.5.0)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Du rush filmé au téléphone à la vidéo montée : montage face caméra local piloté par ton IA (Claude Code, Antigravity) via MCP.
 - [PopostAI/popost](https://github.com/PopostAI/popost)：正式发布 readme-media-20261214，2026-12-13，[来源](https://github.com/PopostAI/popost/releases/tag/readme-media-20261214)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.
-- [lemomo-ai/lemo-animi](https://github.com/lemomo-ai/lemo-animi)：正式发布 v0.1.5，2026-11-18，[来源](https://github.com/lemomo-ai/lemo-animi/releases/tag/v0.1.5)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Stop-motion shorts from one line, made with Codex: eight material styles, puppets drawn by an image model and moved frame by frame in code. 一句话，用 Codex 做一支定格动画短片。
-- [nyosegawa/irodori-cpu](https://github.com/nyosegawa/irodori-cpu)：正式发布 v0.1.7，2026-12-14，[来源](https://github.com/nyosegawa/irodori-cpu/releases/tag/v0.1.7)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：CPU だけで動く Irodori-TTS 向けの高速ランタイム。Muse でも使えます / A fast CPU-only runtime for Irodori-TTS v5 that works on Muse
-- [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive)：正式发布 v0.1.0，2026-12-15，[来源](https://github.com/EschatiaLabs/localdive/releases/tag/v0.1.0)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：The open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action, Deixis points and clicks, Moonshine listens, VoxCPM or another local voice talks back, and a language model answers when you want one. Use all four parts or only the clicker.
+- [ZSeven-W/craft-flow](https://github.com/ZSeven-W/craft-flow)：正式发布 v0.5.3，2026-12-17，[来源](https://github.com/ZSeven-W/craft-flow/releases/tag/v0.5.3)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.
+- [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive)：正式发布 v0.2.3，2026-12-17，[来源](https://github.com/EschatiaLabs/localdive/releases/tag/v0.2.3)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixis points and clicks, listens, VoxCPM or a local voice talks back and language model answers. Use all four parts or only the clicker.
+- [nyosegawa/irodori-cpu](https://github.com/nyosegawa/irodori-cpu)：正式发布 v0.2.0，2026-12-17，[来源](https://github.com/nyosegawa/irodori-cpu/releases/tag/v0.2.0)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：CPU だけで動く Irodori-TTS 向けの高速ランタイム。Muse でも使えます / A fast CPU-only runtime for Irodori-TTS v5 that works on Muse
 - [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)：正式发布 v2.1.0，2026-12-01，[来源](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.
 - [hypit-ai/hypit](https://github.com/hypit-ai/hypit)：正式发布 v0.3.8，2026-12-07，[来源](https://github.com/hypit-ai/hypit/releases/tag/v0.3.8)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.
-- [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels)：正式发布 v0.5.0，2026-12-13，[来源](https://github.com/lumtekvn/lumreels/releases/tag/v0.5.0)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, CLI and REST for AI agents.
-- [fujc683/seedance-2-5-flash-free-tier](https://github.com/fujc683/seedance-2-5-flash-free-tier)：窗口内新建仓库，2026-11-16，[来源](https://github.com/fujc683/seedance-2-5-flash-free-tier)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：How many seconds of Seedance 2.5 Flash free credits buy.
+- [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels)：正式发布 v0.6.1，2026-12-17，[来源](https://github.com/lumtekvn/lumreels/releases/tag/v0.6.1)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, CLI and REST for AI agents.
+- [alexturkey/VideoTurko](https://github.com/alexturkey/VideoTurko)：正式发布 v0.1.4，2026-11-27，[来源](https://github.com/alexturkey/VideoTurko/releases/tag/v0.1.4)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：MiniMax H3 on a 4 GB GTX 1050 Ti: stable-diffusion.cpp memory patches, up to 209 frames (8.7 s) in one pass
 
 ## 移出与变化
 
-- 对比上一期快照 20261211T160102Z：新增 无。
+- 对比上一期快照 20261215T195829Z：新增 无。
 - 已有核查记录但本期不适用：op7418/guizang-yingzao-skill created:1354705170，本期检索结果中未出现该仓库
 
 ## 排除记录
@@ -122,16 +120,16 @@ _按“与出海创作流程的相关度 × 能否离线、低成本验证”排
 | 检索分类 | 搜索 | 候选 | 窗口内有事件 | 检查后无合格事件 | 人工排除 | 未检查 | 检查失败 |
 |---|---|---|---|---|---|---|---|
 | 视频 | 成功 | 30 | 4 | 0 | 0 | 26 | 0 |
-| 图像 | 成功 | 28 | 4 | 0 | 0 | 24 | 0 |
+| 图像 | 成功 | 27 | 4 | 0 | 0 | 23 | 0 |
 | 语音 | 成功 | 26 | 4 | 0 | 0 | 22 | 0 |
-| 数字人 | 成功 | 27 | 3 | 1 | 0 | 23 | 0 |
+| 数字人 | 成功 | 20 | 1 | 3 | 0 | 16 | 0 |
 
-检索到的候选 111 个 → 窗口内有事件 15 个 → 正式精选 0 个、待核查 15 个、经核查排除 0 个。
+检索到的候选 103 个 → 窗口内有事件 13 个 → 正式精选 0 个、待核查 13 个、经核查排除 0 个。
 
 - 检索分类“视频”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有26个未检查。按能力标签，本期也没有精选项目涉及视频。
-- 检索分类“图像”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有24个未检查。按能力标签，本期也没有精选项目涉及图像。
+- 检索分类“图像”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有23个未检查。按能力标签，本期也没有精选项目涉及图像。
 - 检索分类“语音”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有22个未检查。按能力标签，本期也没有精选项目涉及语音。
-- 检索分类“数字人”下本期无正式精选：检查4个，1个窗口内无正式发布、预发布或新建，3个有事件但待核查，另有23个未检查。按能力标签，本期也没有精选项目涉及数字人。
+- 检索分类“数字人”下本期无正式精选：检查4个，3个窗口内无正式发布、预发布或新建，1个有事件但待核查，另有16个未检查。按能力标签，本期也没有精选项目涉及数字人。
 
 ### 各项目抓取时累计 Stars（一次观测，不代表增长）
 
@@ -142,23 +140,23 @@ _按“与出海创作流程的相关度 × 能否离线、低成本验证”排
 
 | 分类 | 检索 | GitHub匹配总数 | 实际取回 | 是否截断 |
 |---|---|---|---|---|
-| 视频 | 近期有推送（按Stars） | 987 | 20 | 是 |
-| 视频 | 窗口内新建（按Stars） | 473 | 10 | 是 |
-| 图像 | 近期有推送（按Stars） | 2647 | 20 | 是 |
-| 图像 | 窗口内新建（按Stars） | 952 | 10 | 是 |
-| 语音 | 近期有推送（按Stars） | 4631 | 20 | 是 |
-| 语音 | 窗口内新建（按Stars） | 1950 | 10 | 是 |
-| 数字人 | 近期有推送（按Stars） | 127 | 20 | 是 |
-| 数字人 | 窗口内新建（按Stars） | 66 | 10 | 是 |
+| 视频 | 近期有推送（按Stars） | 1033 | 20 | 是 |
+| 视频 | 窗口内新建（按Stars） | 506 | 10 | 是 |
+| 图像 | 近期有推送（按Stars） | 2673 | 20 | 是 |
+| 图像 | 窗口内新建（按Stars） | 933 | 10 | 是 |
+| 语音 | 近期有推送（按Stars） | 4630 | 20 | 是 |
+| 语音 | 窗口内新建（按Stars） | 1947 | 10 | 是 |
+| 数字人 | 近期有推送（按Stars） | 140 | 20 | 是 |
+| 数字人 | 窗口内新建（按Stars） | 77 | 10 | 是 |
 
-每条检索只取Stars最高的前20或10个，排名之后的仓库没有进入候选；候选中还有 95 个因名额未检查（名单见 data/brief.json 的 candidates）。
+每条检索只取Stars最高的前20或10个，排名之后的仓库没有进入候选；候选中还有 87 个因名额未检查（名单见 data/brief.json 的 candidates）。
 - 失败或跳过的请求：0 个。
 
 ### 方法
 
 - 数据源：GitHub REST API（单一来源，未使用模型）。分类：视频（topic:text-to-video）、图像（topic:image-generation）、语音（topic:text-to-speech）、数字人（topic:talking-head）。
 - 每类两次检索：近期有推送的仓库按Stars排序（偏向成熟项目），窗口内新建的仓库按Stars排序（照顾新项目）；均排除fork与归档。
-- 每类检查4个候选，其中2个名额留给窗口内新建的仓库；空缺轮转补位；某类无合格事件时补检1个。请求上限48次，本期实际32次。
+- 每类检查4个候选，其中2个名额留给窗口内新建的仓库；空缺轮转补位；某类无合格事件时补检1个。请求上限48次，本期实际30次。
 - 事件：窗口内最新的正式发布优先，其次预发布，再次窗口内新建仓库（README不少于300字）。草稿忽略，只有提交活动不算事件。
 - 关键词（awesome、list、prompts、paper等，按整词匹配）只降低检查顺序并提示复核，不阻止新建仓库事件识别，也不直接排除。
 - “窗口内有事件”是自动状态。进入正式精选必须有核查记录：AIGC相关、实质变化、来源可查三项为真，并写明理由；没有记录的有事件项目进入待核查，不会被默认规则补进精选。
