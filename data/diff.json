@@ -1,18 +1,19 @@
 {
-  "from_run": "20261215T195829Z",
-  "to_run": "20261218T060954Z",
+  "from_run": "20261218T060954Z",
+  "to_run": "20261222T071551Z",
   "has_previous": true,
   "projects": {},
   "removed": [],
   "pending_new": [
-    "ZSeven-W/craft-flow",
-    "alexturkey/VideoTurko"
+    "zhbozkurt/toon-boom-harmony-24-advanced",
+    "vipeak/vipeak-ai-intro",
+    "AlibabaResearch/SparkDiffusion"
   ],
   "summary": {
     "new": 0,
     "version": 0,
     "removed": 0,
-    "pending_new": 2,
+    "pending_new": 3,
     "changed": 0
   }
 }

@@ -1,0 +1,10 @@
+{
+ "url": "https://api.github.com/repos/zhbozkurt/toon-boom-harmony-24-advanced/releases?per_page=30",
+ "fetched_at": "2026-12-22T07:16:13Z",
+ "http_status": 200,
+ "rate_limit": {
+  "remaining": "4989",
+  "reset": "1797927369"
+ },
+ "body": []
+}
