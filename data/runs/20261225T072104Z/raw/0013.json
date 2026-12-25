@@ -1,0 +1,10 @@
+{
+ "url": "https://api.github.com/repos/vipeak/vipeak-ai-intro/releases?per_page=30",
+ "fetched_at": "2026-12-25T07:21:24Z",
+ "http_status": 200,
+ "rate_limit": {
+  "remaining": "4995",
+  "reset": "1798186883"
+ },
+ "body": []
+}
