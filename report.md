@@ -2,10 +2,10 @@
 
 > 本期判断待复核：其依据的项目解读已变化或不在本期。
 
-- 事件窗口：2026-11-22T07:15:51Z 至 2026-12-22T07:15:51Z（UTC，含起点不含尾）
+- 事件窗口：2026-11-25T07:21:04Z 至 2026-12-25T07:21:04Z（UTC，含起点不含尾）
 - 精选事件日期：本期无
-- 数据抓取时间：2026-12-22T07:15:51Z（期次 20261222T071551Z，状态 complete）
-- 报告生成时间：2026-12-22T07:16:17Z（联网刷新）
+- 数据抓取时间：2026-12-25T07:21:04Z（期次 20261225T072104Z，状态 complete）
+- 报告生成时间：2026-12-25T07:21:31Z（联网刷新）
 - 商业背景资料查阅日期：2026-10-02（可早于30天窗口，不属于开源事件）
 
 ## 本期更新目录
@@ -78,22 +78,22 @@ _按“与出海创作流程的相关度 × 能否离线、低成本验证”排
 窗口内有事件、但没有有效核查记录的项目。只列原文事实与来源，未做分析，也不计入精选。
 
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)：正式发布 v1.3.13，2026-12-15，[来源](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13)。原因：已核查的事件 v1.3.7 不在本期窗口内。简介：利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
-- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)：正式发布 v0.6.1，2026-12-12，[来源](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1)。原因：已核查的事件 v0.5.6 不在本期窗口内。简介：VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
-- [mudler/LocalAI](https://github.com/mudler/LocalAI)：正式发布 v5.3.0，2026-12-18，[来源](https://github.com/mudler/LocalAI/releases/tag/v5.3.0)。原因：已核查的事件 v4.10.0 不在本期窗口内。简介：LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
-- [unslothai/unsloth](https://github.com/unslothai/unsloth)：正式发布 v0.1.940-beta，2026-12-21，[来源](https://github.com/unslothai/unsloth/releases/tag/v0.1.940-beta)。原因：已核查的事件 v0.1.902-beta 不在本期窗口内。简介：Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
+- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)：正式发布 v0.6.3，2026-12-24，[来源](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.3)。原因：已核查的事件 v0.5.6 不在本期窗口内。简介：VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+- [mudler/LocalAI](https://github.com/mudler/LocalAI)：正式发布 v5.3.1，2026-12-23，[来源](https://github.com/mudler/LocalAI/releases/tag/v5.3.1)。原因：已核查的事件 v4.10.0 不在本期窗口内。简介：LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
+- [unslothai/unsloth](https://github.com/unslothai/unsloth)：正式发布 v0.1.942-beta，2026-12-24，[来源](https://github.com/unslothai/unsloth/releases/tag/v0.1.942-beta)。原因：已核查的事件 v0.1.902-beta 不在本期窗口内。简介：Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
 - [lipku/LiveTalking](https://github.com/lipku/LiveTalking)：正式发布 v2.0.5，2026-11-26，[来源](https://github.com/lipku/LiveTalking/releases/tag/v2.0.5)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Real time interactive streaming digital human
+- [synvia-corp/Open-Higgsfield](https://github.com/synvia-corp/Open-Higgsfield)：正式发布 v0.1.2，2026-12-24，[来源](https://github.com/synvia-corp/Open-Higgsfield/releases/tag/v0.1.2)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.
 - [ZSeven-W/craft-flow](https://github.com/ZSeven-W/craft-flow)：正式发布 v0.5.8，2026-12-21，[来源](https://github.com/ZSeven-W/craft-flow/releases/tag/v0.5.8)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.
-- [zhbozkurt/toon-boom-harmony-24-advanced](https://github.com/zhbozkurt/toon-boom-harmony-24-advanced)：窗口内新建仓库，2026-12-15，[来源](https://github.com/zhbozkurt/toon-boom-harmony-24-advanced)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Toon Boom Animation's Harmony 24 Advanced provides 2D rigging and frame-by-frame animation for studios, with deformation rigs and bitmap drawing tools, licensed for Windows workstations.
-- [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels)：正式发布 v0.6.1，2026-12-17，[来源](https://github.com/lumtekvn/lumreels/releases/tag/v0.6.1)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, CLI and REST for AI agents.
+- [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels)：正式发布 v0.7.0，2026-12-23，[来源](https://github.com/lumtekvn/lumreels/releases/tag/v0.7.0)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, CLI and REST for AI agents.
 - [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive)：正式发布 v0.2.5，2026-12-19，[来源](https://github.com/EschatiaLabs/localdive/releases/tag/v0.2.5)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows and Linux. Install with npm, npx, Homebrew or Scoop.
-- [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)：正式发布 v2.1.0，2026-12-01，[来源](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.
+- [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)：正式发布 v2.1.0，2026-12-01，[来源](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.
 - [hypit-ai/hypit](https://github.com/hypit-ai/hypit)：正式发布 v0.3.8，2026-12-07，[来源](https://github.com/hypit-ai/hypit/releases/tag/v0.3.8)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.
-- [vipeak/vipeak-ai-intro](https://github.com/vipeak/vipeak-ai-intro)：窗口内新建仓库，2026-12-08，[来源](https://github.com/vipeak/vipeak-ai-intro)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Uncensored NSFW AI video generation API & generator for adults — Seedance Spicy (2.5 & 3.0 NSFW), Wan NSFW, HappyWan, MAGI 2.0, 18+ text-to-video / image-to-video, AI character & companion video, async tasks, webhooks, credits billing. 成人向 AI 视频生成 API：Seedance Spicy、Wan NSFW、HappyWan、MAGI 2.0、文生/图生视频、积分计费。
 - [AlibabaResearch/SparkDiffusion](https://github.com/AlibabaResearch/SparkDiffusion)：窗口内新建仓库，2026-12-17，[来源](https://github.com/AlibabaResearch/SparkDiffusion)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + stereo audio on RTX 5090.
+- [vipeak/vipeak-ai-intro](https://github.com/vipeak/vipeak-ai-intro)：窗口内新建仓库，2026-12-08，[来源](https://github.com/vipeak/vipeak-ai-intro)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Uncensored NSFW AI video generation API & generator for adults — Seedance Spicy (2.5 & 3.0 NSFW), Wan NSFW, HappyWan, MAGI 2.0, 18+ text-to-video / image-to-video, AI character & companion video, async tasks, webhooks, credits billing. 成人向 AI 视频生成 API：Seedance Spicy、Wan NSFW、HappyWan、MAGI 2.0、文生/图生视频、积分计费。
 
 ## 移出与变化
 
-- 对比上一期快照 20261218T060954Z：新增 无。
+- 对比上一期快照 20261222T071551Z：新增 无。
 - 已有核查记录但本期不适用：op7418/guizang-yingzao-skill created:1354705170，本期检索结果中未出现该仓库
 
 ## 排除记录
@@ -119,15 +119,15 @@ _按“与出海创作流程的相关度 × 能否离线、低成本验证”排
 
 | 检索分类 | 搜索 | 候选 | 窗口内有事件 | 检查后无合格事件 | 人工排除 | 未检查 | 检查失败 |
 |---|---|---|---|---|---|---|---|
-| 视频 | 成功 | 25 | 4 | 0 | 0 | 21 | 0 |
-| 图像 | 成功 | 28 | 4 | 0 | 0 | 24 | 0 |
+| 视频 | 成功 | 24 | 4 | 0 | 0 | 20 | 0 |
+| 图像 | 成功 | 27 | 4 | 0 | 0 | 23 | 0 |
 | 语音 | 成功 | 27 | 4 | 0 | 0 | 23 | 0 |
 | 数字人 | 成功 | 20 | 1 | 3 | 0 | 16 | 0 |
 
-检索到的候选 100 个 → 窗口内有事件 13 个 → 正式精选 0 个、待核查 13 个、经核查排除 0 个。
+检索到的候选 98 个 → 窗口内有事件 13 个 → 正式精选 0 个、待核查 13 个、经核查排除 0 个。
 
-- 检索分类“视频”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有21个未检查。按能力标签，本期也没有精选项目涉及视频。
-- 检索分类“图像”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有24个未检查。按能力标签，本期也没有精选项目涉及图像。
+- 检索分类“视频”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有20个未检查。按能力标签，本期也没有精选项目涉及视频。
+- 检索分类“图像”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有23个未检查。按能力标签，本期也没有精选项目涉及图像。
 - 检索分类“语音”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有23个未检查。按能力标签，本期也没有精选项目涉及语音。
 - 检索分类“数字人”下本期无正式精选：检查4个，3个窗口内无正式发布、预发布或新建，1个有事件但待核查，另有16个未检查。按能力标签，本期也没有精选项目涉及数字人。
 
@@ -140,16 +140,16 @@ _按“与出海创作流程的相关度 × 能否离线、低成本验证”排
 
 | 分类 | 检索 | GitHub匹配总数 | 实际取回 | 是否截断 |
 |---|---|---|---|---|
-| 视频 | 近期有推送（按Stars） | 1099 | 20 | 是 |
-| 视频 | 窗口内新建（按Stars） | 546 | 10 | 是 |
-| 图像 | 近期有推送（按Stars） | 2705 | 20 | 是 |
-| 图像 | 窗口内新建（按Stars） | 895 | 10 | 是 |
-| 语音 | 近期有推送（按Stars） | 4815 | 20 | 是 |
-| 语音 | 窗口内新建（按Stars） | 2050 | 10 | 是 |
-| 数字人 | 近期有推送（按Stars） | 140 | 20 | 是 |
-| 数字人 | 窗口内新建（按Stars） | 75 | 10 | 是 |
+| 视频 | 近期有推送（按Stars） | 1148 | 20 | 是 |
+| 视频 | 窗口内新建（按Stars） | 580 | 10 | 是 |
+| 图像 | 近期有推送（按Stars） | 2776 | 20 | 是 |
+| 图像 | 窗口内新建（按Stars） | 902 | 10 | 是 |
+| 语音 | 近期有推送（按Stars） | 5106 | 20 | 是 |
+| 语音 | 窗口内新建（按Stars） | 2230 | 10 | 是 |
+| 数字人 | 近期有推送（按Stars） | 146 | 20 | 是 |
+| 数字人 | 窗口内新建（按Stars） | 80 | 10 | 是 |
 
-每条检索只取Stars最高的前20或10个，排名之后的仓库没有进入候选；候选中还有 84 个因名额未检查（名单见 data/brief.json 的 candidates）。
+每条检索只取Stars最高的前20或10个，排名之后的仓库没有进入候选；候选中还有 82 个因名额未检查（名单见 data/brief.json 的 candidates）。
 - 失败或跳过的请求：0 个。
 
 ### 方法
