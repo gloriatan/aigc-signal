@@ -71,6 +71,7 @@ python3 -m unittest discover -s tests        # 运行测试（不联网，约1�
 - 数据源只有 GitHub REST API，四个 topic：`text-to-video`、`image-generation`、`text-to-speech`、`talking-head`。运行时不调用任何模型。
 - 每个 topic 检索两次：近期有推送的仓库按 Stars 取前20，窗口内新建的仓库按 Stars 取前10。每类检查4个候选，其中2个名额留给新建仓库，请求上限48次（本期32次）。
 - 事件优先级：窗口内最新的正式发布 > 预发布 > 窗口内新建仓库（README不少于300字）。草稿和单纯提交不算事件。
+- 名称、简介或标签标明成人或无审查内容的仓库，在进入候选前直接过滤，不出现在看板和报告里。
 - awesome、prompts、paper 等关键词按整词匹配，只降低检查顺序并提示复核，不阻止新建仓库事件，也不直接排除。
 
 ## 已知限制

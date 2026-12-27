@@ -115,6 +115,19 @@ class KeywordFlags(unittest.TestCase):
         self.assertIn("x/awesome-heads", picks["avatar"])
 
 
+class AdultContentFilter(unittest.TestCase):
+    def test_adult_repos_never_become_candidates(self):
+        def item(name, desc, topics=()):
+            return {"full_name": name, "html_url": "https://github.com/" + name, "description": desc,
+                    "topics": list(topics)}
+        config = {"categories": [{"key": "video"}], "manual_exclusions": [], "review_keywords": []}
+        items = [item("a/one", "Uncensored video generator"), item("a/two-nsfw-skill", "poses"),
+                 item("a/three", "video API", ["nsfw"]), item("a/four", "成人向视频生成"), item("a/five", "18+ video"),
+                 item("a/keep", "Video generator with content filters, 118 models")]
+        hits = [("video", "s1", i, it) for i, it in enumerate(items)]
+        self.assertEqual(list(collect.build_candidates(hits, config)), ["a/keep"])
+
+
 class AnnotationBinding(unittest.TestCase):
     event = {"event_id": "2", "tag": "v2.0", "source_sha256": "new", "source_text": "brand new notes"}
 

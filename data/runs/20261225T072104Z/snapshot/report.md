@@ -5,7 +5,7 @@
 - 事件窗口：2026-11-25T07:21:04Z 至 2026-12-25T07:21:04Z（UTC，含起点不含尾）
 - 精选事件日期：本期无
 - 数据抓取时间：2026-12-25T07:21:04Z（期次 20261225T072104Z，状态 complete）
-- 报告生成时间：2026-12-27T07:59:23Z（离线重建）
+- 报告生成时间：2026-12-27T08:03:54Z（离线重建）
 - 商业背景资料查阅日期：2026-10-02（可早于30天窗口，不属于开源事件）
 
 ## 本期更新目录
@@ -86,10 +86,8 @@ _按“与出海创作流程的相关度 × 能否离线、低成本验证”排
 - [ZSeven-W/craft-flow](https://github.com/ZSeven-W/craft-flow)：正式发布 v0.5.8，2026-12-21，[来源](https://github.com/ZSeven-W/craft-flow/releases/tag/v0.5.8)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.
 - [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels)：正式发布 v0.7.0，2026-12-23，[来源](https://github.com/lumtekvn/lumreels/releases/tag/v0.7.0)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, CLI and REST for AI agents.
 - [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive)：正式发布 v0.2.5，2026-12-19，[来源](https://github.com/EschatiaLabs/localdive/releases/tag/v0.2.5)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows and Linux. Install with npm, npx, Homebrew or Scoop.
-- [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)：正式发布 v2.1.0，2026-12-01，[来源](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.
 - [hypit-ai/hypit](https://github.com/hypit-ai/hypit)：正式发布 v0.3.8，2026-12-07，[来源](https://github.com/hypit-ai/hypit/releases/tag/v0.3.8)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.
 - [AlibabaResearch/SparkDiffusion](https://github.com/AlibabaResearch/SparkDiffusion)：窗口内新建仓库，2026-12-17，[来源](https://github.com/AlibabaResearch/SparkDiffusion)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + stereo audio on RTX 5090.
-- [vipeak/vipeak-ai-intro](https://github.com/vipeak/vipeak-ai-intro)：窗口内新建仓库，2026-12-08，[来源](https://github.com/vipeak/vipeak-ai-intro)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Uncensored NSFW AI video generation API & generator for adults — Seedance Spicy (2.5 & 3.0 NSFW), Wan NSFW, HappyWan, MAGI 2.0, 18+ text-to-video / image-to-video, AI character & companion video, async tasks, webhooks, credits billing. 成人向 AI 视频生成 API：Seedance Spicy、Wan NSFW、HappyWan、MAGI 2.0、文生/图生视频、积分计费。
 
 ## 移出与变化
 
@@ -119,15 +117,15 @@ _按“与出海创作流程的相关度 × 能否离线、低成本验证”排
 
 | 检索分类 | 搜索 | 候选 | 窗口内有事件 | 检查后无合格事件 | 人工排除 | 未检查 | 检查失败 |
 |---|---|---|---|---|---|---|---|
-| 视频 | 成功 | 24 | 4 | 0 | 0 | 20 | 0 |
-| 图像 | 成功 | 27 | 4 | 0 | 0 | 23 | 0 |
+| 视频 | 成功 | 22 | 2 | 0 | 0 | 20 | 0 |
+| 图像 | 成功 | 25 | 4 | 0 | 0 | 21 | 0 |
 | 语音 | 成功 | 27 | 4 | 0 | 0 | 23 | 0 |
 | 数字人 | 成功 | 20 | 1 | 3 | 0 | 16 | 0 |
 
-检索到的候选 98 个 → 窗口内有事件 13 个 → 正式精选 0 个、待核查 13 个、经核查排除 0 个。
+检索到的候选 94 个 → 窗口内有事件 11 个 → 正式精选 0 个、待核查 11 个、经核查排除 0 个。
 
-- 检索分类“视频”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有20个未检查。按能力标签，本期也没有精选项目涉及视频。
-- 检索分类“图像”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有23个未检查。按能力标签，本期也没有精选项目涉及图像。
+- 检索分类“视频”下本期无正式精选：检查2个，0个窗口内无正式发布、预发布或新建，2个有事件但待核查，另有20个未检查。按能力标签，本期也没有精选项目涉及视频。
+- 检索分类“图像”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有21个未检查。按能力标签，本期也没有精选项目涉及图像。
 - 检索分类“语音”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有23个未检查。按能力标签，本期也没有精选项目涉及语音。
 - 检索分类“数字人”下本期无正式精选：检查4个，3个窗口内无正式发布、预发布或新建，1个有事件但待核查，另有16个未检查。按能力标签，本期也没有精选项目涉及数字人。
 
@@ -149,7 +147,7 @@ _按“与出海创作流程的相关度 × 能否离线、低成本验证”排
 | 数字人 | 近期有推送（按Stars） | 146 | 20 | 是 |
 | 数字人 | 窗口内新建（按Stars） | 80 | 10 | 是 |
 
-每条检索只取Stars最高的前20或10个，排名之后的仓库没有进入候选；候选中还有 82 个因名额未检查（名单见 data/brief.json 的 candidates）。
+每条检索只取Stars最高的前20或10个，排名之后的仓库没有进入候选；候选中还有 80 个因名额未检查（名单见 data/brief.json 的 candidates）。
 - 失败或跳过的请求：0 个。
 
 ### 方法

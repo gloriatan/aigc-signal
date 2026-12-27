@@ -5,7 +5,7 @@
     "as_of": "2026-12-25T07:21:04Z",
     "window_start": "2026-11-25T07:21:04Z",
     "window_end": "2026-12-25T07:21:04Z",
-    "generated_at": "2026-12-27T07:59:23Z",
+    "generated_at": "2026-12-27T08:03:54Z",
     "mode": "offline",
     "run_status": "complete",
     "config_version": "3",
@@ -68,8 +68,8 @@
         "s1": "ok",
         "s2": "ok"
       },
-      "candidates": 24,
-      "qualified": 4,
+      "candidates": 22,
+      "qualified": 2,
       "checked_no_event": 0,
       "manually_excluded": 0,
       "not_checked": 20,
@@ -83,11 +83,11 @@
         "s1": "ok",
         "s2": "ok"
       },
-      "candidates": 27,
+      "candidates": 25,
       "qualified": 4,
       "checked_no_event": 0,
       "manually_excluded": 0,
-      "not_checked": 23,
+      "not_checked": 21,
       "check_failed": 0,
       "search_failed": false
     },
@@ -228,13 +228,13 @@
       "category": "video",
       "label": "视频",
       "related": [],
-      "text": "检索分类“视频”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有20个未检查。按能力标签，本期也没有精选项目涉及视频。"
+      "text": "检索分类“视频”下本期无正式精选：检查2个，0个窗口内无正式发布、预发布或新建，2个有事件但待核查，另有20个未检查。按能力标签，本期也没有精选项目涉及视频。"
     },
     {
       "category": "image",
       "label": "图像",
       "related": [],
-      "text": "检索分类“图像”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有23个未检查。按能力标签，本期也没有精选项目涉及图像。"
+      "text": "检索分类“图像”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有21个未检查。按能力标签，本期也没有精选项目涉及图像。"
     },
     {
       "category": "speech",
@@ -1133,34 +1133,6 @@
       "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally."
     },
     {
-      "id": "purpledoubled/locally-uncensored",
-      "name": "PurpleDoubleD/locally-uncensored",
-      "repo_url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "category": "image",
-      "also_in": [],
-      "hits": [
-        {
-          "category": "image",
-          "kind": "s1",
-          "rank": 13,
-          "raw_file": "raw/0003.json"
-        }
-      ],
-      "review_flag": [],
-      "status": "not_checked",
-      "note": "超出检查名额或预算",
-      "stars_snapshot": 10325,
-      "created_at": "2026-03-24T21:52:47Z",
-      "exclusion_lapsed": false,
-      "releases_truncated": false,
-      "license": {
-        "spdx_id": "AGPL-3.0",
-        "class": "network_copyleft",
-        "adoption_note": "AGPL-3.0：可商用；修改后以网络服务提供时需按AGPL公开对应源码，不等于禁止商用。模型权重与服务条款未核查"
-      },
-      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required."
-    },
-    {
       "id": "vllm-project/vllm-omni",
       "name": "vllm-project/vllm-omni",
       "repo_url": "https://github.com/vllm-project/vllm-omni",
@@ -1299,34 +1271,6 @@
         "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
       },
       "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity."
-    },
-    {
-      "id": "arekejoker/qwen21-nsfw-pose-skill",
-      "name": "Arekejoker/qwen21-nsfw-pose-skill",
-      "repo_url": "https://github.com/Arekejoker/qwen21-nsfw-pose-skill",
-      "category": "image",
-      "also_in": [],
-      "hits": [
-        {
-          "category": "image",
-          "kind": "s1",
-          "rank": 19,
-          "raw_file": "raw/0003.json"
-        }
-      ],
-      "review_flag": [],
-      "status": "not_checked",
-      "note": "超出检查名额或预算",
-      "stars_snapshot": 6022,
-      "created_at": "2026-10-13T03:09:42Z",
-      "exclusion_lapsed": false,
-      "releases_truncated": false,
-      "license": {
-        "spdx_id": "Apache-2.0",
-        "class": "permissive",
-        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
-      },
-      "description": "Qwen-Image 2.1 NSFW/姿势出图 skill：作者级提示词 + NSFW LoRA + 136 个 VNCCS 3D 姿势 + 288 组在线姿势参考 + 12 库角色参考（5,703 条，按需下载）"
     },
     {
       "id": "synvia-corp/open-higgsfield",
@@ -2441,34 +2385,6 @@
       "description": "For developers who specify software in plain English, Gpt Engineer turns natural language prompts into working code and runs the build loop for you."
     },
     {
-      "id": "anil-matcha/open-generative-ai",
-      "name": "Anil-matcha/Open-Generative-AI",
-      "repo_url": "https://github.com/Anil-matcha/Open-Generative-AI",
-      "category": "video",
-      "also_in": [],
-      "hits": [
-        {
-          "category": "video",
-          "kind": "s1",
-          "rank": 1,
-          "raw_file": "raw/0001.json"
-        }
-      ],
-      "review_flag": [],
-      "status": "qualified",
-      "note": "",
-      "stars_snapshot": 40087,
-      "created_at": "2023-05-09T14:12:37Z",
-      "exclusion_lapsed": false,
-      "releases_truncated": false,
-      "license": {
-        "spdx_id": "MIT",
-        "class": "permissive",
-        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
-      },
-      "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed."
-    },
-    {
       "id": "hypit-ai/hypit",
       "name": "hypit-ai/hypit",
       "repo_url": "https://github.com/hypit-ai/hypit",
@@ -2939,34 +2855,6 @@
       "description": "Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + stereo audio on RTX 5090."
     },
     {
-      "id": "vipeak/vipeak-ai-intro",
-      "name": "vipeak/vipeak-ai-intro",
-      "repo_url": "https://github.com/vipeak/vipeak-ai-intro",
-      "category": "video",
-      "also_in": [],
-      "hits": [
-        {
-          "category": "video",
-          "kind": "s2",
-          "rank": 5,
-          "raw_file": "raw/0002.json"
-        }
-      ],
-      "review_flag": [],
-      "status": "qualified",
-      "note": "",
-      "stars_snapshot": 440,
-      "created_at": "2026-12-08T12:17:23Z",
-      "exclusion_lapsed": false,
-      "releases_truncated": false,
-      "license": {
-        "spdx_id": "MIT",
-        "class": "permissive",
-        "adoption_note": "宽松许可：可商用，需保留版权与许可声明。模型权重与服务条款未核查"
-      },
-      "description": "Uncensored NSFW AI video generation API & generator for adults — Seedance Spicy (2.5 & 3.0 NSFW), Wan NSFW, HappyWan, MAGI 2.0, 18+ text-to-video / image-to-video, AI character & companion video, async tasks, webhooks, credits billing. 成人向 AI 视频生成 API：Seedance Spicy、Wan NSFW、HappyWan、MAGI 2.0、文生/图生视频、积分计费。"
-    },
-    {
       "id": "dsai-q/h3-tela-studio",
       "name": "dsAI-Q/h3-tela-Studio",
       "repo_url": "https://github.com/dsAI-Q/h3-tela-Studio",
@@ -3393,29 +3281,6 @@
       ]
     },
     {
-      "id": "anil-matcha/open-generative-ai",
-      "name": "Anil-matcha/Open-Generative-AI",
-      "repo_url": "https://github.com/Anil-matcha/Open-Generative-AI",
-      "category": "video",
-      "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
-      "stars_snapshot": 40087,
-      "review_flag": [],
-      "event": {
-        "event_id": "464377613",
-        "type": "release",
-        "tag": "v2.1.0",
-        "published_at": "2026-12-01T06:45:20Z",
-        "url": "https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0",
-        "prerelease": false,
-        "source_sha256": "a2845a3b7c88fe5ddc08f5e746431dc0e019aaf52ae75c45b89cf2a270b1377e",
-        "excerpt": "## What's New in v2.1.0\n\n### Studio and model updates\n- Expanded the catalog across 14 studios with 600+ image, video, audio, lip-sync, and editing models, including LTX 2.5, Nano Banana, Vidu Q4, and MiniMax additions.\n- Added local Wan2GP video workflows and improved reference image handling, video tool modes, and model parameter constraints.\n- Improved studio navigation and workflows with image drop-to-reference, reference drawing, camera controls, and audio previews.\n\n### Improvements and fixes\n- Added Chinese localization and improved light/dark theme consistency across studios.\n- Improve",
-        "short_notes": false
-      },
-      "reasons": [
-        "尚无核查记录：窗口内有事件不等于值得推荐，需人工核查"
-      ]
-    },
-    {
       "id": "hypit-ai/hypit",
       "name": "hypit-ai/hypit",
       "repo_url": "https://github.com/hypit-ai/hypit",
@@ -3455,29 +3320,6 @@
         "prerelease": false,
         "source_sha256": "d78c76865a29665b49a2d608db9773744c3633706c9d821f812ffbbbbb16c597",
         "excerpt": "A video-generation acceleration framework: 265× faster DiT inference, and SparkStreamer for streaming audio-visual generation \n\n English | 简体中文 \n\n---\n\n## News\n\n- **2026-12-17**: SparkDiffusion is open source again! The project received widespread community attention before we temporarily made the repository private to clean it up and revise its commit history. That work is now complete. When the repository went private, GitHub cleared its stars and detached the existing forks. Thank you for your support, and we’d love to see you star or fork the project again!\n- **2026-12-05**: ComfyUI nodes f",
-        "short_notes": false
-      },
-      "reasons": [
-        "尚无核查记录：窗口内有事件不等于值得推荐，需人工核查"
-      ]
-    },
-    {
-      "id": "vipeak/vipeak-ai-intro",
-      "name": "vipeak/vipeak-ai-intro",
-      "repo_url": "https://github.com/vipeak/vipeak-ai-intro",
-      "category": "video",
-      "description": "Uncensored NSFW AI video generation API & generator for adults — Seedance Spicy (2.5 & 3.0 NSFW), Wan NSFW, HappyWan, MAGI 2.0, 18+ text-to-video / image-to-video, AI character & companion video, async tasks, webhooks, credits billing. 成人向 AI 视频生成 API：Seedance Spicy、Wan NSFW、HappyWan、MAGI 2.0、文生/图生视频、积分计费。",
-      "stars_snapshot": 440,
-      "review_flag": [],
-      "event": {
-        "event_id": "created:1488420490",
-        "type": "created",
-        "tag": null,
-        "published_at": "2026-12-08T12:17:23Z",
-        "url": "https://github.com/vipeak/vipeak-ai-intro",
-        "prerelease": false,
-        "source_sha256": "61ff9ba8dec5385c932ed9536419e54d3bf6512e300e78592034e35f9b6ea32f",
-        "excerpt": "# Vipeak AI (123vips.com) — 18+ AI Video Generation API & Platform Guide\n\n简体中文 · English · Model Matrix · API Integration · Roadmap · llms.txt\n\n> 🚀 **30 秒快速上手**：安装官方 Python SDK（`pip install vipeak-api`），几行代码即可调用 Seedance / Wan / MAGI / Seedream 等视频与图像生成模型；或直接通过 MCP Server（`vipeak-mcp` / `python -m vipeak_mcp`）接入 Claude、Cursor、Codex。\n>\n> **官方入口**：主站 · 镜像站 · 实时 API 文档 · 机器可读模型目录 · SDK 仓库 vipeak/vipeak-api\n\n> **仓库边界说明**：本仓库为独立公开的产品介绍与开发者对接资料库，**不包含**主站源代码、用户数据、生产密钥或部署配置。GitHub 账号公开资料见 GITHUB_ACCOUNT.md。\n\n**Seedance Spicy / NSFW API · Wan 3.0 (W3.0) NSFW API · MAGI 2.0 · Seedream 5.5 · DeepSeek V4",
         "short_notes": false
       },
       "reasons": [

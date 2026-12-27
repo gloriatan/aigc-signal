@@ -200,6 +200,17 @@ def review_flag(item, keywords):
     return hits
 
 
+# Adult-content repos never enter the ledger, so they cannot surface on the public board.
+ADULT_TERMS = re.compile(r"(?<![a-z0-9])(nsfw|uncensored|hentai|porn\w*|erotic\w*|nudify|undress\w*|18\+)(?![a-z0-9])"
+                         r"|成人向|成人内容|色情", re.I)
+
+
+def is_adult(item):
+    """Name, description or topics advertise adult or unfiltered generation."""
+    text = " ".join([item.get("full_name") or "", item.get("description") or "", *(item.get("topics") or [])])
+    return bool(ADULT_TERMS.search(text))
+
+
 def build_candidates(search_hits, config):
     """search_hits: list of (category_key, kind, rank, item[, raw_file]). Returns dict repo_id -> candidate."""
     cat_index = {c["key"]: i for i, c in enumerate(config["categories"])}
@@ -207,6 +218,8 @@ def build_candidates(search_hits, config):
     cands = {}
     for hit in search_hits:
         cat, kind, rank, item = hit[:4]
+        if is_adult(item):
+            continue
         rid = item["full_name"].lower()
         cand = cands.setdefault(rid, {
             "id": rid, "name": item["full_name"], "repo_url": item["html_url"],
