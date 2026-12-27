@@ -52,7 +52,7 @@
 
 ## 2026-10-02 一键更新与线上部署
 
-- AI（Claude Code）新增 `diff.py`（与上一期对比）、页面上的「一键更新」按钮与变化标记、Cloudflare Pages Functions（`functions/api/`）、GitHub Actions（定时更新与部署），以及看板附录“设计思路与工程化”。附录中的经历全部取自本人简历原文。
+- AI（Claude Code）新增 `diff.py`（与上一期对比）、页面上的「一键更新」按钮与变化标记、Cloudflare Pages Functions（`functions/api/`）、GitHub Actions（定时更新与部署），以及看板附录“设计思路与工程化”。附录原有的个人经历一节已于 2026-12-27 删除，历史快照同步删除该节，其余内容未改。
 - AI 用本机已登录的 gh 与 wrangler 创建 GitHub 公开仓库 `gloriatan/aigc-signal` 与 Cloudflare Pages 项目，并完成首次部署。
 - 两个令牌：AI 在本人浏览器中填写权限表单并点击生成；GitHub 密码确认由本人输入；令牌值由本人复制、粘贴到终端，AI 未读取。
 - 本人决定：仓库公开；每周二、五自动更新；页面只增加按钮、变化标记、页脚说明和折叠附录，不改原有布局与内容；Unsloth 原文变化后选择核对引用并重新绑定（方案 A）。
