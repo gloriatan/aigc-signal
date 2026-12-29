@@ -1,0 +1,10 @@
+{
+ "url": "https://api.github.com/repos/bumorales/text-generation-webui/releases?per_page=30",
+ "fetched_at": "2026-12-29T07:52:24Z",
+ "http_status": 200,
+ "rate_limit": {
+  "remaining": "4995",
+  "reset": "1798534343"
+ },
+ "body": []
+}

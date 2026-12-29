@@ -1,0 +1,10 @@
+{
+ "url": "https://api.github.com/repos/GVCLab/PersonaLive/releases?per_page=30",
+ "fetched_at": "2026-12-29T07:52:30Z",
+ "http_status": 200,
+ "rate_limit": {
+  "remaining": "4979",
+  "reset": "1798534343"
+ },
+ "body": []
+}

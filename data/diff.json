@@ -1,17 +1,19 @@
 {
-  "from_run": "20261222T071551Z",
-  "to_run": "20261225T072104Z",
+  "from_run": "20261225T072104Z",
+  "to_run": "20261229T075204Z",
   "has_previous": true,
   "projects": {},
   "removed": [],
   "pending_new": [
-    "synvia-corp/Open-Higgsfield"
+    "aishaa2345/2caudio-breeze-2",
+    "HBAI-Ltd/Toonflow-app",
+    "bumorales/text-generation-webui"
   ],
   "summary": {
     "new": 0,
     "version": 0,
     "removed": 0,
-    "pending_new": 1,
+    "pending_new": 3,
     "changed": 0
   }
 }
