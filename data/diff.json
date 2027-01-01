@@ -1,19 +1,22 @@
 {
-  "from_run": "20261225T072104Z",
-  "to_run": "20261229T075204Z",
+  "from_run": "20261229T075204Z",
+  "to_run": "20270101T075015Z",
   "has_previous": true,
   "projects": {},
   "removed": [],
   "pending_new": [
-    "aishaa2345/2caudio-breeze-2",
-    "HBAI-Ltd/Toonflow-app",
-    "bumorales/text-generation-webui"
+    "Enntity/sparklive",
+    "aminulzisan/kinetic-reel-editor",
+    "andrew-babo/gflow4ai",
+    "hucollins48/localai",
+    "douglasiyer32/unsloth",
+    "pillai35/valhalla-space-modulator"
   ],
   "summary": {
     "new": 0,
     "version": 0,
     "removed": 0,
-    "pending_new": 3,
+    "pending_new": 6,
     "changed": 0
   }
 }

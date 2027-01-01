@@ -2,10 +2,10 @@
 
 > 本期判断待复核：其依据的项目解读已变化或不在本期。
 
-- 事件窗口：2026-11-29T07:52:04Z 至 2026-12-29T07:52:04Z（UTC，含起点不含尾）
+- 事件窗口：2026-12-02T07:50:15Z 至 2027-01-01T07:50:15Z（UTC，含起点不含尾）
 - 精选事件日期：本期无
-- 数据抓取时间：2026-12-29T07:52:04Z（期次 20261229T075204Z，状态 complete）
-- 报告生成时间：2026-12-29T07:52:31Z（联网刷新）
+- 数据抓取时间：2027-01-01T07:50:15Z（期次 20270101T075015Z，状态 complete）
+- 报告生成时间：2027-01-01T07:50:42Z（联网刷新）
 - 商业背景资料查阅日期：2026-10-02（可早于30天窗口，不属于开源事件）
 
 ## 本期更新目录
@@ -80,19 +80,21 @@ _按“与出海创作流程的相关度 × 能否离线、低成本验证”排
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)：正式发布 v1.3.14，2026-12-26，[来源](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.14)。原因：已核查的事件 v1.3.7 不在本期窗口内。简介：利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
 - [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)：正式发布 v0.6.3，2026-12-24，[来源](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.3)。原因：已核查的事件 v0.5.6 不在本期窗口内。简介：VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
 - [mudler/LocalAI](https://github.com/mudler/LocalAI)：正式发布 v5.3.1，2026-12-23，[来源](https://github.com/mudler/LocalAI/releases/tag/v5.3.1)。原因：已核查的事件 v4.10.0 不在本期窗口内。简介：LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
-- [unslothai/unsloth](https://github.com/unslothai/unsloth)：正式发布 v0.1.943-beta，2026-12-28，[来源](https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta)。原因：已核查的事件 v0.1.902-beta 不在本期窗口内。简介：Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
-- [synvia-corp/Open-Higgsfield](https://github.com/synvia-corp/Open-Higgsfield)：正式发布 v0.1.2，2026-12-24，[来源](https://github.com/synvia-corp/Open-Higgsfield/releases/tag/v0.1.2)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.
-- [ZSeven-W/craft-flow](https://github.com/ZSeven-W/craft-flow)：正式发布 v0.5.9，2026-12-27，[来源](https://github.com/ZSeven-W/craft-flow/releases/tag/v0.5.9)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.
+- [unslothai/unsloth](https://github.com/unslothai/unsloth)：正式发布 v0.1.945-beta，2026-12-31，[来源](https://github.com/unslothai/unsloth/releases/tag/v0.1.945-beta)。原因：已核查的事件 v0.1.902-beta 不在本期窗口内。简介：Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
+- [Enntity/sparklive](https://github.com/Enntity/sparklive)：正式发布 v1.0.5，2026-12-29，[来源](https://github.com/Enntity/sparklive/releases/tag/v1.0.5)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Open-source real-time voice and 25 fps lip-synced video avatar stack powered by Glitter on 1 DGX Spark (GB10)
+- [aminulzisan/kinetic-reel-editor](https://github.com/aminulzisan/kinetic-reel-editor)：正式发布 v1.3.0，2026-12-24，[来源](https://github.com/aminulzisan/kinetic-reel-editor/releases/tag/v1.3.0)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：AI video editor skill for Claude, Codex, Gemini CLI and Cursor. Turns a talking-head video into a finished reel with kinetic captions, motion graphics, text behind the speaker, sound effects and music.
+- [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai)：窗口内新建仓库，2026-12-29，[来源](https://github.com/andrew-babo/gflow4ai)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.
+- [hucollins48/localai](https://github.com/hucollins48/localai)：窗口内新建仓库，2026-12-22，[来源](https://github.com/hucollins48/localai)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Localai gives developers and researchers an offline runtime for running language models on their own hardware, with a bundled model loader and a simple API for chat and embeddings, available on Windows.
 - [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive)：正式发布 v0.3.0，2026-12-26，[来源](https://github.com/EschatiaLabs/localdive/releases/tag/v0.3.0)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows and Linux. Install with npm, npx, Homebrew or Scoop.
-- [aishaa2345/2caudio-breeze-2](https://github.com/aishaa2345/2caudio-breeze-2)：窗口内新建仓库，2026-12-22，[来源](https://github.com/aishaa2345/2caudio-breeze-2)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：2CAudio Breeze 2 is a reverb plugin for music production on Windows. Includes dual-engine reverb algorithm, real-time modulation control and a preset library browser.
+- [douglasiyer32/unsloth](https://github.com/douglasiyer32/unsloth)：窗口内新建仓库，2026-12-22，[来源](https://github.com/douglasiyer32/unsloth)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Unsloth is a fine-tuning library that trains and runs large language models with about half the memory of standard setups.
 - [hypit-ai/hypit](https://github.com/hypit-ai/hypit)：正式发布 v0.3.8，2026-12-07，[来源](https://github.com/hypit-ai/hypit/releases/tag/v0.3.8)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.
-- [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app)：正式发布 v2.1.0，2026-12-18，[来源](https://github.com/HBAI-Ltd/Toonflow-app/releases/tag/v2.1.0)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.
-- [AlibabaResearch/SparkDiffusion](https://github.com/AlibabaResearch/SparkDiffusion)：窗口内新建仓库，2026-12-17，[来源](https://github.com/AlibabaResearch/SparkDiffusion)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + stereo audio on RTX 5090.
-- [bumorales/text-generation-webui](https://github.com/bumorales/text-generation-webui)：窗口内新建仓库，2026-12-22，[来源](https://github.com/bumorales/text-generation-webui)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Text Generation Webui; local LLM inference and chat interface for Windows; load GGUF, GPTQ and EXL2 models, run characters and LoRA fine-tunes, expose an OpenAI-compatible API.
+- [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app)：正式发布 v2.2.0，2026-12-31，[来源](https://github.com/HBAI-Ltd/Toonflow-app/releases/tag/v2.2.0)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.
+- [synvia-corp/Open-Higgsfield](https://github.com/synvia-corp/Open-Higgsfield)：正式发布 v0.1.2，2026-12-24，[来源](https://github.com/synvia-corp/Open-Higgsfield/releases/tag/v0.1.2)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.
+- [pillai35/valhalla-space-modulator](https://github.com/pillai35/valhalla-space-modulator)：窗口内新建仓库，2026-12-22，[来源](https://github.com/pillai35/valhalla-space-modulator)。原因：尚无核查记录：窗口内有事件不等于值得推荐，需人工核查。简介：For audio engineers designing modulation effects, Valhalla Space Modulator is the plugin that builds flanger and chorus tones from a single modulated delay line.
 
 ## 移出与变化
 
-- 对比上一期快照 20261225T072104Z：新增 无。
+- 对比上一期快照 20261229T075204Z：新增 无。
 - 已有核查记录但本期不适用：op7418/guizang-yingzao-skill created:1354705170，本期检索结果中未出现该仓库
 
 ## 排除记录
@@ -118,17 +120,17 @@ _按“与出海创作流程的相关度 × 能否离线、低成本验证”排
 
 | 检索分类 | 搜索 | 候选 | 窗口内有事件 | 检查后无合格事件 | 人工排除 | 未检查 | 检查失败 |
 |---|---|---|---|---|---|---|---|
-| 视频 | 成功 | 23 | 4 | 0 | 0 | 19 | 0 |
+| 视频 | 成功 | 27 | 4 | 0 | 0 | 23 | 0 |
 | 图像 | 成功 | 24 | 4 | 0 | 0 | 20 | 0 |
 | 语音 | 成功 | 26 | 4 | 0 | 0 | 22 | 0 |
-| 数字人 | 成功 | 20 | 0 | 5 | 0 | 15 | 0 |
+| 数字人 | 成功 | 24 | 2 | 2 | 0 | 20 | 0 |
 
-检索到的候选 93 个 → 窗口内有事件 12 个 → 正式精选 0 个、待核查 12 个、经核查排除 0 个。
+检索到的候选 101 个 → 窗口内有事件 14 个 → 正式精选 0 个、待核查 14 个、经核查排除 0 个。
 
-- 检索分类“视频”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有19个未检查。按能力标签，本期也没有精选项目涉及视频。
+- 检索分类“视频”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有23个未检查。按能力标签，本期也没有精选项目涉及视频。
 - 检索分类“图像”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有20个未检查。按能力标签，本期也没有精选项目涉及图像。
 - 检索分类“语音”下本期无正式精选：检查4个，0个窗口内无正式发布、预发布或新建，4个有事件但待核查，另有22个未检查。按能力标签，本期也没有精选项目涉及语音。
-- 检索分类“数字人”下本期无正式精选：检查5个，5个窗口内无正式发布、预发布或新建，另有15个未检查。按能力标签，本期也没有精选项目涉及数字人。
+- 检索分类“数字人”下本期无正式精选：检查4个，2个窗口内无正式发布、预发布或新建，2个有事件但待核查，另有20个未检查。按能力标签，本期也没有精选项目涉及数字人。
 
 ### 各项目抓取时累计 Stars（一次观测，不代表增长）
 
@@ -139,23 +141,23 @@ _按“与出海创作流程的相关度 × 能否离线、低成本验证”排
 
 | 分类 | 检索 | GitHub匹配总数 | 实际取回 | 是否截断 |
 |---|---|---|---|---|
-| 视频 | 近期有推送（按Stars） | 1191 | 20 | 是 |
-| 视频 | 窗口内新建（按Stars） | 604 | 10 | 是 |
-| 图像 | 近期有推送（按Stars） | 2889 | 20 | 是 |
-| 图像 | 窗口内新建（按Stars） | 969 | 10 | 是 |
-| 语音 | 近期有推送（按Stars） | 5471 | 20 | 是 |
-| 语音 | 窗口内新建（按Stars） | 2427 | 10 | 是 |
+| 视频 | 近期有推送（按Stars） | 1247 | 20 | 是 |
+| 视频 | 窗口内新建（按Stars） | 643 | 10 | 是 |
+| 图像 | 近期有推送（按Stars） | 2961 | 20 | 是 |
+| 图像 | 窗口内新建（按Stars） | 987 | 10 | 是 |
+| 语音 | 近期有推送（按Stars） | 5850 | 20 | 是 |
+| 语音 | 窗口内新建（按Stars） | 2701 | 10 | 是 |
 | 数字人 | 近期有推送（按Stars） | 154 | 20 | 是 |
-| 数字人 | 窗口内新建（按Stars） | 82 | 10 | 是 |
+| 数字人 | 窗口内新建（按Stars） | 80 | 10 | 是 |
 
-每条检索只取Stars最高的前20或10个，排名之后的仓库没有进入候选；候选中还有 76 个因名额未检查（名单见 data/brief.json 的 candidates）。
+每条检索只取Stars最高的前20或10个，排名之后的仓库没有进入候选；候选中还有 85 个因名额未检查（名单见 data/brief.json 的 candidates）。
 - 失败或跳过的请求：0 个。
 
 ### 方法
 
 - 数据源：GitHub REST API（单一来源，未使用模型）。分类：视频（topic:text-to-video）、图像（topic:image-generation）、语音（topic:text-to-speech）、数字人（topic:talking-head）。
 - 每类两次检索：近期有推送的仓库按Stars排序（偏向成熟项目），窗口内新建的仓库按Stars排序（照顾新项目）；均排除fork与归档。
-- 每类检查4个候选，其中2个名额留给窗口内新建的仓库；空缺轮转补位；某类无合格事件时补检1个。请求上限48次，本期实际31次。
+- 每类检查4个候选，其中2个名额留给窗口内新建的仓库；空缺轮转补位；某类无合格事件时补检1个。请求上限48次，本期实际32次。
 - 事件：窗口内最新的正式发布优先，其次预发布，再次窗口内新建仓库（README不少于300字）。草稿忽略，只有提交活动不算事件。
 - 关键词（awesome、list、prompts、paper等，按整词匹配）只降低检查顺序并提示复核，不阻止新建仓库事件识别，也不直接排除。
 - “窗口内有事件”是自动状态。进入正式精选必须有核查记录：AIGC相关、实质变化、来源可查三项为真，并写明理由；没有记录的有事件项目进入待核查，不会被默认规则补进精选。
